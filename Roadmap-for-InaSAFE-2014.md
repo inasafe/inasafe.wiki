@@ -6,7 +6,7 @@
 * Proposal  / prototype for refactored core
 * Transition user map to Django based app to cater for extended requirements from Kristy.
 
-**ETA: End August**
+**ETA: End August 2014**
 
 # Version 2.3
 
@@ -16,7 +16,7 @@
 * Scoping / RFC for people in buildings (led by Charlotte)
 * Initial implementation of realtime Django APP (with pager style reporting)
 
-**ETA: End October**
+**ETA: End October 2014**
 
 # Version 2.4
 
@@ -26,7 +26,7 @@
 * Initial InaWARE / PDC integration (using Django app from milestone 2.3)
 * Scoping / RFC for land cover impact (led by Charlotte)
 
-**ETA: End November**
+**ETA: End November 2014**
 
 # Version 2.5
 
@@ -36,7 +36,7 @@
 * Scoping / RFC for network analysis on OSM roads (led by Tim(
 * Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
-**ETA: End January**
+**ETA: End January 2014**
 
 # Version 2.6
 
@@ -45,10 +45,10 @@
 * Maintenance and extension of realtime system
 * Full documentation revision
 
-**ETA: End March**
+**ETA: End March 2014**
 
 # Version 3.0
 
 * Minor tweaks and enhancements, carry over from delayed items in previous iterations.
 
-**ETA: End May**
+**ETA: End May 2014**
