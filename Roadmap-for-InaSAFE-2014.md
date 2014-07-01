@@ -36,7 +36,7 @@
 * Scoping / RFC for network analysis on OSM roads (led by Tim(
 * Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
-**ETA: End January 2014**
+**ETA: End January 2015**
 
 # Version 2.6
 
@@ -45,10 +45,10 @@
 * Maintenance and extension of realtime system
 * Full documentation revision
 
-**ETA: End March 2014**
+**ETA: End March 2015**
 
 # Version 3.0
 
 * Minor tweaks and enhancements, carry over from delayed items in previous iterations.
 
-**ETA: End May 2014**
+**ETA: End May 2015**
