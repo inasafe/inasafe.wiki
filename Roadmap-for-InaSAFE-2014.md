@@ -33,7 +33,7 @@
 * Land cover impact function support
 * Improved raster resampling implementation
 * Scoping / RFC for generic impact functions (led by Charlotte)
-* Scoping / RFC for network analysis on OSM roads (led by Tim(
+* Scoping / RFC for network analysis on OSM roads (led by Tim)
 * Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
 **ETA: End January 2015**
