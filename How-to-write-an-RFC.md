@@ -72,3 +72,41 @@ When casting a vote of disagreement, the voter should indicate whether they will
 
 Once the RFC comment period has concluded and approval has been given, the implementation should be carried out as a series of github issues which back reference the original RFC issue. The individual issues will break down the RFC into atomic actionable components and optionally distribute the actual implementation work between one or more developers. Backreferences to the RFC will automatically show up on the original RFC in the comment trail maintained by GitHub.
 
+# Template
+
+The following template is provided for your convenience to use when creating new RFC's:
+
+```markdown
+# Problem
+
+
+# Duration
+
+
+# Proposers
+
+
+# Detail
+
+
+# Proposed solution
+
+
+
+# Record of votes
+
++1 Tim Sutton
+
+# Resolution
+
+# CC
+
+@Charlotte-Morgan 
+@vdeparday 
+@ingenieroariel 
+@ismailsunni 
+@akbargumbira 
+@mbernasocchi 
+
+
+```
