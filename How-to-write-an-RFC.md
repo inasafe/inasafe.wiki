@@ -27,6 +27,8 @@ RFC's should be written on the issue tracker and should consist of the following
 30 July 2014
 ```
 
+* **Current state**: This section should be annotated by the `# Current state` heading. It should be contain if the RFC is in draft, awaiting feedback, closed etc.
+
 * **Proposer(s)**: This section should be annotated by the `# Proposer` heading. It should be followed by a bullet list of one or more persons who have developed the RFC. e.g.
 
 ```
