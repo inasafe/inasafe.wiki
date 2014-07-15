@@ -49,7 +49,7 @@ RFC's should be written on the issue tracker and should consist of the following
 |------|------|
 | +1   | Tim Sutton |
 
-* *Resolution*: This section should be annotated with a `# Resolution` markdown section header. Here you should indicate whether the RFC is in draft, submitted for approval, approved, denied or shelved to be retabled at a future date.
+* **Resolution**: This section should be annotated with a `# Resolution` markdown section header. Here you should indicate whether the RFC is in draft, submitted for approval, approved, denied or shelved to be retabled at a future date.
 
 * **CC**: This section should be annotated with `# CC` markdown section header.
 
