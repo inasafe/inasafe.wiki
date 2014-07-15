@@ -20,23 +20,23 @@ RFC's should be written on the issue tracker and should consist of the following
 
 * **Duration:** The duration section should be annotated with the markdown heading `# Duration`. Each RFC should express a duration during which the commenting period can take place. At the end of this deadline the decision may be made to extend the deadline if time is needed for further investigation  or discussion. When an RFC is extended the extension should be appended and annotated as per the example below: 
 
-```
-# Duration
+   ```
+   # Duration
 
-1 August 2014 (extended by @timlinux by agreement on the inasafe-dev mailing list)
-30 July 2014
-```
+   1 August 2014 (extended by @timlinux by agreement on the inasafe-dev mailing list)
+   30 July 2014
+   ```
 
 * **Current state**: This section should be annotated by the `# Current state` heading. It should be contain if the RFC is in draft, awaiting feedback, closed etc.
 
 * **Proposer(s)**: This section should be annotated by the `# Proposer` heading. It should be followed by a bullet list of one or more persons who have developed the RFC. e.g.
 
-```
-# Proposers
+   ```
+   # Proposers
 
-* Tim Sutton
-* Charlotte Morgan
-```
+   * Tim Sutton
+   * Charlotte Morgan
+   ```
 
 * **Detail**: This is a free-form section that should be annotated with the `# Detail` heading. The detail section should extend the initial problem statement with additional details that describe the situations in which the problems arise, which the current situation is in fact a problem and so on.
 
@@ -45,9 +45,9 @@ RFC's should be written on the issue tracker and should consist of the following
 
 * **Record of Votes**: This section should be annotated with a `# Record of votes` markdown section header. In this section the RFC convenor should record all the final votes for the RFC in the following manner:
 
-| Vote | Name |
-|------|------|
-| +1   | Tim Sutton |
+   | Vote | Name |
+   |------|------|
+   | +1   | Tim Sutton |
 
 * **Resolution**: This section should be annotated with a `# Resolution` markdown section header. Here you should indicate whether the RFC is in draft, submitted for approval, approved, denied or shelved to be retabled at a future date.
 
