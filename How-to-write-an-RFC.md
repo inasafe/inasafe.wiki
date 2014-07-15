@@ -43,7 +43,7 @@ RFC's should be written on the issue tracker and should consist of the following
 
 * **Proposal**: This should be annotated with the `# Proposal` markdown section header. It should contain a detailed breakdown of how the problem should be resolved including detailed code listings, diagrams and other supporting materials needed to present the case and implementation roadmap for the proposed changes. See for example #577. The effective use of diagrams, screenshots and sample code listings cannot be over emphasised - the reader should be able to fully understand the proposal and its implications of the current software architecture. This section should be broken up using `##` subsections as needed.
 
-* **Record of Votes*: This section should be annotated with a `# Record of votes` markdown section header. In this section the RFC convenor should record all the final votes for the RFC in the following manner:
+* **Record of Votes**: This section should be annotated with a `# Record of votes` markdown section header. In this section the RFC convenor should record all the final votes for the RFC in the following manner:
 
 | Vote | Name |
 |------|------|
