@@ -5,7 +5,7 @@
 * Wizard for function driven analysis
 * Proposal  / prototype for refactored core
 * Transition user map to Django based app to cater for extended requirements from Kristy.
-* Release updated verion of Realtime
+* Release updated version of Realtime
 
 **ETA: End August 2014**
 
