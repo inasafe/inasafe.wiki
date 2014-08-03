@@ -54,6 +54,10 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 # Attendees
 
-| Name | Session 1 | Session 2 | Session 3 | Comments |
-|------|-----------|-----------|-----------|----------|
-| Tim Sutton | Yes | Yes | Yes | none |
+**Note:** If you do not have write permissions for this table, please contact tim@kartoza.com and request to be added to the table below (supplying details as needed).
+
+| Name | Email |Session 1 | Session 2 | Session 3 | Comments |
+|------|-------|----|-----------|-----------|----------|
+| Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
+
+
