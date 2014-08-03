@@ -10,9 +10,9 @@ It is proposed to hold the event at the AIFDR offices in Jakarta (subject to ava
 
 Our proposed dates are:
 
-* **High level strategic planning and roadmap session:** Mon 22 September, 2014
-* **Architecture and Impact Function design session:** Tue 23, Wed 24, Thur 25 September, 2014
-* **Coding and proof of concept session:** Fri 26 September, Sat 27 (public session), Mon 29, Tue 30, 2014
+* **Session 1:** High level strategic planning and roadmap session
+* **Session 2:** Architecture and Impact Function design session
+* **Session 3:** Coding and proof of concept session
 
 # Sessions:
 
@@ -50,3 +50,10 @@ The session will also serve as a platform for deeper technical discussions about
 The open session on Sat 27 September will be an open / public workshop for the Jakarta python developer community to build on the technical coding session held and hosted by AIFDR in June 2014. The goal of this workshop will be to further the incubation of in-country knowledge and expertise in QGIS plugin development (with the intent of fostering future InaSAFE developers from the local community). 
 
 **Target audience:** Software developers (with open participation)
+
+
+# Attendees
+
+| Name | Session 1 | Session 2 | Session 3 | Comments |
+|------|-----------|-----------|-----------|----------|
+| Tim Sutton | Yes | Yes | Yes | none |
