@@ -8,7 +8,7 @@ We intend to hold these meetings weekly on **Monday mornings** at
 * 4pm Canberra Time
 * etc.
 
-* How long will each meeting be
+# Meeting duration
 
 The meeting will be held on our hipchat channel, will be time capped to no more than 1 hour. 
 
