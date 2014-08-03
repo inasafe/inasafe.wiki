@@ -1,6 +1,6 @@
 # When
 
-We intend to hold these meetings weekly on **Monday mornings** at 
+Weekly on **Monday mornings** at 
 
 * 06h00 GMT 
 * 8am SA Time 
@@ -8,9 +8,13 @@ We intend to hold these meetings weekly on **Monday mornings** at
 * 4pm Canberra Time
 * etc.
 
+# Where
+
+Via text chat on our hipchat channel: http://www.hipchat.com/gMIdPJ5Fw
+
 # Meeting duration
 
-The meeting will be held on our hipchat channel, will be time capped to no more than 1 hour. 
+Time capped to no more than 1 hour (ideally closer to 30min).
 
 # Preparation
 
