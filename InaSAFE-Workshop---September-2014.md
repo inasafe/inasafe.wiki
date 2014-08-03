@@ -18,13 +18,17 @@ Our proposed dates are:
 
 ## High level strategic planning
 
-This is a one day workshop. The goal will be to address issues of project governance, intra and inter-organisational collaboration, strategic funding / resource allocation towards share initiatives and sharing of organisational visions and impediments with regards to InaSAFE.
+**Date:** Mon 22 September, 2014
+
+**Goal:** This is a one day workshop. The goal will be to address issues of project governance, intra and inter-organisational collaboration, strategic funding / resource allocation towards share initiatives and sharing of organisational visions and impediments with regards to InaSAFE.
 
 **Target audience:** project managers and decision makers (with open participation from all team members).
 
 ## Architecture and Impact Function design
 
-This three day session will be dedicated to defining the architecture of InaSAFE for the next year of development in terms of 'big ticket' items. These will include (but not limited to):
+**Date:** Tue 23, Wed 24, Thur 25 September, 2014
+
+**Goal:** This three day session will be dedicated to defining the architecture of InaSAFE for the next year of development in terms of 'big ticket' items. These will include (but not limited to):
 
 * wholesale adoption of QGIS libraries for GIS computational work to build a new 'slim core' package
 * cohesive metadata driven architecture
@@ -37,7 +41,9 @@ This three day session will be dedicated to defining the architecture of InaSAFE
 
 ## Coding and proof of concept
 
-This session will be a 'hands on coding' session, with a particular goal to create a proof of concept minimalist core library that utilises QGIS processing libraries and is deployable in both desktop and web contexts.
+**Dates:** Fri 26 September, Sat 27 (public session), Mon 29, Tue 30, 2014
+
+**Goal:** This session will be a 'hands on coding' session, with a particular goal to create a proof of concept minimalist core library that utilises QGIS processing libraries and is deployable in both desktop and web contexts.
 
 The session will also serve as a platform for deeper technical discussions about implementation and coding matters.
 
