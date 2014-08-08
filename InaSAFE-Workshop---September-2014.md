@@ -20,7 +20,7 @@ Our proposed dates are:
 
 **Date:** Mon 22 September, 2014
 
-**Goal:** This is a one day workshop. The goal will be to address issues of project governance, intra and inter-organisational collaboration, strategic funding / resource allocation towards share initiatives and sharing of organisational visions and impediments with regards to InaSAFE.
+**Goal:** This is a one day workshop. The goal will be to address issues of project governance, intra and inter-organisational collaboration, strategic funding / resource allocation towards shared initiatives, removal of impediments and the sharing of organisational visions with regards to InaSAFE.
 
 **Target audience:** project managers and decision makers (with open participation from all team members).
 
@@ -60,5 +60,4 @@ The open session on Sat 27 September will be an open / public workshop for the J
 |------|-------|----|-----------|-----------|----------|
 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
-
 
