@@ -66,3 +66,4 @@ The open session on Sat 27 September will be an open / public workshop for the J
 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Yes | Yes | No | none |
 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Yes | Yes | No | none |
 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Yes | Yes | No | none |
+| Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Yes | Yes | Yes | none |
