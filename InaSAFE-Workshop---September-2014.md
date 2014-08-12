@@ -69,3 +69,4 @@ The open session on Sat 27 September will be an open / public workshop for the J
 | 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | none |
 | 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | none |
 | 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | none |
+| 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | none |
