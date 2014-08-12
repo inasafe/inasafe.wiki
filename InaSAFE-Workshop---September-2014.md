@@ -57,8 +57,7 @@ The open session on Sat 27 September will be an open / public workshop for the J
 **Note:** If you do not have write permissions for this table, please contact tim@kartoza.com or charlotte.morgan@ga.gov.au and request to be added to the table below (supplying details as needed).
 
 
-| No. | Name | Email |Session 1 | Session 2 | Session 3 | Comments |
-| -- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
+| No. | Name | Email | Session 1 | Session 2 | Session 3 | Comments |
 | 1 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
 | 3 | Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | Yes | none |
