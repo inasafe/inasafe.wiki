@@ -63,3 +63,4 @@ The open session on Sat 27 September will be an open / public workshop for the J
 | Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | Yes | none |
 | Akbar Gumbira | akbar.gumbira@aifdr.org | Yes | Yes | Yes | won't be coming for the weekend third session |
 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Yes | Yes | Yes | none |
+| Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Yes | Yes | No | none |
