@@ -58,7 +58,7 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 
 | No. | Name | Email | Session 1 | Session 2 | Session 3 | Comments |
-| -- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
+| --- | ---- | ----- | --------- | --------- | --------- | -------- |
 | 1 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
 | 3 | Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | none |
@@ -68,4 +68,4 @@ The open session on Sat 27 September will be an open / public workshop for the J
 | 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Yes | Yes | No | none |
 | 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Yes | Yes | No | none |
 | 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Yes | Yes | Yes | none |
-| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Yes | Yes | Yes | none|
+| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Yes | Yes | Yes | none |
