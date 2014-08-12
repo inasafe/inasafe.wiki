@@ -57,18 +57,18 @@ The open session on Sat 27 September will be an open / public workshop for the J
 **Note:** If you do not have write permissions for this table, please contact tim@kartoza.com or charlotte.morgan@ga.gov.au and request to be added to the table below (supplying details as needed).
 
 
-| # | Name | Email | S1 | S2 | S3 | Comments |
-| --- | ---- | ----- | --------- | --------- | --------- | -------- |
-| 1 | Tim Sutton | tim@kartoza.com | Y | Y | Y | none |
-| 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Y | Y | Y | none |
-| 3 | Kate Chapman | kate.chapman@hotosm.org | Y | Y | Y | none |
-| 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | Not available for weekend |
-| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | none |
-| 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | none |
-| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Y | Y | N | none |
-| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | none |
-| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | none |
-| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | none |
-| 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | none |
-| 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | none |
-| 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | none |
+| # | Name | Email | S1 | S2 | S3 | Comments | Invite |
+| --- | ---- | ----- | --------- | --------- | --------- | -------- | --- |
+| 1 | Tim Sutton | tim@kartoza.com | Y | Y | Y | none | ? |
+| 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Y | Y | Y | none | ? |
+| 3 | Kate Chapman | kate.chapman@hotosm.org | Y | Y | Y | none | ? |
+| 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | Not available for weekend | ? |
+| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | none | ? |
+| 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | none | ? |
+| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Y | Y | N | none | ? |
+| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | none | ? |
+| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | none | ? |
+| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | none | ? |
+| 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | none | ? |
+| 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | none | ? |
+| 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | none | ? |
