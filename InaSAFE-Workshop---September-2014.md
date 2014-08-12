@@ -60,4 +60,5 @@ The open session on Sat 27 September will be an open / public workshop for the J
 |------|-------|----|-----------|-----------|----------|
 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
+| Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | Yes | none |
 
