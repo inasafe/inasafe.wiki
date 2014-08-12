@@ -70,3 +70,5 @@ The open session on Sat 27 September will be an open / public workshop for the J
 | 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | none |
 | 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | none |
 | 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | none |
+| 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | none |
+| 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | none |
