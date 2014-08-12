@@ -58,9 +58,10 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 
 | No. | Name | Email | Session 1 | Session 2 | Session 3 | Comments |
+| -- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
 | 1 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
-| 3 | Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | Yes | none |
+| 3 | Kate Chapman | kate.chapman@hotosm.org | Yes | Yes | Yes | none |
 | 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Yes | Yes | Yes | won't be coming for the weekend third session |
 | 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Yes | Yes | Yes | none |
 | 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Yes | Yes | No | none |
