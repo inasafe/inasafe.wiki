@@ -56,7 +56,7 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 **Note:** If you do not have write permissions for this table, please contact tim@kartoza.com or charlotte.morgan@ga.gov.au and request to be added to the table below (supplying details as needed).
 
-| Name | Email |Session 1 | Session 2 | Session 3 | Comments |
+| Name | Email    |Session 1    | Session 2    | Session 3    | Comments    |Invitation Requested|
 |------|-------|----|-----------|-----------|----------|
 | Tim Sutton | tim@kartoza.com | Yes | Yes | Yes | none |
 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Yes | Yes | Yes | none |
