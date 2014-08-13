@@ -80,3 +80,5 @@ Column key:
 | 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | none | ? |
 | 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | none | ? |
 | 14 | Ismail Sunni | ismail@kartoza.com | Y | Y | Y | none | ? |
+| 15 |Whisnu Yonar | wyonar@pdc.org | Y | Y | Y | none | ? |
+| 16 | Noel Pitoy | noel.pitoy@gmail.com | Y | Y | Y | Not available for weekend | ? |
