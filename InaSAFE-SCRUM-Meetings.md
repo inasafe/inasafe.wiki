@@ -1,7 +1,7 @@
 We are using a variation of SCRUM (see links at the bottom of this page for links to an explanation of what SCRUM is). There are two main components to our SCRUM implementation:
 
 1. Monthly sprint planning meetings
-1. Weekly SCRUM meetings
+1. Daily SCRUM meeting room
 
 Our scrum board is at http://waffle.io/AIFDR/inasafe and the current status of the scrum board is:  [![Stories in Ready](https://badge.waffle.io/AIFDR/inasafe.svg?label=ready&title=Ready)](http://waffle.io/AIFDR/inasafe)
 
@@ -45,23 +45,20 @@ These meetings are aimed at developers and docs team, but all are welcome. If yo
 
 
 
-# Weekly SCRUM meetings
+# Daily SCRUM meeting room
 
 ## When
 
-Weekly SCRUM on **Monday mornings** at 
+Daily SCRUM on **every workday morning** at 
 
-* 06h00 GMT 
-* 8am SA Time 
-* 1pm JK Time 
-* 4pm Canberra Time
-* etc.
+* the time you start work for the day 
+
 
 **On the first monday of each month this meeting will be replaced by the Sprint planning meeting.**
 
 ## Where
 
-Via text chat on our hipchat channel: http://www.hipchat.com/gMIdPJ5Fw
+Via text chat on our hipchat channel: https://kartoza.hipchat.com/chat
 
 ## Meeting duration
 
@@ -71,15 +68,15 @@ Time capped to no more than 1 hour (ideally closer to 30min).
 
 To prepare for the meeting, you only need to answer these three questions:
 
-* what did you do last week?
-* what will you do this week?
+* what did you do yesterday?
+* what will you do today?
 * what impediments are blocking your progress?
 
 If you are unable to attend because of the inconvenient time, please feel free to submit your answers to the above questions by email if you still wish to participate (though we prefer live participation). If unable to attend, please send your summaries to  tim@kartoza.com and cc Charlotte.
 
 ## Who
 
-These meetings are aimed at developers and docs team, but all are welcome. If you attend the meeting you should be prepared to accept taking on issues - passive participation is discouraged.
+This daily SCRUM meeting room is aimed at developers and docs team, but all are welcome. If you are actively working on InaSAFE you should be prepared to record your intentions and accept taking on issues - passive participation is discouraged.
 
 
 
