@@ -82,3 +82,4 @@ Column key:
 | 14 | Ismail Sunni | ismail@kartoza.com | Y | Y | Y | none | ? |
 | 15 |Whisnu Yonar | wyonar@pdc.org | Y | Y | Y | none | ? |
 | 16 | Noel Pitoy | noel.pitoy@gmail.com | Y | Y | Y | Not available for weekend | ? |
+| 17 | Elida Nurrohmah | elida.nurrohmah@hotosm.org | Y | Y | N | none | ? |
