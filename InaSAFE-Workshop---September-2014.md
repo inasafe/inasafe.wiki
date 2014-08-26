@@ -85,3 +85,4 @@ Column key:
 | 16 | Noel Pitoy | noel.pitoy@gmail.com | Y | Y | Y | Not available for weekend | ? |
 | 17 | Elida Nurrohmah | elida.nurrohmah@hotosm.org | Y | Y | N | none | ? |
 | 18 | Marco Bernasocchi | marco@opengis.ch | N | Y | Y | TBC | ? |
+| 19 | Mahardika Fadmastuti | mahardika.fadmastuti@aifdr.org | Y | Y | Y | Not available for weekend | ? |
