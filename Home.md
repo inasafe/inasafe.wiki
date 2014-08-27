@@ -1,6 +1,3 @@
-Welcome to the inasafe wiki!
-
-
-# Contents
+* [Guidelines for this wiki](Wiki-Guidelines)
 
 WritingAnRFC
