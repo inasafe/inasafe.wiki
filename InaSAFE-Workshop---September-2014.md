@@ -35,6 +35,7 @@ Our proposed dates are:
 * requirements for new impact functions
 * determination of standardised Impact Function behaviours (e.g. buildings as proxies for people)
 * clipping, sampling and pre-processing of input data
+* DaLA (Assefa to lead discussion)
 * unified approach: polygon as hazard (https://github.com/AIFDR/inasafe/issues/949)
 * etc.
 
