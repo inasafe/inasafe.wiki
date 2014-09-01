@@ -87,3 +87,5 @@ Column key:
 | 17 | Elida Nurrohmah | elida.nurrohmah@hotosm.org | Y | Y | N | none | ? |
 | 18 | Marco Bernasocchi | marco@opengis.ch | N | Y | Y | TBC | ? |
 | 19 | Mahardika Fadmastuti | mahardika.fadmastuti@aifdr.org | Y | Y | N | none | ? |
+| 20 | Maning Sambale | emmanuel.sambale@gmail.com, emmanuelsambale@essc.org.ph | Y | Y | Y | none | Y |
+| 21 | Dianne Bencito | diannebencito@essc.org.ph | N | Y | Y | none | Y |
