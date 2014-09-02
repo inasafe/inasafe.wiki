@@ -1,10 +1,13 @@
-High level	
+# High level	
 
 @ismailsunni and @borysiasty on wizard
 @akbargumbira  on user map and realtime
 @cchristelis  and @mbernasocchi on bug fixes
 @timlinux on RFC's
 @iyan31 keeping track of docs to ensure they are tracking new wizard etc as it comes in
+
+
+# Meeting transcript
 
 ```
 Marco Bernasocchi
