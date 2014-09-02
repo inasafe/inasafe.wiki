@@ -6,11 +6,6 @@ We are using a variation of SCRUM (see links at the bottom of this page for link
 Our scrum board is at http://waffle.io/AIFDR/inasafe and the current status of the scrum board is:  [![Stories in Ready](https://badge.waffle.io/AIFDR/inasafe.svg?label=ready&title=Ready)](http://waffle.io/AIFDR/inasafe)
 
 
-# Job Sizes
-
-We are using the following job sizes for our burn down chart:
-
-
 # Monthly sprint planning meetings
 
 ## When
