@@ -54,7 +54,7 @@ Developers should create smaller tickets for 'big ticket items' and only tickets
 
 These meetings are aimed at developers and docs team, but all are welcome. If you attend the meeting you should be prepared to accept taking on issues - passive participation is discouraged.
 
-
+Read more about how to participate in a monthly sprint planning meeting here: http://scrummethodology.com/scrum-meetings/
 
 
 # Daily SCRUM meeting room
