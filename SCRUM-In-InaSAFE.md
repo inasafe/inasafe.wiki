@@ -61,12 +61,8 @@ These meetings are aimed at developers and docs team, but all are welcome. If yo
 
 ## When
 
-Daily SCRUM on **every workday morning** at 
+Daily SCRUM on **every workday morning** at the time you start work for the day 
 
-* the time you start work for the day 
-
-
-**On the first monday of each month this meeting will be replaced by the Sprint planning meeting.**
 
 ## Where
 
@@ -74,7 +70,7 @@ Via text chat on our hipchat channel: https://kartoza.hipchat.com/chat
 
 ## Meeting duration
 
-Time capped to no more than 1 hour (ideally closer to 30min).
+There is no actual meeting. You simply enter your state as described below into the channel. Do not use this channel for general discussions. It should take you 5 minutes at most to add you entry. Please also read the entries of your colleagues - it is a way for you to keep your fingers on the pulse of the project.
 
 ## Preparation
 
@@ -84,7 +80,23 @@ To prepare for the meeting, you only need to answer these three questions:
 * what will you do today?
 * what impediments are blocking your progress?
 
-If you are unable to attend because of the inconvenient time, please feel free to submit your answers to the above questions by email if you still wish to participate (though we prefer live participation). If unable to attend, please send your summaries to  tim@kartoza.com and cc Charlotte.
+Respond to these questions in the channel as per the following example:
+
+```
+	
+YESTERDAY (WEDNESDAY)
+--------------------------------
+1) Work on impact function registry (add parameter, and filtering)
+2) Meet with Tim and Borys related to impact function centric wizard
+
+TODAY (THURSDAY)
+-----------------------------
+1) Add string parameter
+
+BLOCKERS
+-----------------
+None
+```
 
 ## Who
 
