@@ -91,3 +91,5 @@ Column key:
 | 21 | Dianne Bencito | diannebencito@essc.org.ph | N | Y | Y | none | Y |
 | 22 | Jen Alconis | jen@noah.dost.gov.ph | Y | Y | N | none |  |
 | 23 | Noelyn Morales| noelyn34@gmail.com (NOAH) | N | Y | Y | none |  |
+| 24 | Yerola Sipayung| yerola.sipayung@wfp.org | Y | Y | Y | none | ? |
+| 25 | Hendry Yang| hendry.yang@wfp.org | Y | Y | Y | none | ? |
