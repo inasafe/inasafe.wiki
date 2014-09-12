@@ -60,7 +60,7 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 **Goal:** The session goal is to summarize what was done during the work shop and  highlights some of the decisions and upcoming features that will be available in InaSAFE
 
-Target audience: project managers and decision makers (with open participation from all team
+**Target audience:** project managers and decision makers (with open participation from all team
 members). 
 
 # Attendees
