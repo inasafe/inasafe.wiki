@@ -13,6 +13,7 @@ Our proposed dates are:
 * **Session 1:** High level strategic planning and roadmap session
 * **Session 2:** Architecture and Impact Function design session
 * **Session 3:** Coding and proof of concept session
+* **Session 4:** Wrap-up session
 
 # Sessions:
 
@@ -53,6 +54,14 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 **Target audience:** Software developers (with open participation)
 
+## Wrap-up session
+
+**Dates:** : Tuesday 30th (either morning or afternoon)
+
+**Goal:** The session goal is to summarize what was done during the work shop and  highlights some of the decisions and upcoming features that will be available in InaSAFE
+
+Target audience: project managers and decision makers (with open participation from all team
+members). 
 
 # Attendees
 
