@@ -49,7 +49,7 @@ Our proposed dates are:
 
 The session will also serve as a platform for deeper technical discussions about implementation and coding matters.
 
-The open session on Sat 27 September will be an open / public workshop for the Jakarta python developer community to build on the technical coding session held and hosted by AIFDR in June 2014. The goal of this workshop will be to further the incubation of in-country knowledge and expertise in QGIS plugin development (with the intent of fostering future InaSAFE developers from the local community). 
+The open session on Sat 27 September will be an open / public workshop for the Jakarta python developer community to build on the technical coding session held and hosted by AIFDR in June 2014 as well as the Code for Resilience event on InaSAFE held in May 2014 at BPBD and supported by GFDRR and the World Bank. The goal of this workshop will be to further the incubation of in-country knowledge and expertise in QGIS plugin development (with the intent of fostering future InaSAFE developers from the local community). 
 
 **Target audience:** Software developers (with open participation)
 
