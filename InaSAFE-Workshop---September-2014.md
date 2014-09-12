@@ -72,33 +72,34 @@ Column key:
 * **1**: Session 1
 * **2**: Session 2
 * **3**: Session 3
+* **4**: Session 4
 * **I**: Invite needed - enter Y here if you need an official invite for visa etc. purposes.
 
 
-| # | Name | Email | 1 | 2 | 3 | Comments | I |
-| --- | ---- | ----- | --------- | --------- | --------- | -------- | --- |
-| 1 | Tim Sutton | tim@kartoza.com | Y | Y | Y | none | ? |
-| 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Y | Y | Y | none | ? |
-| 3 | Kate Chapman | kate.chapman@hotosm.org | Y | Y | Y | none | ? |
-| 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | Not available for weekend | ? |
-| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | none | ? |
-| 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | none | ? |
-| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Y | Y | N | none | ? |
-| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | none | ? |
-| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | none | ? |
-| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | none | ? |
-| 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | none | ? |
-| 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | none | ? |
-| 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | none | ? |
-| 14 | Ismail Sunni | ismail@kartoza.com | Y | Y | Y | none | ? |
-| 15 |Whisnu Yonar | wyonar@pdc.org | Y | Y | Y | none | ? |
-| 16 | Noel Pitoy | noel.pitoy@gmail.com | Y | Y | Y | Not available for weekend | ? |
-| 17 | Elida Nurrohmah | elida.nurrohmah@hotosm.org | Y | Y | N | none | ? |
-| 18 | Marco Bernasocchi | marco@opengis.ch | N | Y | Y | TBC | ? |
-| 19 | Mahardika Fadmastuti | mahardika.fadmastuti@aifdr.org | Y | Y | N | none | ? |
-| 20 | Maning Sambale | emmanuel.sambale@gmail.com, emmanuelsambale@essc.org.ph | Y | Y | Y | none | Y |
-| 21 | Dianne Bencito | diannebencito@essc.org.ph | N | Y | Y | none | Y |
-| 22 | Jen Alconis | jen@noah.dost.gov.ph | Y | Y | N | none |  |
-| 23 | Noelyn Morales| noelyn34@gmail.com (NOAH) | N | Y | Y | none |  |
-| 24 | Yerola Sipayung| yerola.sipayung@wfp.org | Y | Y | Y | none | ? |
-| 25 | Hendry Yang| hendry.yang@wfp.org | Y | Y | Y | none | ? |
+| # | Name | Email | 1 | 2 | 3 | 4 | Comments | I |
+| --- | ---- | ----- | --------- | --------- | --------- | -------- | -------- |--- |
+| 1 | Tim Sutton | tim@kartoza.com | Y | Y | Y | | none | ? |
+| 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Y | Y | Y | | none | ? |
+| 3 | Kate Chapman | kate.chapman@hotosm.org | Y | Y | Y | | none | ? |
+| 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | | Not available for weekend | ? |
+| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | | none | ? |
+| 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | | none | ? |
+| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Y | Y | N | | none | ? |
+| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | | none | ? |
+| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | | none | ? |
+| 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | | none | ? |
+| 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | | none | ? |
+| 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | | none | ? |
+| 13 | Yewondwossen Assefa | yassefa@worldbank.org | Y | Y | Y | | none | ? |
+| 14 | Ismail Sunni | ismail@kartoza.com | Y | Y | Y | | none | ? |
+| 15 |Whisnu Yonar | wyonar@pdc.org | Y | Y | Y | | none | ? |
+| 16 | Noel Pitoy | noel.pitoy@gmail.com | Y | Y | Y | | Not available for weekend | ? |
+| 17 | Elida Nurrohmah | elida.nurrohmah@hotosm.org | Y | Y | N | | none | ? |
+| 18 | Marco Bernasocchi | marco@opengis.ch | N | Y | Y | | TBC | ? |
+| 19 | Mahardika Fadmastuti | mahardika.fadmastuti@aifdr.org | Y | Y | N | | none | ? |
+| 20 | Maning Sambale | emmanuel.sambale@gmail.com, emmanuelsambale@essc.org.ph | Y | Y | Y | | none | Y |
+| 21 | Dianne Bencito | diannebencito@essc.org.ph | N | Y | Y | | none | Y |
+| 22 | Jen Alconis | jen@noah.dost.gov.ph | Y | Y | N | | none |  |
+| 23 | Noelyn Morales| noelyn34@gmail.com (NOAH) | N | Y | Y | | none |  |
+| 24 | Yerola Sipayung| yerola.sipayung@wfp.org | Y | Y | Y | | none | ? |
+| 25 | Hendry Yang| hendry.yang@wfp.org | Y | Y | Y | | none | ? |
