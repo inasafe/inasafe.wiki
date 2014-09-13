@@ -106,14 +106,14 @@ The open session on Sat 27 September will be an open / public workshop for the J
 
 ## Wrap-up session
 
-**Dates:** : Tuesday 30th (either morning or afternoon)
+**Dates:** Tuesday 30th (either morning or afternoon)
 
-**Goal:** The session goal is to summarize what was done during the work shop and  highlights some of the decisions and upcoming features that will be available in InaSAFE
+**Goal:** The session goal is to summarize what was done during the work shop and  highlights some of the decisions and upcoming features that will be available in InaSAFE.
 
-**Target audience:** project managers and decision makers (with open participation from all team
+**Target audience:** Project managers and decision makers (with open participation from all team
 members). 
 
-# Attendees
+# List of Workshop Attendees
 
 **Note:** If you do not have write permissions for this table, please contact tim@kartoza.com or charlotte.morgan@ga.gov.au and request to be added to the table below (supplying details as needed).
 
