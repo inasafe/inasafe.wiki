@@ -71,11 +71,24 @@ Some ideas for BOF’s:
 * DaLA (Assefa to lead discussion)
 
 
-Spaces
+**Spaces**
 
 ![](https://www.lucidchart.com/publicSegments/view/54148cf8-6d84-4d71-9fe0-0ac80a00d7be/image.png)
 
 Each space will have a space form printed up and posted outside it for each day. Participants to fill in their names. If no / not enough participants register, the session will be cancelled. If more register than the room can handle, an attempt should be made to swap out with a larger space.
+
+Example Space form:
+
+Space Form: __________ September 2014 : Space __
+Only space 1 will be used in the morning 1 slot - it will be used for the group session.
+
+| Time slot | Topic | Participants (convenor underlined) |
+|-----------|-------|------------------------------------|
+| Morning 1 | Group session | Only space 1 is used for morning 1 |
+| Morning 2 |  |  |
+| Afternoon 1 |  |  |
+| Afternoon 2 |  |  |
+
 
 **Target audience:** Software developers and domain specialists (with open participation)
 
