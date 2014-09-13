@@ -17,7 +17,7 @@ Our proposed dates are:
 
 # Sessions:
 
-## High level strategic planning
+## Session 1: High level strategic planning
 
 **Date:** Mon 22 September, 2014
 
@@ -25,20 +25,50 @@ Our proposed dates are:
 
 **Target audience:** project managers and decision makers (with open participation from all team members).
 
+**Detail:** The goal here should be to produce a matrix of what the role player's plans are in terms of InaSAFE programs and software development so that we can ‘work smart’ by sharing the workload and not duplicating effort or derailing each other’s activities.
+
+So each participant should be thinking in terms of:
+
+* What activities are we undertaking that others in the room can benefit from (e.g. plans for a new impact function, user interface, training materials etc.)
+* Who in the room is doing things that we can use and benefit from? What input can we give them from our experiences to make their activities more useful to us.
+* What resources (financial, HR, knowledge, tools and materials) can we contribute to the collective in order to make InaSAFE more effective.
+
+You should come to the workshop ‘bringing something to the table’ - the aim is to improve the software and the programme through strategic planning to make it more effective and useful.
+
 ## Architecture and Impact Function design
 
 **Date:** Tue 23, Wed 24, Thur 25 September, 2014
 
 **Goal:** This three day session will be dedicated to defining the architecture of InaSAFE for the next year of development in terms of 'big ticket' items. These will include (but not limited to):
 
+This session is for developers and ‘power users’ who want to have a hand in shaping the development of InaSAFE. You do not need to be a programmer, but you should not be afraid to roll up your sleeves and dig into the technical details of the InaSAFE project.
+
+We will be using an 'unconference' format (see http://en.wikipedia.org/wiki/Unconference ). A number of 'spaces' will be available and a board outside each space will list ‘birds of a feather (BOF)’ sessions to be held in that space. On the start of each day we will have a group session (space 1) and then break out to BOF sessions. Spaces can be block booked (to e.g. occupy the whole afternoon or day) as needed.
+
+On the first day the group session will be used to layout the key architectural plans and requirements and to ‘recruit’ participants into the various BOF sessions. On the second and third day the first session will be a review session where convenors of the previous day’s BOF’s will report back on the work they have been doing and ask for feedback, help etc.
+
+The purpose of this workshop is to develop a number of RFC’s which describe in detail how various aspects of the InaSAFE project should be developed. For reference you may wish to look at our RFC writer’s guide (https://github.com/aifdr/inasafe/wiki/How-to-write-an-RFC). Session II is product oriented - that means you should attend the workshop with the expectation of actively contributing to the creation of one or more RFC’s. Please note that the RFC process is for ‘big picture items’ which means we do not typically want to hold a workshop on, for example, how a particular widget on a form behaves (just file an issue for that). More appropriate would be e.g. a proposal for a new impact function, or a proposal to change the structure of our documentation to make it easier to use. Below you will find a list of the suggested topics for RFC creation (but more may arise through the needs expressed from participants).
+
+Some ideas for BOF’s:
+
+* Standardisation and improvement of metadata in InaSAFE
+* Refactoring the safe package
+* Proposal to disband the use of gettext
+* Proposed new architecture for InaSAFE Realtime platform
+* The InaSAFE user map
+* How will we model people in buildings?
+* Integration of InaSAFE with InaWARE/PDC
+* How will we model land cover and what will the actions be?
+* How can we make actions more useful, localised (e.g. for a given country) and data driven?
+* Unification of hazard data as polygons (https://github.com/AIFDR/inasafe/issues/949)
+* What's wrong with raster resampling and what will we do to fix it?
+* What should a generic impact function do and how will we express it’s actions? 
+* What are the requirements for network analysis linking affected people and IDP’s?
 * wholesale adoption of QGIS libraries for GIS computational work to build a new 'slim core' package
-* cohesive metadata driven architecture
-* requirements for new impact functions
-* determination of standardised Impact Function behaviours (e.g. buildings as proxies for people)
-* clipping, sampling and pre-processing of input data
+* Requirements for new impact functions
+* Determination of standardised Impact Function behaviours (e.g. buildings as proxies for people)
+* Clipping, sampling and pre-processing of input data
 * DaLA (Assefa to lead discussion)
-* unified approach: polygon as hazard (https://github.com/AIFDR/inasafe/issues/949)
-* etc.
 
 **Target audience:** Software developers and domain specialists (with open participation)
 
