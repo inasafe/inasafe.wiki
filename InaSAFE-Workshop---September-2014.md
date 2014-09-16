@@ -134,9 +134,9 @@ Column key:
 | 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | | Not available for weekend | ? |
 | 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | | none | ? |
 | 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | | none | ? |
-| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | Y | Y | N | | none | ? |
-| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | Y | Y | N | | none | ? |
-| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | Y | Y | Y | | none | ? |
+| 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | N | Y | N | | none | ? |
+| 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | N | Y | N | | none | ? |
+| 9 | Ranie Dwi Anugrah | ranie.dwi.anugrah@hotosm.org | N | Y | Y | | none | ? |
 | 10 | Adityo Dwijananto | adityo.dwijananto@hotosm.org | Y | Y | Y | | none | ? |
 | 11 | Vasanthi Hargyono | vasanthi.hargyono@hotosm.org | Y | Y | N | | none | ? |
 | 12 | Ariel Nunez | anunezgomez@worldbank.org | Y | Y | Y | | none | ? |
