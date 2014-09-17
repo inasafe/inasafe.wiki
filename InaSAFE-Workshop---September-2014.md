@@ -155,3 +155,4 @@ Column key:
 | 25 | Hendry Yang| hendry.yang@wfp.org | Y | Y | Y | | none | ? |
 | 26 | Emir Hartato | emir.hartato@hotosm.org | N | Y | N | | will attend from 24th Sept | ? |
 | 27 | Faizal Thamrin | thamrinf@un.org | Y | Y | Y | | none | ? |
+| 28 | Dian Oktiari | dian.oktiari@gmail.com | Y | ? | ? | | none | ? |
