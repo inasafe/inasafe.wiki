@@ -132,7 +132,7 @@ Column key:
 | 2 | Charlotte Morgan | charlotte.morgan@ga.gov.au | Y | Y | Y | | none | ? |
 | 3 | Kate Chapman | kate.chapman@hotosm.org | Y | Y | Y | | none | ? |
 | 4 | Akbar Gumbira | akbar.gumbira@aifdr.org | Y | Y | Y | | Not available for weekend | ? |
-| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | Y | | none | ? |
+| 5 | Yantisa Akhadi | yantisa.akhadi@hotosm.org | Y | Y | N | | none | ? |
 | 6 | Harry Mahardhika Machmud | harry.mahardhika@hotosm.org | Y | Y | N | | none | ? |
 | 7 | Wulansari Khairunisa | wulan.khairunisa@hotosm.org | N | Y | N | | none | ? |
 | 8 | Dewi Sulistioningrum | dewi.sulistioningrum@hotosm.org | N | Y | N | | none | ? |
