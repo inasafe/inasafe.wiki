@@ -69,6 +69,7 @@ Some ideas for BOF’s:
 * Determination of standardised Impact Function behaviours (e.g. buildings as proxies for people)
 * Clipping, sampling and pre-processing of input data
 * DaLA (Assefa to lead discussion)
+* IF for flood hazard with categorical values (#1105, #1091)
 
 
 **Spaces**
