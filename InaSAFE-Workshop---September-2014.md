@@ -49,6 +49,15 @@ On the first day the group session will be used to layout the key architectural 
 
 The purpose of this workshop is to develop a number of RFC’s which describe in detail how various aspects of the InaSAFE project should be developed. For reference you may wish to look at our RFC writer’s guide (https://github.com/aifdr/inasafe/wiki/How-to-write-an-RFC). Session II is product oriented - that means you should attend the workshop with the expectation of actively contributing to the creation of one or more RFC’s. Please note that the RFC process is for ‘big picture items’ which means we do not typically want to hold a workshop on, for example, how a particular widget on a form behaves (just file an issue for that). More appropriate would be e.g. a proposal for a new impact function, or a proposal to change the structure of our documentation to make it easier to use. Below you will find a list of the suggested topics for RFC creation (but more may arise through the needs expressed from participants).
 
+BOF Sessions:
+
+Tuesday:
+
+Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
+--------|---------|---------|---------|---------|---------
+1       | Landcover |         |    Population     |    Philippines     | |
+2       |   Unification of Hazard data to polygons      |  | Reporting |  WebSAFE |  |
+
 Some ideas for BOF’s:
 
 * Standardisation and improvement of metadata in InaSAFE
