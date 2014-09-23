@@ -156,4 +156,4 @@ Column key:
 | 26 | Emir Hartato | emir.hartato@hotosm.org | N | Y | N | | will attend from 24th Sept | ? |
 | 27 | Faizal Thamrin | thamrinf@un.org | Y | Y | Y | | none | ? |
 | 28 | Dian Oktiari | dian.oktiari@gmail.com | Y | ? | ? | | none | ? |
-| 2| 9 Intan Pujawati | intan.pujawati@big.go.id | N | Y | N | | none | ? |
+| 29 | Intan Pujawati | intan.pujawati@big.go.id | N | Y | N | | none | ? |
