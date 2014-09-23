@@ -70,6 +70,8 @@ Some ideas for BOF’s:
 * Clipping, sampling and pre-processing of input data
 * DaLA (Assefa to lead discussion)
 * IF for flood hazard with categorical values (#1105, #1091)
+* Ways to integrate InaSAFE to PH LGU disaster preparedness journal
+* Data format translation (raster to vector, resampling, etc.)
 
 
 **Spaces**
