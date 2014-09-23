@@ -67,7 +67,7 @@ Some ideas for BOF’s:
 * The InaSAFE user map
 * How will we model people in buildings?
 * Integration of InaSAFE with InaWARE/PDC - Wednesday pm
-* How will we model land cover and what will the actions be?
+* How will we model land cover and what will the actions be? (issue#1216)
 * How can we make actions more useful, localised (e.g. for a given country) and data driven?
 * Unification of hazard data as polygons (https://github.com/AIFDR/inasafe/issues/949)
 * What's wrong with raster resampling and what will we do to fix it?
@@ -78,10 +78,9 @@ Some ideas for BOF’s:
 * Determination of standardised Impact Function behaviours (e.g. buildings as proxies for people)
 * Clipping, sampling and pre-processing of input data
 * DaLA (Assefa to lead discussion)
-* IF for flood hazard with categorical values (#1105, #1091)
+* IF for flood hazard with categorical values (issue#1105, #1091)
 * Ways to integrate InaSAFE to PH LGU disaster preparedness journal
 * Data format translation (raster to vector, resampling, etc.)
-* land cover data
 * Categorical data
 
 
