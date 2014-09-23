@@ -57,7 +57,7 @@ Some ideas for BOF’s:
 * Proposed new architecture for InaSAFE Realtime platform
 * The InaSAFE user map
 * How will we model people in buildings?
-* Integration of InaSAFE with InaWARE/PDC
+* Integration of InaSAFE with InaWARE/PDC - Wednesday pm
 * How will we model land cover and what will the actions be?
 * How can we make actions more useful, localised (e.g. for a given country) and data driven?
 * Unification of hazard data as polygons (https://github.com/AIFDR/inasafe/issues/949)
