@@ -71,8 +71,8 @@ Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
 1       | Metadata needs |         |         |         | 
-2       |        |   DaLA      |         |         |  
-3       | metadata tech        |         |         |         |  
+2       | metadata tech  |   DaLA      |         |         |  
+3       |         |         |         |         |  
 
 Some ideas for BOF’s:
 
