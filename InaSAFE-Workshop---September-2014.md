@@ -63,7 +63,7 @@ Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
 1       |         |         |         |         | 
-2       |         |         |         |         |  
+2       | Catgerical hazards        |         |         |         |  
 3       |         |         |         |         |  
 
 **Thursday**:
