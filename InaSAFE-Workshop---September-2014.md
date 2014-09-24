@@ -64,15 +64,15 @@ Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
 1       | Documentation |  Categorical hazards [ESSC notes](https://hackpad.com/Categorical-Hazard-eexQw2gveAF)|  |     | 
 2       | InaSAFE as a service | landslide and new IF | people in buildings | |
-3       | Metadata needs | network analysis linking    |         |         |  
+3       |  | network analysis linking    |         |         |  
 
 **Thursday**:
 
 Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
-1       | metadata tech |         |         |         | 
-2       | DaLA       |         |         |         |  
-3       |         |         |         |         |  
+1       | Metadata needs |         |         |         | 
+2       |        |   DaLA      |         |         |  
+3       | metadata tech        |         |         |         |  
 
 Some ideas for BOF’s:
 
