@@ -74,7 +74,7 @@ Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 2       |    |   DaLA      |        |         |  
 3       |  Metadata Basics        |       |         |         | 
 
-**Thursday*:
+**Friday**:
 
 Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
