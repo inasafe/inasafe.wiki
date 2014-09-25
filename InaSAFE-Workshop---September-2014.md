@@ -72,7 +72,7 @@ Session | Space 1 | Space 2 | Space 3 | Space 4 | Space 5
 --------|---------|---------|---------|---------|---------
 1       | Metadata needs |         |         |         | 
 2       | metadata tech  |   DaLA      |         |         |  
-3       |         |         |         |         |  
+3       |         |To rasterise or interpolate, categorical & continuous data      |         |         |  
 
 Some ideas for BOF’s:
 
