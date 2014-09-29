@@ -15,6 +15,7 @@
 * [In progress] Proposal  / prototype for refactored core
 * [In progress] Transition user map to Django based app to cater for extended requirements from Kristy.
 * [x] Release updated version of Realtime
+* [In progress] Categorical impact function
 
 **Feature freeze**: End October
 **Post QA & docs release**: End November
