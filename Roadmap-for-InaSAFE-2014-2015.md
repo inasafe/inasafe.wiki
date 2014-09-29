@@ -1,3 +1,11 @@
+# Version 2.1.1
+
+- [ ] Bug fix release for InaSAFE 2.1
+- [ ] @ismailsunni to backport fixes from develop
+- [ ] @ismailsunni to maintain a changelog of all fixes backported
+
+**ETA: Mid October**
+
 
 # Version 2.2
 
@@ -8,7 +16,8 @@
 * [In progress] Transition user map to Django based app to cater for extended requirements from Kristy.
 * [x] Release updated version of Realtime
 
-**ETA: End September (revised from end August 2014)**
+**Feature freeze**: End October
+**Post QA & docs release**: End November
 
 # Version 2.3
 
