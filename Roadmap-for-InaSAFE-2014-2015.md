@@ -26,7 +26,8 @@
 * Metadata standardisation part 2 (Charlotte et al. complete review and update of metadata in collaboration with kartoza).
 * Wizard for data driven analysis
 * Support for user defined analysis extent by bounding box
-* Scoping / RFC for Land Cover impact (led by Charlotte)
+* Scoping / RFC for people in buildings (led by Charlotte / Dika)
+* Scoping / RFC for Land Cover impact (led by Fredy)
 * Scoping / RFC for Tsunami impact (led by Charlotte)
 * Initial implementation of realtime Django APP (with pager style reporting)
 
@@ -48,7 +49,7 @@
 
 * Support for generic impact functions
 * Improved raster resampling implementation
-* Scoping / RFC for people in buildings (led by Charlotte)
+*
 * Scoping / RFC for network analysis on OSM roads (led by Tim)
 * Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
