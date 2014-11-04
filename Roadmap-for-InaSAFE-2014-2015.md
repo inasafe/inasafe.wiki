@@ -11,7 +11,7 @@
 
 - [x] Transition to SCRUM like workflow 
 * [In progress] Metadata standardisation part 1 (use same system as IF metadata for processing tools, IF parameters, impact summary etc.)
-* [In progress] Wizard for function driven analysis
+* [In progress] Wizard for function driven analysis - **deferred to version 2.3**
 * [In progress] Proposal  / prototype for refactored core
 * [In progress] Transition user map to Django based app to cater for extended requirements from Kristy.
 * [x] Release updated version of Realtime
@@ -24,26 +24,28 @@
 # Version 2.3
 
 * Metadata standardisation part 2 (Charlotte et al. complete review and update of metadata in collaboration with kartoza).
+* Wizard for function driven analysis - **deferred from version 2.2**
 * Wizard for data driven analysis
 * Support for user defined analysis extent by bounding box
 * Scoping / RFC for people in buildings (led by Charlotte / Dika)
 * Scoping / RFC for Land Cover impact (led by Fredy)
 * Scoping / RFC for Tsunami impact (led by Charlotte)
 * Initial implementation of realtime Django APP (with pager style reporting)
+* Soft coding attribute selection for exposure and hazard data
 
-**Feature freeze**: End November
-**Post QA & docs release**: End December
+**Feature freeze**: End December
+**Post QA & docs release**: End January 2015
 
 # Version 2.4
 
-* Support for user input to minimum needs, post processors and aggregation layers
-* Soft coding attribute selection for exposure and hazard data
+* Support for user input to minimum needs(already started in 2.2), post processors and aggregation layers 
 * Land cover impact function
 * Tsunami impact function
 * Scoping / RFC for generic impact functions
 * Initial InaWARE / PDC integration (using Django app from milestone 2.3)
 
 **ETA: End November 2014**
+**Post QA & docs release**: End January 2015
 
 # Version 2.5
 
