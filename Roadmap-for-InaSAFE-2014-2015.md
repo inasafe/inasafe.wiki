@@ -44,8 +44,8 @@
 * Scoping / RFC for generic impact functions
 * Initial InaWARE / PDC integration (using Django app from milestone 2.3)
 
-**ETA: End November 2014**
-**Post QA & docs release**: End January 2015
+**ETA: End Feb 2015**
+**Post QA & docs release**: End March 2015
 
 # Version 2.5
 
@@ -55,7 +55,7 @@
 * Scoping / RFC for network analysis on OSM roads (led by Tim)
 * Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
-**ETA: End January 2015**
+**ETA: End April 2015**
 
 # Version 2.6
 
@@ -64,10 +64,4 @@
 * Maintenance and extension of realtime system
 * Full documentation revision
 
-**ETA: End March 2015**
-
-# Version 3.0
-
-* Minor tweaks and enhancements, carry over from delayed items in previous iterations.
-
-**ETA: End May 2015**
+**ETA: End June 2015**
