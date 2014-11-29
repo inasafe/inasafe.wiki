@@ -1,6 +1,6 @@
 # Introduction
 
-It has become an issue that our tests take so long - it slows down development and especially the release process where every small change needs ~1 hour of wait time while tests run. We should be able to run tests really quickly and be agile in our development. In this page I present an analysis of things that cause friction in the product release cycle, with proposed improvements.
+It has become an issue that our tests take so long - it slows down development and especially the release process where every small change needs ~1 hour of wait time while tests run. We should be able to run tests really quickly and be agile in our development. In this page I present an analysis of things that cause friction in the product release cycle, with proposed improvements. Things have got to the point where often we are spending more time maintaining tests than writing new features and fixing bugs. So lets fix that!
 
 # Slow tests
 
