@@ -83,6 +83,3 @@ timlinux@overhang:~/dev/python$ du -sh /tmp/inasafe/
 
 * After doing the refactoring outlined in this document, create a new repository (e.g. http://github.com/AIFDR/inasafe3) which contains and export / import of the code base (thus truncating all history.
 * Rename all new releases of InaSAFE from version 2.x to 3.x and base them on the new code base
-
-
-* 
