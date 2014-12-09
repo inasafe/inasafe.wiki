@@ -10,9 +10,9 @@
 # Version 2.2
 
 - [x] Transition to SCRUM like workflow 
-- [In progress] Metadata standardisation part 1 (use same system as IF metadata for processing tools, IF parameters, impact summary etc.)
-- [In progress] Wizard for function driven analysis - **deferred to version 2.3**
-- [In progress] Proposal  / prototype for refactored core
+- [x] Metadata standardisation part 1 (use same system as IF metadata for processing tools, IF parameters, impact summary etc.)
+- [ ] Wizard for function driven analysis - **deferred to version 2.3**
+- [X] Proposal  / prototype for refactored core
 - [In progress] Transition user map to Django based app to cater for extended requirements from Kristy.
 - [x] Release updated version of Realtime
 - [x] Categorical impact function
@@ -23,6 +23,7 @@
 
 # Version 2.3
 
+- [ ] Proposal  / prototype for refactored core
 - [ ] Metadata standardisation part 2 (Charlotte et al. complete review and update of metadata in collaboration with kartoza).
 - [ ] Wizard for function driven analysis - **deferred from version 2.2**
 - [ ] Wizard for data driven analysis
