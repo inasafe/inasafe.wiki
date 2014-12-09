@@ -18,6 +18,7 @@
 - [x] Support for user input to minimum needs
 
 **Feature freeze**: End October
+
 **Post QA & docs release**: End November
 
 # Version 2.3
@@ -35,6 +36,7 @@
 - [ ] Soft coding attribute selection for exposure and hazard data
 
 **Feature freeze**: End December
+
 **Post QA & docs release**: End January 2015
 
 # Version 2.4
@@ -45,7 +47,8 @@
 - [ ] Scoping / RFC for generic impact functions
 - [ ] Initial InaWARE / PDC integration (using Django app from milestone 2.3)
 
-**ETA: End Feb 2015**
+**ETA**: End Feb 2015
+
 **Post QA & docs release**: End March 2015
 
 # Version 2.5
@@ -55,7 +58,7 @@
 - [ ] Scoping / RFC for network analysis on OSM roads (led by Tim)
 - [ ] Extension to PDC / InaWARE support (automatic publishing of realtime reports to InaWARE)
 
-**ETA: End April 2015**
+**ETA**: End April 2015
 
 # Version 2.6
 
@@ -64,4 +67,4 @@
 - [ ] Maintenance and extension of realtime system
 - [ ] Full documentation revision
 
-**ETA: End June 2015**
+**ETA**: End June 2015
