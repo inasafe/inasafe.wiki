@@ -19,3 +19,4 @@ List of retired impact function and its gist location:
 17. VolcanoPopulationImpactFunction : https://gist.github.com/ismailsunni/ea8c319b850c1f184d32
 18. TsunamiBuildingImpactFunction : https://gist.github.com/ismailsunni/f8760f5f0744e3b8e816
 19. TsunamiPopulationImpactFunction : https://gist.github.com/ismailsunni/636666ef91671fd92c03
+20. [disabled] ITBEarthquakeBuildingDamageFunction : https://gist.github.com/ismailsunni/07124f70ab8a5cc8eabb
