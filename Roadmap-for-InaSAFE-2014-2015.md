@@ -12,6 +12,7 @@
 - [x] Transition to SCRUM like workflow 
 - [x] Metadata standardisation part 1 (use same system as IF metadata for processing tools, IF parameters, impact summary etc.)
 - -- Wizard for function driven analysis - **deferred to version 2.3**
+- [X] Support for user defined analysis extent by bounding box
 - [X] Proposal  / prototype for refactored core
 - [x] Release updated version of Realtime
 - [x] Categorical impact function
@@ -28,7 +29,7 @@
 - [ ] Metadata standardisation part 2 (Charlotte et al. complete review and update of metadata in collaboration with kartoza).
 - [ ] Wizard for function driven analysis - **deferred from version 2.2**
 - [ ] Wizard for data driven analysis
-- [ ] Support for user defined analysis extent by bounding box
+- [ ] Support for user defined analysis extent by bounding box - save and load extents
 - [ ] Scoping / RFC for people in buildings (led by Charlotte / Dika)
 - [ ] Scoping / RFC for Land Cover impact (led by Fredy)
 - [ ] Scoping / RFC for Tsunami impact (led by Charlotte)
