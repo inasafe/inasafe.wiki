@@ -9,6 +9,13 @@
 
 * [2014/2015 Roadmap for InaSAFE](Roadmap-for-InaSAFE-2014-2015)
 
+## Thanks
+
+As the |project_name| project is fully opensource we'd like to thank
+`JetBrains <http://www.jetbrains.com/>`_ for giving a licence for
+their great IDE `PyCharm <http://www.jetbrains.com/pycharm/>`_ for
+free to support the opensource community.
+
 ## Requests for comments (RFC's)
 
 RFC's are documents that describe proposals and plans for major new features and architectural changes. Basically anything that has a broad impact on the project should first be described and agreed apon by means of an RFC. Please read our [how to guide](How-to-write-an-RFC) for writing RFC's before creating a new one.
