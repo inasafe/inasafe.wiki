@@ -12,8 +12,8 @@
 ## Thanks
 
 As the |project_name| project is fully opensource we'd like to thank
-`JetBrains <http://www.jetbrains.com/>`_ for giving a licence for
-their great IDE `PyCharm <http://www.jetbrains.com/pycharm/>`_ for
+[Jetbrains](http://www.jetbrains.com/) for giving a licence for
+their great IDE [PyCharm](http://www.jetbrains.com/pycharm/) for
 free to support the opensource community.
 
 ## Requests for comments (RFC's)
