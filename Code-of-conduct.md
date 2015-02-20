@@ -6,3 +6,6 @@ We are a community made up of diverse people from diverse backgrounds. We want t
 * Do not make (http://en.wikipedia.org/wiki/Ad_hominem)[ad-hominem] attacks on your team mates based on their gender, ethnicity, body shape or other physical attributes - we are all different and its just not cool.
 * We are a team made up of people with different skills and capabilities - do not make derogatory comments your team mates work - help them to fix it or try to understand why they implemented it in the way they have.
 * If you have an issue with someone in the team that you can't resolve directly with an amicable conversation, ask the team leader or someone else you trust to intervene on your behalf.
+
+
+Above all we encourage you to not take life too seriously, have a little fun while you work, but not at the self esteem of your teammates, or the good name of the project.
