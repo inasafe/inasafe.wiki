@@ -2,7 +2,7 @@
 
 We are a community made up of diverse people from diverse backgrounds. We want to work in a harmonious atmosphere and be respectful to differing points of view and cultures. As such we ask all community members to abide by the following code of conduct:
 
-* Do not verbally abuse your team mates. If you have a problem, take it off-list and express your concerns in a clear, non-emotional way so that they can understand what the issue is and address it.
+* Do not verbally abuse your team mates. If you have a problem, take it off-list and express your concerns in a clear, non-emotional way so that they can understand what the issue is and address it. 
 * If the conversation in a chat room or email thread is becoming uncomfortable for you, use a frowny face emoticon to let others know.
 * Do not use profanity or foul language in public discussions - it may offend others and makes the project as a whole look bad.
 * Do not make (http://en.wikipedia.org/wiki/Ad_hominem)[ad-hominem] attacks on your team mates based on their gender, ethnicity, body shape or other physical attributes - we are all different and its just not cool.
