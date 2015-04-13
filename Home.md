@@ -17,6 +17,15 @@ Next you should probably read the platform specific notes so that you can see ho
 * [Windows development setup](Development-under-Windows)
 * [Mac developmnent setup](Development-on-OSX)
 
+The release management process is documented here:
+
+* [Preparing a test build](Preparing-test-builds)
+* [Preparing a release](Preparing-a-release)
+
+# Project milestones
+
+The planning for InaSAFE future releases and features is done on the [github milestones page](https://github.com/AIFDR/inasafe/milestones).
+
 ## Guidelines
 
 * [Guidelines for this wiki](Wiki-Guidelines)
@@ -24,9 +33,7 @@ Next you should probably read the platform specific notes so that you can see ho
 * [SCRUM Guidelines](SCRUM-In-InaSAFE)
 * [Team Responsibilities](InaSAFE-Team-Responsibilities)
 
-## Project roadmaps
 
-* [2014/2015 Roadmap for InaSAFE](Roadmap-for-InaSAFE-2014-2015)
 
 ## Thanks
 
