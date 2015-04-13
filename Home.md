@@ -37,7 +37,7 @@ The planning for InaSAFE future releases and features is done on the [github mil
 
 ## Thanks
 
-As the |project_name| project is fully opensource we'd like to thank
+As the InaSAFE project is fully open source we'd like to thank
 [Jetbrains](http://www.jetbrains.com/) for giving a licence for
 their great IDE [PyCharm](http://www.jetbrains.com/pycharm/) for
 free to support the opensource community.
