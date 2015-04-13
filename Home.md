@@ -22,6 +22,10 @@ The release management process is documented here:
 * [Preparing a test build](Preparing-test-builds)
 * [Preparing a release](Preparing-a-release)
 
+Using experimental builds:
+
+We provide experimental builds for InaSAFE - see [testing using experimental builds](experimental-builds) for details.
+
 # Project milestones
 
 The planning for InaSAFE future releases and features is done on the [github milestones page](https://github.com/AIFDR/inasafe/milestones).
