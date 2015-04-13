@@ -4,18 +4,23 @@ In this document we will walk you through the different activities you will need
 
 ## Installation of version control tools
 
-### Setup GitHub for OSX
+### Setup Git for OSX
 
 To check out the code for development, you first need to install a git client.
+
+**Option 1:**
+
 You can get detailed instructions including a native OSX client here:
 https://help.github.com/articles/set-up-git#platform-mac
+
+
+**Option 2:**
 
 More simply, on Yosemite or newer versions of OSX, just type ``git`` in a console window and you will be prompted to install xcode (which will provide git and other useful developer tools).
 
 ## Check out the code and the test data
 
-In this section we actually check out the source code and the test data
-using the tools we installed above.
+In this section we actually check out the source code and the test data using the tools we installed above.
 
 ### Clone the code repository
 
@@ -45,8 +50,7 @@ When the final command above runs, you should see something like this in the con
 ```
 
 
-Checkout the test data
-......................
+### Checkout the test data
 
 The repository can now be cloned by issuing the commands listed below.
 
@@ -55,7 +59,7 @@ The repository can now be cloned by issuing the commands listed below.
    git clone https://<your username>@github.com/AIFDR/inasafe_data.git inasafe_data
 ```
 
-**Note**: The items in angle brackets above should be replaced with your personal details as required.
+**Note:** The items in angle brackets above should be replaced with your personal details as required.
 
 When the final command above runs, you should see something like this in the console when the clone process is completed
 
@@ -85,12 +89,9 @@ run on OSX without first installing XCode and the XCode command line tools. Even
 make installed the OSX environment does not yes have feature parity with the
 Linux platform.
 
-### Command line environment setup
+## Command line environment setup
 
-A command line environment is useful for running unit tests and for developing
-and testing standalone scripts written to use the |project_name| libraries. Under
-OSX you need to ensure that your environment is properly configured in order to
-find QGIS and its libraries.
+A command line environment is useful for running unit tests and for developing and testing standalone scripts written to use the |project_name| libraries. Under OSX you need to ensure that your environment is properly configured in order to find QGIS and its libraries.
 
 We have provided scripts that do this as :file:`run-make-osx.sh`,
 :file:`run-test-osx.sh` and :file:`run-env-osx.sh`.
@@ -100,88 +101,76 @@ We have provided scripts that do this as :file:`run-make-osx.sh`,
 The first two scripts mentioned above can be used to run make commands (e.g.
 ```./runmake-osx.sh pylint``` will do the pylint checks). The last script can be
 used to add the QGIS options needed to use QGIS python bindings to your python path
-like this::
+like this
 
+```
     source run-env-osx.sh
+```
 
-Which should produce output like this::
+Which should produce output like this:
 
+
+```
     QGIS PATH: /Applications/QGIS.app/contents/MacOS
     PYTHON PATH: :/Applications/QGIS.app/Contents/Resources/python:/Library/Frameworks/
     GDAL.framework/Versions/1.10/Python/2.7/site-packages
+```
 
-Verifying your system path
-..........................
+### Verifying your system path
 
 To verify your path, launch your python shell (by typing ```python``` at the prompt).
 Now enter the follow simple script which will do a simple test to see if you can import
-the QGIS libs::
+the QGIS libs:
 
+```
    from qgis.core import *
    exit()
+```
 
-Assuming you get no error messages, you have a functional python command
-line environment which you can use to test QGIS functionality with.
+Assuming you get no error messages, you have a functional python command line environment which you can use to test QGIS functionality with.
 
-.. _osx-nose-setup:
+## Nose testing tools
 
-Nose testing tools
-------------------
+## Installing pip
 
-.. _osx-pip-setup:
+Use easy setup to install pip (assuming it is not already present):
 
-Installing pip
-..............
-
-Use easy setup to install pip (assuming it is not already present)::
-
+```
    sudo easy_install pip
+```
 
 
-Installing nose
-...............
+## Installing nose
 
-`Nose <http://somethingaboutorange.com/mrl/projects/nose/>`_ is a tool for
-automation of running python unit tests. With nose you can run a whole batch
-of tests in one go. With the nosecover plugin you can also generate coverage
-reports which will indicate how many lines of your code actually have been
+[Nose](http://somethingaboutorange.com/mrl/projects/nose/>) is a tool for automation of running python unit tests. With nose you can run a whole batch of tests in one go. With the nosecover plugin you can also generate coverage reports which will indicate how many lines of your code actually have been
 tested.
 
-To install these tools do::
+To install these tools do:
 
+```bash
    sudo pip install nose nose-cov
+```
 
-Running tests using nose
-........................
+## Running tests using nose
 
-Once they are installed, you can run the nose tests from OSX by going to
-the plugin directory/inasafe-dev folder and running::
+Once they are installed, you can run the nose tests from OSX by going to the plugin directory/inasafe-dev folder and running:
 
+```
    ./run-test-osx.sh
+```
 
-.. note:: The tests do not all run successfully on OSX yet - we are working
-   to remedy this.
+**Note**:: The tests do not all run successfully on OSX yet - we are working to remedy this.
 
-PyCharm Setup
--------------
+# PyCharm Setup
 
-`PyCharm <http://www.jetbrains.com/pycharm/>`_ is our preferred and supported
-IDE for |project_name|.
-Although the software is not free, as |project_name| is an open source
-project, |project_name| developers may use PyCharm without charge - please
-contact the project team for details on how to activate your copy.
+[PyCharm](http://www.jetbrains.com/pycharm/) is our preferred and supported IDE for InaSAFE. Although the software is not free, as |project_name| is an open source project, InaSAFE developers may use PyCharm without charge - please contact the project team for details on how to activate your copy.
 
-To set up PyCharm on OSX you should first download and install your copy as
-per the instructions on the PyCharm web site as linked in the paragraph above.
+To set up PyCharm on OSX you should first download and install your copy as per the instructions on the PyCharm web site as linked in the paragraph above. After PyCharm is installed (you will need to install a JDK too - PyCharm will direct you to install it with an appropriate link).
 
-We store the PyCharm .idea directory in the source of |project_name| so using
-|project_name| should simply be a question of opening the inasafe-dev
-directory that you checked out earlier and making the following small
-configuration changes:
-
+**Note:** We do not store the PyCharm .idea directory in the source of InaSAFE, so make sure to set your git rules to ignore it. After installing PyCharm, open it and open the InaSAFE checkout folder. 
 
 1) Create a new python environment profile in
-:menuselection:`Settings --> Project Interpreter --> Python Interpreters` called
+:menuselection:`Prefer --> Project Interpreter --> Python Interpreters` called
 :kbd:`Python with QGIS 1.8 libs` and add the following paths to it::
 
   /Applications/QGIS.app/Contents/Resources/python
