@@ -15,7 +15,7 @@ Next you should probably read the platform specific notes so that you can see ho
 
 * [Linux development setup](Development-on-Linux)
 * [Windows development setup](Development-under-Windows)
-* [Mac developmnent setup(Development-on-OSX)
+* [Mac developmnent setup](Development-on-OSX)
 
 ## Guidelines
 
