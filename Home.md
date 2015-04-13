@@ -1,3 +1,17 @@
+# InaSAFE Wiki
+
+## What is this wiki for?
+
+This wiki contains content mainly of interest to developers and contributors to the [InaSAFE](http://inasafe.org) project. For more general information about InaSAFE, including links to tutorials, media, news etc. please refer to the home page at http://inasafe.org.
+
+## Developer documentation
+
+This section links to pages that will help you get started as a developer in the InaSAFE project. Please read the documentation carefully and provide fixes if you find outdated or inaccurate material.
+
+* [Code of conduct](Code-of-conduct) - please read and abide by this - it contains important social guidelines that will ensure that your participation in InaSAFE is happy and friction free.
+* [Coding standards](Coding-Standards) - this is our second most important document after our code of conduct. It details our expectations of how your code should be formatted and presented.
+
+
 ## Guidelines
 
 * [Guidelines for this wiki](Wiki-Guidelines)
