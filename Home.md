@@ -11,6 +11,11 @@ This section links to pages that will help you get started as a developer in the
 * [Code of conduct](Code-of-conduct) - please read and abide by this - it contains important social guidelines that will ensure that your participation in InaSAFE is happy and friction free.
 * [Coding standards](Coding-Standards) - this is our second most important document after our code of conduct. It details our expectations of how your code should be formatted and presented.
 
+Next you should probably read the platform specific notes so that you can see how to get started on your preferred operating system:
+
+* [Linux development setup](Development-on-Linux)
+* [Windows development setup](Development-under-Windows)
+* [Mac developmnent setup(Development-on-OSX)
 
 ## Guidelines
 
