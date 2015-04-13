@@ -1,78 +1,66 @@
-.. |project_name| replace:: InaSAFE
-.. |AIFDR| replace:: AIFDR_
-.. _AIFDR: http://www.aifdr.org/
-.. |BNPB| replace:: BNPB_
-.. _BNPB: http://www.bnpb.go.id/
-.. |DFATAusAid| replace:: `DFAT-Australian Aid`_
-.. _DFAT-Australian Aid: http://aid.dfat.gov.au
-.. |GFDRR| replace:: GFDRR_
-.. _GFDRR: http://www.gfdrr.org/
+# Development under OSX
 
-.. _development_under_osx:
+In this document we will walk you through the different activities you will need to do as an OSX developer wishing to work on the |project_name| codebase.
 
-Development under OSX
-=====================
+## Installation of version control tools
 
-In this document we will walk you through the different activities you will
-need to do as an OSX developer wishing to work on the |project_name| codebase.
-
-Installation of version control tools
--------------------------------------
-
-Setup GitHub for OSX
-.....................
+### Setup GitHub for OSX
 
 To check out the code for development, you first need to install a git client.
 You can get detailed instructions including a native OSX client here:
 https://help.github.com/articles/set-up-git#platform-mac
 
+More simply, on Yosemite or newer versions of OSX, just type ``git`` in a console window and you will be prompted to install xcode (which will provide git and other useful developer tools).
 
-Check out the code and the test data
-------------------------------------
+## Check out the code and the test data
 
 In this section we actually check out the source code and the test data
 using the tools we installed above.
 
-Clone the code repository
-.........................
+### Clone the code repository
 
 First open a bash prompt. The repository can now be cloned by issuing the
-commands listed below.::
+commands listed below.
 
+
+```bash
    cd ~
    mkdir -p .qgis2/python/plugins
    cd .qgis2/python/plugins/
    git clone https://<your username>@github.com/AIFDR/inasafe.git inasafe-dev
+```
 
-.. note:: The items in angle brackets above should be replaced with your
-   personal details as required.
+**Note**: The items in angle brackets above should be replaced with your personal details as required.
 
-When the final command above runs, you should see something like this in the
-console when the clone process is completed::
+When the final command above runs, you should see something like this in the console when the clone process is completed::
 
-   $ git clone https://timlinux@github.com/AIFDR/inasafe.git inasafe-dev
+```bash
+   $ git clone git://github.com/AIFDR/inasafe.git inasafe-dev
    Cloning into 'inasafe'...
    remote: Counting objects: 5002, done.
    remote: Compressing objects: 100% (1526/1526), done.
    remote: Total 5002 (delta 3505), reused 4835 (delta 3338)
    Receiving objects: 100% (5002/5002), 2.38 MiB | 7 KiB/s, done.
    Resolving deltas: 100% (3505/3505), done.
+```
+
 
 Checkout the test data
 ......................
 
-The repository can now be cloned by issuing the commands listed below.::
+The repository can now be cloned by issuing the commands listed below.
 
+```bash
    cd  ~/.qgis2/python/plugins/
    git clone https://<your username>@github.com/AIFDR/inasafe_data.git inasafe_data
+```
 
-.. note:: The items in angle brackets above should be replaced with your
-   personal details as required.
+**Note**: The items in angle brackets above should be replaced with your personal details as required.
 
-When the final command above runs, you should see something like this in the
-console when the clone process is completed::
+When the final command above runs, you should see something like this in the console when the clone process is completed
 
-   $ git clone https://timlinux@github.com/AIFDR/inasafe_data.git inasafe_data
+```bash
+   $ git clone git://timlinux@github.com/AIFDR/inasafe_data.git inasafe_data
    Cloning into 'inasafe_data'...
    remote: Counting objects: 5002, done.
    remote: Compressing objects: 100% (1526/1526), done.
@@ -80,18 +68,16 @@ console when the clone process is completed::
    Receiving objects: 100% (5002/5002), 2.38 MiB | 7 KiB/s, done.
    Resolving deltas: 100% (3505/3505), done.
 
-Install QGIS
-............
+```
 
-Download the latest stable QGIS installer by carefully following the instructions at
-http://hub.qgis.org/projects/quantum-gis/wiki/Download#41-Release.
+## Install QGIS
+
+Download the latest stable QGIS installer by carefully following the instructions at http://download.qgis.org
 
 After opening QGIS you need to enable the plugin from the plugin menu by doing
-:menuselection:`Plugins --> Manage Plugins` and then search for the
-|project_name| plugin in the list and enable it.
+``Plugins --> Manage Plugins`` and then search for the InaSAFE plugin in the list and enable it.
 
-OSX Caveats
-...............
+## OSX Caveats
 
 Our primary development platform is Linux (specifically Ubuntu Linux). Some
 features of the development environment - particularly the **Make** tools do not
@@ -99,15 +85,7 @@ run on OSX without first installing XCode and the XCode command line tools. Even
 make installed the OSX environment does not yes have feature parity with the
 Linux platform.
 
-.. _osx-commandline_setup:
-
-Command line environment setup
-------------------------------
-
-.. _osx_shell_launcher-label:
-
-Create a shell launcher
-.......................
+### Command line environment setup
 
 A command line environment is useful for running unit tests and for developing
 and testing standalone scripts written to use the |project_name| libraries. Under
@@ -117,8 +95,7 @@ find QGIS and its libraries.
 We have provided scripts that do this as :file:`run-make-osx.sh`,
 :file:`run-test-osx.sh` and :file:`run-env-osx.sh`.
 
-.. note:: These scripts may need some adjustment if you are using newer versions
-    of GDAL.
+**Note:** These scripts may need some adjustment if you are using newer versions of GDAL.
 
 The first two scripts mentioned above can be used to run make commands (e.g.
 ```./runmake-osx.sh pylint``` will do the pylint checks). The last script can be
