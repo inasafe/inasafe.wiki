@@ -6,7 +6,7 @@ This page describes the procedure for installing a development snapshot from a z
   * Under Linux this would be ``/home/<your user name>/.qgis2/python/plugins``
   * Under OSX this would be ``/Users/<your user name>/.qgis2/python/plugins``
   * Under Windows this will be in your home directory e.g. ``c:\Documents and Settings\<your user name>\.qgis2\python\plugins``
-1. **Important:** Make sure that the zip file is unzipped as a subdirectory e.g. ``...\plugins\inasafe`` and that there are not double subdirectories e.g. ``...\plugins\inasafe\inasafe``
+1. **Important:** Make sure that the zip file is unzipped as a subdirectory i.e. ``...\plugins\inasafe`` and that there are not double subdirectories e.g. ``...\plugins\inasafe\inasafe``
 1. Start QGIS again
 1. Open the plugin manager
 1. In the installed tab, make sure that InaSAFE is enabled
