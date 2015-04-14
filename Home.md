@@ -22,9 +22,10 @@ The release management process is documented here:
 * [Preparing a test build](Preparing-test-builds)
 * [Preparing a release](Preparing-a-release)
 
-Using experimental builds:
+Installing non-release builds:
 
-We provide experimental builds for InaSAFE - see [testing using experimental builds](experimental-builds) for details.
+* **Experimental Builds** - We provide experimental builds for InaSAFE - see [testing using experimental builds](experimental-builds) for details.
+* **Git Snapshots** - you can install a snapshot of the current state of the code by [installing from a GitHub zip file](zip-install).
 
 # Project milestones
 
