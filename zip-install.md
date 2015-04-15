@@ -14,6 +14,8 @@ This page describes the procedure for installing a development snapshot from a z
 You should now have a running snapshot of the latest InaSAFE code.
 
 
-**Note:** Whilst it is possible that you can have two copies of InaSAFE installed side-by-side (e.g. in ``...\plugins\inasafe`` and ``...\plugins\inasafe-dev``), we recommend that **do not do this** and rather move/remove any other InaSAFE plugins directories from the plugins folder because it is possible that two copies may cause conflicts.
+**Some notes:** 
 
-Also please note that although we try very hard to keep the code in the develop branch stable and usable, there may be occasions where the code is broken due to ongoing development work.
+* Whilst it is possible that you can have two copies of InaSAFE installed side-by-side (e.g. in ``...\plugins\inasafe`` and ``...\plugins\inasafe-dev``), we recommend that **do not do this** and rather move/remove any other InaSAFE plugins directories from the plugins folder because it is possible that two copies may cause conflicts.
+* Also please note that although we try very hard to keep the code in the develop branch stable and usable, there may be occasions where the code is broken due to ongoing development work.
+* The zip archives represent a snapshot of the code at the tip of the chosen code branch. So this means that you cannot use the extracted zip as a Git repository and apply e.g. pull requests to it.
