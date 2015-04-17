@@ -1,22 +1,4 @@
-.. |project_name| replace:: InaSAFE
-.. |AIFDR| replace:: AIFDR_
-.. _AIFDR: http://www.aifdr.org/
-.. |BNPB| replace:: BNPB_
-.. _BNPB: http://www.bnpb.go.id/
-.. |DFATAusAid| replace:: `DFAT-Australian Aid`_
-.. _DFAT-Australian Aid: http://aid.dfat.gov.au
-.. |GFDRR| replace:: GFDRR_
-.. _GFDRR: http://www.gfdrr.org/
-
-.. _coding_standards:
-
-Coding Standards
-================
-
-.. _general-approach-label:
-
-General approach
-----------------
+# General approach
 
 * Use github for revision control, issue tracking and management.
 * Adherence to regression/unit testing wherever possible (:samp:`make test`)
@@ -31,42 +13,44 @@ General approach
 * If you use a few lines of code in more than one place, refactor them into
   their own function.
 
-.. _standards-compliance-label:
-
-Compliance
-----------
+# Compliance
 
 * Coding must follow a style guide. In case of Python it is
-  `PEP8 <http://www.python.org/dev/peps/pep-0008>`_ and
+  [PEP8](http://www.python.org/dev/peps/pep-0008) and
   using the command line tool pep8 (or :samp:`make pep8`) to enforce this.
   The pep8 checks E121-E128 have been disabled until pep8 version 1.3 becomes
   widely available.
-* `Python documentation guide <http://www.python.org/dev/peps/pep-0257>`_
-* Code must pass a pylint validation
-  (http://www.logilab.org/card/pylint_manual#what-is-pylint). You can test
+* [Python documentation guide](http://www.python.org/dev/peps/pep-0257)
+* Code must pass a [pylint validation](
+  http://www.logilab.org/card/pylint_manual#what-is-pylint). You can test
   this using the make target ``make pylint``. In some cases you may wish to
   override a line or group of lines so that they are not validated by pylint.
-  You can do this by adding either::
+  You can do this by adding either:
 
-     import foo  # pylint: disable=W1203
+```
+     import foo  # pylint: disable=unused-imports
+```
 
-  or::
+or:
 
-     # pylint: disable=W1234
+```
+     # pylint: disable=unused-imports
+     import foo
      print 'hello'
      print 'goodbye'
-     # pylint: enable=W1234
+     # pylint: enable=unused-imports
+```
 
-  The relevant id (W1234) is provided on the output of the above mentioned lint
-  command's output. A complete list of codes is available at
-  http://pylint-messages.wikidot.com/all-codes.
+**Note:** The use of messages codes (e.g. ``disable=W1234``) should be considered deprecated.
+Any new exceptions should be added using the keyword format (e.g. ``disable=unused-exceptions``).
+
 
   .. note:: You can globally ignore messages by adding them to :file:`pylintrc`
      in the :samp:`[MESSAGES CONTROL]` section.
 
-  The following pylint messages have been thus globally excluded from the
-  check. For a discussion of these see also github issue
-  https://github.com/AIFDR/inasafe/issues/245.
+The following pylint messages have been thus globally excluded from the
+check. For a discussion of these see also github issue
+[#245](https://github.com/AIFDR/inasafe/issues/245).
 
   * All type R: Refactor suggestions such as limiting the number of local
                 variables. We may bring some back later.
@@ -84,40 +68,48 @@ Compliance
   * C0111: Allow missing docstrings in some cases
   * C0302: No restriction on the number of lines per module
 
-  It is of course possible to run all pylint checks on any part of the code
+It is of course possible to run all pylint checks on any part of the code
   if desired: E.g pylint safe/storage/raster.py
 
-
-.. _naming-conventions-label:
-
-Naming conventions
-------------------
+# Naming conventions
 
 Variable names should as far as possible follow python naming conventions (see
-:ref:`Qt Notes <qt-label>` below for exceptions to this rule).
+**Qt Notes** below for exceptions to this rule).
 
-We reject the idea the code should be obfusicated with hard to understand
+We reject the idea the code should be obfuscated with hard to understand
 symbol names. For this reason all classes, methods, functions, variable names
 should be written in full. At the same time overly verbose names should be
-avoided. Here is an example of what we mean by this. Bad::
+avoided. Here is an example of what we mean by this:
 
+**Bad**:
+
+```python
     cur_dpth = 0  # obscure
     currentDepth = 0  # camel case is not python standard
     content_of_page = 'foo'  # overly verbose
+```
 
-Good::
+**Good**
 
+```python
     current_depth = 0
     page_content = 'foo'
+```
 
+Avoid 'yoda speak' in variable names. 
 
-Avoid 'yoda speak' in variable names. Bad::
+**Bad**:
 
+```python
     title_dialog = self.tr('Save Scenario')
+```
 
-Good::
 
+**Good**:
+
+```python
     dialog_title = self.tr('Save Scenario')
+```
 
 This is a summary of the naming conventions you should use:
 
@@ -132,80 +124,71 @@ This is a summary of the naming conventions you should use:
 * **variable naming**: Concise, unabbreviated, lower case, underscore separated
   e.g. ``population_count``.
 
-.. _code_formatting:
-
-Code formatting
----------------
+# Code formatting
 
 The guidelines above still leave substantial room for your own approach to
 code style so the following provide some more explicit guidelines.
 
-We follow a 'pull left' policy in our code. This means that instead of e.g.::
+We follow a **'pull left'** policy in our code. This means that instead of e.g.::
 
+```python
     def polygonize_thresholds(raster_file_name,
                           threshold_min=0.0,
                           threshold_max=float('inf')):
+```
 
-You should rather do this::
+You should rather do this:
 
+```python
     def polygonize_thresholds(
         raster_file_name,
         threshold_min=0.0,
         threshold_max=float('inf')):
+```
 
-The same applies in all other contexts. For example, calling a function::
+The same applies in all other contexts. For example, calling a function:
 
+```python
     clipped_exposure = clip_layer(
         layer=exposure_layer,
         extent=geo_extent,
         cell_size=cell_size,
         extra_keywords=extra_exposure_keywords,
         hard_clip_flag=self.clip_hard)
+```
 
 We do this because the 80 character line limit in PEP8 can cause visual clutter
 in your code as you manage line breaks as you run up to the 80 column limit. By
 always pulling code left as much as possible, we reduce the amount of line
 continuation management we have to do.
 
-.. _imports_ordering-label:
-
-Ordering of imports
--------------------
+# Ordering of imports
 
 When importing please adhere to the following rules:
 
-Do not do ``*`` imports e.g. ``from PyQt4.QtGui import *`` is bad.
-Either import the individual modules you need e.g.
-``from PyQt4.QtGui import QProgressDialog`` or import the whole package and
-use the namespace to reference a module e.g.::
+Do not do ``*`` imports e.g. 
 
+```python
+from PyQt4.QtGui import *
+``` is bad.
+
+Either import the individual modules you need e.g.
+
+```python
+from PyQt4.QtGui import QProgressDialog
+``` or import the whole package and use the namespace to reference a module e.g.:
+
+```python
     from PyQt4 import QtGui
 
     progress = QtGui.QProgressDialog()
+```
 
 Imports should be made in the following order:
 
 * core python imports (e.g. ``import os``)
 * third party imports (e.g. ``from PyQt4 import QtGui``)
 * application imports (e.g. ``from foo import bar``)
-
-InaSAFE specific notes
-.........................
-
-* We have two main packages: ``safe`` and ``safe_qgis``.
-  The latter is a client of the former.
-  For this reason you should **never**  import ``safe_qgis`` from
-  ``safe`` because you will create a circular import.
-
-* When using ``safe`` from ``safe_qgis``, always access the API via
-  ``safe.api``, never import functions directly from elsewhere in the package.
-  The ``api`` module provides a layer of abstraction, allowing us to move things
-  around in safe without breaking any third party code that may depend on the
-  API.
-  Put another way, you can consider the ``safe.api`` to be stable in a minor
-  release, but the rest of the package is subject to change.
-
-.. _doc-strings-label:
 
 Doc strings and comments
 ------------------------
@@ -219,15 +202,16 @@ these PEP guidelines and sphinx documents:
 
 We follow these specific guidelines for our code:
 
-* Docstrings must triple quoted with :samp:`"""`
+* Docstrings must triple quoted with ``"""``
 * Inline comments should start with a # and a single space.
-* Comments should be complete sentences ending with a full stop / period.
+* Comments should be **complete sentences** ending with a full stop / period.
 * If a comment is a phrase or sentence, its first word should be capitalized,
   unless it is an identifier that begins with a lower case letter (never alter
   the case of identifiers!).
 
-We use the following style for documenting functions and class methods::
+We use the following style for documenting functions and class methods:
 
+```python
     def set_keyword_db_path(self, path):
         """Set the path for the keyword database (sqlite).
 
@@ -240,14 +224,13 @@ We use the following style for documenting functions and class methods::
 
         :returns: Flag indicating if the path was set successfully.
         :rtype: boolean
-
-
         """
         self.keyword_db_path = str(path)
+```
 
+Another example:
 
-Another example::
-
+```
     def add_layers(scenario_dir, paths):
         """Add the layers described in a scenario file to QGIS.
 
@@ -259,11 +242,12 @@ Another example::
 
         :raises: Exception, TypeError, FileNotFoundError
 
-        Note:
+        .. note::
             * Exception - occurs when paths have illegal extension
             * TypeError - occurs when paths is not string or list
             * FileNotFoundError - occurs when file not found
     """
+```
 
 Note the following in the above examples:
 
@@ -289,33 +273,37 @@ Note the following in the above examples:
 * If a function or method returns a tuple it should be be documented as
   ``:rtype: (<type>, <type>, ..)`` e.g. ``:rtype: (int, int)``.
 
-Please also see the :ref:`api-documentation-howto-label` section for more
+Please also see the **api documentation how-to** section for more
 information on how to document your code properly.
 
-Annotating API changes and additions
-------------------------------------
+# Annotating API changes and additions
 
 Whenever you add or change a module, class, function or method, you should
 annotate it accordingly. The method for doing this is described on the
 `Sphinx paragraph markup page <http://sphinx-doc.org/markup/para.html>`_. Here
 are a couple of examples:
 
-Adding a new module::
+Adding a new module:
 
+```python
     """Impact function utilities.
 
     .. versionadded:: 2.1
     ""'
+```
 
-Adding a new method to a class::
+Adding a new method to a class:
 
+```
     """Computes the number of affected people.
 
     .. versionadded:: 2.1
     """
+```
 
-Changing an existing method API::
+Changing an existing method API:
 
+```
     def show_static_message(self, message, foo):
     """Send a static message to the message viewer.
 
@@ -336,58 +324,63 @@ Changing an existing method API::
         signal=STATIC_MESSAGE_SIGNAL,
         sender=self,
         message=message)
+```
 
 
+# Strings and internationalisation
 
-.. _strings-and-internationalisation-label:
+* Simple strings in source code should be quoted with `'`
+* Favour interpolation over concatenation. For example this is **bad**:
 
-Strings and internationalisation
---------------------------------
-
-* Simple strings in source code should be quoted with :samp:`'`
-* Favour interpolation over concatenation. For example this is bad::
-
+```python
     world = 'World'
     foo = 'Hello ' + world
+```
 
-And this is good::
+And this is **good**:
 
+```
     world = 'World'
     food = 'Hello %s' % world
+```
 
-* Use parenthesis for long strings. For example this is bad::
+* Use parenthesis for long strings. For example this is **bad**:
 
+```python
     foo = 'The quick brown fox jumps over the lazy dog. ' +
           'The slow fat rat runs around the mouldy cheese.'
+```
 
-And this is good::
+And this is **good**:
 
+```python
     bar = (
         'The quick brown fox jumps over the lazy dog. '
         'The slow fat rat runs around the mouldy cheese.')
+```
 
-.. note:: The good example above follows the 'pull left' principle.
+**Note**: The good example above follows the 'pull left' principle.
 
-* All strings should be internationalisation enabled. Please see :doc:`i18n`
+* All strings should be internationalisation enabled. Please see [i18n]
   for details.
 * When using gettext, alias the uggettext as tr, and do not use the common
   convention of ``_('foo')`` as the underscore trips up some tools like pylint,
   sphinx. Also using ``tr`` makes it easy to migrate code to and from Qt's
-  translation system and gettext.
+  translation system and gettext. **Note**: gettext use is deprecated in InaSAFE.
 
 * If you use a literal string or expression in more than one place, refactor
   it into a function or variable.
 
-.. _module-header-label:
+# Standard headers
 
-Standard headers
-----------------
+**Note** We need to revise and improve this section.
 
 Each source file should include a standard header containing copyright,
 authorship and version metadata as shown in the exampled below.
 
-**Example standard header**::
+**Example standard header**
 
+```
     # -*- coding: utf-8 -*-
     """**One line description.**
 
@@ -402,22 +395,19 @@ authorship and version metadata as shown in the exampled below.
     __license__ = "GPL"
     __copyright__ = 'Copyright 2012, Australia Indonesia Facility for '
     __copyright__ += 'Disaster Reduction'
+```
+
+**Note**:: Please see [faq_developer] for details on how the revision tag
+is replaced with the SHA1 for the file when the release packages are made.
 
 
-.. note::
-   Please see :ref:`faq_developer` for details on how the revision tag
-   is replaced with the SHA1 for the file when the release packages are made.
-
-.. _qt-label:
-
-Qt Guidelines
-.............
+# Qt Guidelines
 
 Compile UI files at run time. There is no need to precompile UI files using
 pyuic4. Rather you can dynamically compile them using this technique (see
-technical docs
-`here <http://pyqt.sourceforge.net/Docs/PyQt4/designer.html#the-uic-module>`_) ::
+[technical docs here](http://pyqt.sourceforge.net/Docs/PyQt4/designer.html#the-uic-module):
 
+```python
     import os
     from PyQt4 import QtGui, uic
 
@@ -434,21 +424,25 @@ technical docs
             super(FooDialog, self).__init__(parent)
             # Set up the user interface from Designer.
             self.setupUi(self)
+```
 
+Don't use old style signal/slot connectors:
 
-Don't use old style signal/slot connectors::
-
+```python
     QtCore.QObject.connect(
         self.help_button, QtCore.SIGNAL('clicked()'), self.show_help)
+```
 
 Use new style connectors::
 
+```
     self.help_button.clicked.connect(self.show_help)
-
+```
 
 Use multi-inheritance for designer based classes so that we can use autoconnect
-slots.::
+slots.:
 
+```python
     class FooDialog(QtGui.QDialog, Ui_FooBase):
         """Dialog to prompt for widget names."""
 
@@ -464,19 +458,23 @@ slots.::
             # Set up the user interface from Designer.
             self.setupUi(self)
             # ... further implementation here ...
+```
 
-Then we can do this to listen for a click on button bar.::
+Then we can do this to listen for a click on button bar:
 
+```python
     def on_bar_clicked(self):
         """Auto slot to listen for button click."""
         pass
+```
 
 The callback above is called when the button is clicked simply by virtue of the
 fact that it uses the naming convention ``on_<object>_clicked``.
 
 Note that in some cases you need to explicitly specify which signature is being
-listened for by using the pyqtSignature decorator.::
+listened for by using the pyqtSignature decorator:
 
+```
     @pyqtSignature('int')
     def on_polygon_layers_combo_currentIndexChanged(self, theIndex=None):
         """Automatic slot executed when the layer is changed to update fields.
@@ -487,17 +485,19 @@ listened for by using the pyqtSignature decorator.::
         layerId = self.polygon_layers_combo.itemData(
             theIndex, QtCore.Qt.UserRole)
         return layer_id
+```
 
 Failure to do this may result in the slot being called multiple times per event
 which is usually undesirable.
 
 Also in some cases using the Qt API will lead you into conflict with our PEP8
 naming conventions for methods and variables. This is unavoidable but should
-be used only in these specific instances e.g.::
+be used only in these specific instances e.g.:
 
+```python
     def on_foo_indexChanged():
         pass
-
+```
 
 Qt's naming convention causes a bit of a clash when using with 'normal' python
 underscore names. For this reason we adopt the following strategy:
@@ -506,18 +506,14 @@ underscore names. For this reason we adopt the following strategy:
 * in your concrete implementations you should be able to then use mostly
   underscore separated names except in cases where using autoconnect slots.
 * in designer you should call the form a name ending in Base e.g.
-  **FooDialogBase**. By convention the concrete implementation is called the
-  same sans the Base suffix e.g. **FooDialog**.
+  ``FooDialogBase``. By convention the concrete implementation is called the
+  same sans the Base suffix e.g. ``FooDialog``.
 
-.. _hig-label:
-
-Human Interface Guidelines
----------------------------
+# Human Interface Guidelines
 
 Please see the dedicated page for (Human Interface Guidelines)[human-interface-guidelines].
 
-Code statistics
-...............
+# Code statistics
 
 * https://www.ohloh.net/p/inasafe/analyses/latest
 * https://github.com/AIFDR/inasafe/network
