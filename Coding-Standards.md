@@ -511,7 +511,7 @@ underscore names. For this reason we adopt the following strategy:
 
 # Human Interface Guidelines
 
-Please see the dedicated page for (Human Interface Guidelines)[human-interface-guidelines].
+Please see the dedicated page for [Human Interface Guidelines](human-interface-guidelines).
 
 # Code statistics
 
