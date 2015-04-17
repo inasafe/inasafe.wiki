@@ -27,13 +27,13 @@
   override a line or group of lines so that they are not validated by pylint.
   You can do this by adding either:
 
-```
+```python
      import foo  # pylint: disable=unused-imports
 ```
 
 or:
 
-```
+```python
      # pylint: disable=unused-imports
      import foo
      print 'hello'
