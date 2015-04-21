@@ -68,6 +68,9 @@ check. For a discussion of these see also github issue
   * C0111: Allow missing docstrings in some cases
   * C0302: No restriction on the number of lines per module
 
+The following pylint check has been removed from Jenkins due to a bug in astroid.
+  * E1002: Use of super on an old style class.
+
 It is of course possible to run all pylint checks on any part of the code
   if desired: E.g pylint safe/storage/raster.py
 
