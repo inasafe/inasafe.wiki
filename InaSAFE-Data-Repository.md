@@ -12,7 +12,7 @@ docker run \
     --hostname=inasafe-data    
     -e SECRET=BSU2UCAVRV7P4CHRYOZGIRQ2VN6CH4JP3 \
     -e DEVICE=data.inasafe.org \
-    -v /home/web/inasafe/data.inasafe.org:/web \
+    -v /home/web/data.inasafe.org:/web \
     -d -t kartoza/btsync
 ```
 
