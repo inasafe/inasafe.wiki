@@ -9,7 +9,7 @@ mkdir /home/web/data.inasafe.org
 docker run \
     --name data.inasafe.org \
     --restart=always \
-    --hostname=inasafe-data    
+    --hostname=inasafe-data \   
     -e SECRET=BSU2UCAVRV7P4CHRYOZGIRQ2VN6CH4JP3 \
     -e DEVICE=data.inasafe.org \
     -v /home/web/data.inasafe.org:/web \
