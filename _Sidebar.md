@@ -1,1 +1,1 @@
-![InaSAFE Logo](https://raw.githubusercontent.com/AIFDR/inasafe/develop/safe_qgis/resources/img/logos/inasafe-logo.png)
+![InaSAFE Logo](https://raw.githubusercontent.com/AIFDR/inasafe/develop/resources/img/logos/inasafe-logo.png)
