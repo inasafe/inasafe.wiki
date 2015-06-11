@@ -28,6 +28,6 @@ Token | Type | Purpose
 [time] | Label Item | InaSAFE will insert the report time in place of this token.
 [safe-version] | Label Item | InaSAFE will insert the version of InaSAFE used to generate the report.
 
-Here is an example of using replacement tokens in a text item.
+Here is an example of using replacement tokens in a text item. The ``[date]``, ``[time]`` and ``[safe-version]`` will be replaced with the appropriate content when the template is rendered.
 
 ![selection_004](https://cloud.githubusercontent.com/assets/8871958/8100165/2a718704-1032-11e5-8cfb-81f5575dbe2d.png)
