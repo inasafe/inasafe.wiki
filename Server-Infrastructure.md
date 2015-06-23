@@ -1,25 +1,13 @@
 Currently we have geonode mixed in with other services on kartoza4. I prefer that it is discretely installed into its own server instance. This ticket lays out the deployment plans and requirements for Hendrik (@hvisage) to follow.
 
-# Standard requirements
-
-* Server installation should be scripted and repeatable with Ansible
-* Virtual host installations should be scripted and repeatable with Ansible
-* We should have backups in place from the outset for all components that are not ephemeral and not stored in revision control
-* We should receive system health status notifications for critical events (disk full, server down etc.) and not be spammed with less critical messages causing us to ignore important messages
-* Proxmox should be used for partitioning the host into virtual machines
-* The procedure for setting up the machine (primarily invoking the ansible scripts) should be documented and added to the InaSAFE wiki at https://github.com/AIFDR/inasafe/wiki
-* SSH password authentication should be disabled in favour of key based auth only
-* General security best practices should be applied to all servers (and documented via the Ansible script)
-* SSH should be run on port 8697 on all hosts.
-
 # Provisioning
 
 * The new server has been provisioned with 32GB RAM and 2 x 3TB enterprise disks
-* We need to request additional IP addresses for the VM's unless we can use masquerading with proxmox
+* Additional addresses were ordered via hetzner
 
 # Architecture
 
-The system should be divided into 3 virtual machines:
+The system should be divided into 4 virtual machines:
 
 * Linux server running  Ubuntu 14.04 running docker name: **docker.inasafe.org**
 * Linux server running Ubuntu 14.04 name: **geonode.inasafe.org**
@@ -43,21 +31,21 @@ Proxmox GUI: http://proxmox1.inasafe.org:8006
 
 ### DNS
 
-Record | Notes
-----------|----------------
-inasafe.org | Main website for InaSAFE running wordpress in docker
-staging.inasafe.org | Test website for InaSAFE running wordpress in docker
-docs.inasafe.org | Main documentation repository for training materials (master)
-staging.docs.inasafe.org | Staging documentation repository for training materials (develop)
-changelog.inasafe.org | Production site for compiling changelogs for each release
-data.inasafe.org | Download service for sample datasets. Datasets provisioned with btsync. To be replaced with GeoNode.
-experimental.inasafe.org | Experimental plugin repository for InaSAFE QGIS plugin
-floods.inasafe.org | Production site for flood reporting system written in django, deployed in docker.
-staging.floods.inasafe.org | Staging site for flood reporting system written in django, deployed in docker.
-osm.inasafe.org | Production download server for OSM data used in InaSAFE, written in flask
-users.inasafe.org | Production user map web site. Written in django, deployed in docker.
-staging.inasafe.org | Staging user map web site. Written in django, deployed in docker.
-realtime.inasafe.org | Production realtime earthquake impact report. This is a **critical** service. Currently static html, will soon be django in docker.
+Record | IP | Notes
+----------|--|----------------
+inasafe.org | 5.9.160.107 |Main website for InaSAFE running wordpress in docker
+staging.inasafe.org | 5.9.160.107 | Test website for InaSAFE running wordpress in docker
+docs.inasafe.org | 5.9.160.107 | Main documentation repository for training materials (master)
+staging.docs.inasafe.org | 5.9.160.107 | Staging documentation repository for training materials (develop)
+changelog.inasafe.org | 5.9.160.107 | Production site for compiling changelogs for each release
+data.inasafe.org | 5.9.160.107 | Download service for sample datasets. Datasets provisioned with btsync. To be replaced with GeoNode.
+experimental.inasafe.org | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin
+floods.inasafe.org | 5.9.160.107 | Production site for flood reporting system written in django, deployed in docker.
+staging.floods.inasafe.org | 5.9.160.107 | Staging site for flood reporting system written in django, deployed in docker.
+osm.inasafe.org | 5.9.160.107 | Production download server for OSM data used in InaSAFE, written in flask
+users.inasafe.org | 5.9.160.107 | Production user map web site. Written in django, deployed in docker.
+staging.inasafe.org | 5.9.160.107 |Staging user map web site. Written in django, deployed in docker.
+realtime.inasafe.org | 5.9.160.107 | Production realtime earthquake impact report. This is a **critical** service. Currently static html, will soon be django in docker.
 
 ### Ports
 
@@ -68,6 +56,17 @@ Port | Service | Purpose
 443 | TLS/Web | Public access to the inasafe websites. Nginx will reverse proxy traffic into the host.
 9222 | SFTP | Used to publish shakemaps in near realtime from BMKG in Indonesia to our server. This is  **critical** service.
 ???? | btsync | Used to synchronise datasets for realtime. In their docker container, btsync services use 55555 and 8888, but these are not exposed to the host. However this protocol's traffic needs to be allowed in & out of the server.
+
+
+### SSH Config:
+
+```
+Host inasafe-docker
+  # Running in PROXMOX/KVM
+  User <youruser>
+  HostName 5.9.160.107
+  Port 8697
+```
 
 ## Geonode Common
 ### Mounts
@@ -84,21 +83,28 @@ Geoserver data dir: /usr/share/geoserver/data
 
 ### DNS
 
-Record | Notes
+Record | IP | Notes
 ----------|----------------
-geonode.inasafe.org | Data portal for InaSAFE downloadable data
-geoserver.inasafe.org | Map server backend for InaSAFE downloadable data
+geonode.inasafe.org | 5.9.160.105 | Data portal for InaSAFE downloadable data
 
-Comment from Gavin: The geoserver sub-domain is unnecessary since geoserver will be at geonode.inasafe.org/geoserver
+**Note**: The geoserver sub-domain will be at http://geonode.inasafe.org/geoserver
 
 ### Ports
 
 Port | Service | Purpose
 ------|-------------|-------------
-8697 | SSH     | Sysadmin access to host using keys only
+8697 | SSH | Sysadmin access to host using keys only
 80 | Web | Public access to the geonode website. Traffic on this port should redirect to 443
 443 | TLS/Web | Public access to the geonode website.
 8080 | Web | Public access to the geoserver website. Needed for Geonode to function. This is reverse-proxied from 8080 internally (i.e. it's not necessary to configure)
+
+```
+Host inasafe-geonode 
+  # Running in PROXMOX/KVM
+  User timlinux
+  HostName 5.9.160.105 
+  Port 8697
+```
 
 ## Geonode Testing VM
 
@@ -111,12 +117,20 @@ Port | Service | Purpose
 
 ### DNS
 
-Record | Notes
+Record | IP | Notes
 ----------|----------------
-staging.geonode.inasafe.org | Data portal for InaSAFE downloadable data
-staging.geoserver.inasafe.org | Map server backend for InaSAFE downloadable data
+staging.geonode.inasafe.org | 5.9.160.106 | Data portal for InaSAFE downloadable data
 
-Comment from Gavin: The geoserver sub-domain is unnecessary since geoserver will be at staging.geonode.inasafe.org/geoserver
+
+```
+Host inasafe-geonode-staging
+  # Running in PROXMOX/KVM
+  User timlinux
+  HostName 5.9.160.106 
+  Port 8697
+```
+
+
 
 ### Ports
 
@@ -137,9 +151,9 @@ Port | Service | Purpose
 
 ### DNS
 
-Record | Notes
+Record | IP | Notes
 ----------|----------------
-windows.jenkins.inasafe.org | Windows jenkins server for InaSAFE
+windows.jenkins.inasafe.org |  5.9.160.108 |  Windows jenkins server for InaSAFE
 
 ### Ports
 Port | Service | Purpose
