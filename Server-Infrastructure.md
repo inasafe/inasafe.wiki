@@ -173,6 +173,7 @@ geonode | 10.10.10.11 |  | 5.9.160.105
 staging.geonode | 10.10.10.12 |  | 5.9.160.106
 windows.jenkins | 10.10.10.13 | | 5.9.160.108
 vfw1 | -- | https://:4433/ | 5.9.166.170
+proxmox1 | -- | https://:8006 | 5.9.108.141
 
 # Network Diagram
 
