@@ -171,6 +171,7 @@ VM | LAN | LAN ssh port | WAN
 docker | 10.10.10.10 | 2022 | 5.9.160.107
 geonode | 10.10.10.11 | 2122 | 5.9.160.105
 geonode-stage | 10.10.10.12 | 2222 | 5.9.160.106
+vfw | -- | https://:4433/ | 5.9.166.170
 
 # Network Diagram
 
