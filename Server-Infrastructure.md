@@ -31,8 +31,9 @@ Proxmox GUI: http://proxmox1.inasafe.org:8006
 
 ### DNS
 
-Record | IP | Notes
-----------|--|----------------
+
+Record   | IP                  | Notes
+-------- | ------------------- | --------------------------------------
 inasafe.org | 5.9.160.107 |Main website for InaSAFE running wordpress in docker
 staging.inasafe.org | 5.9.160.107 | Test website for InaSAFE running wordpress in docker
 docs.inasafe.org | 5.9.160.107 | Main documentation repository for training materials (master)
@@ -84,7 +85,7 @@ Geoserver data dir: /usr/share/geoserver/data
 ### DNS
 
 Record | IP | Notes
-----------|----------------
+------ | ----- | -------------
 geonode.inasafe.org | 5.9.160.105 | Data portal for InaSAFE downloadable data
 
 **Note**: The geoserver sub-domain will be at http://geonode.inasafe.org/geoserver
@@ -118,7 +119,7 @@ Host inasafe-geonode
 ### DNS
 
 Record | IP | Notes
-----------|----------------
+------ | ----- | -------------
 staging.geonode.inasafe.org | 5.9.160.106 | Data portal for InaSAFE downloadable data
 
 
@@ -152,7 +153,7 @@ Port | Service | Purpose
 ### DNS
 
 Record | IP | Notes
-----------|----------------
+------ | ----- | -------------
 windows.jenkins.inasafe.org |  5.9.160.108 |  Windows jenkins server for InaSAFE
 
 ### Ports
