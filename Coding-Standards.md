@@ -14,6 +14,16 @@ minimum code coverage of 80%.
 * If you use a few lines of code in more than one place, refactor them into
   their own function.
 
+# Platform support
+
+Currently the following platforms should be supported:
+
+* OSX - latest release
+* Linux - Ubuntu current LTS
+* Windows - 7, 8
+
+
+
 # Compliance
 
 * Coding must follow a style guide. In case of Python it is
