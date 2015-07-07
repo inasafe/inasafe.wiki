@@ -1,7 +1,8 @@
 # General approach
 
 * Use github for revision control, issue tracking and management.
-* Adherence to regression/unit testing wherever possible (:samp:`make test`)
+* Adherence to regression/unit testing wherever possible (`make test`) with a 
+minimum code coverage of 80%.
 * Simple deployment procedure - all dependencies must be delivered with
   the plugin installer for QGIS or exist in standard QGIS installs.
 * Develop in the spirit of XP/Agile, i.e. frequent releases, continuous
