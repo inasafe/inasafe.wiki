@@ -18,7 +18,7 @@ minimum code coverage of 80%.
 
 * Coding must follow a style guide. In case of Python it is
   [PEP8](http://www.python.org/dev/peps/pep-0008) and
-  using the command line tool pep8 (or :samp:`make pep8`) to enforce this.
+  using the command line tool pep8 (or `make pep8`) to enforce this.
   The pep8 checks E121-E128 have been disabled until pep8 version 1.3 becomes
   widely available.
 * [Python documentation guide](http://www.python.org/dev/peps/pep-0257)
