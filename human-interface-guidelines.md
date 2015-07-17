@@ -7,6 +7,7 @@ For consistency of user experience, the user interfaces should adhere to the QGI
 * **Always use a QButtonBox for ‘OK’, ‘Cancel’ etc buttons**: Using a button box will ensure that the order of ‘OK’ and ‘Cancel’ etc, buttons is consistent with the operating system / locale / desktop environment that the user is using.
 * **Tabs should not be nested**: If you use tabs, follow the style of the tabs used in QgsVectorLayerProperties / QgsProjectProperties etc. i.e. tabs at top with icons at 22x22.
 Widget stacks should be avoided if at all possible. They cause problems with layouts and inexplicable (to the user) resizing of dialogs to accommodate widgets that are not visible.
+* **Tabs should always be more than one**. If your UI has a single tab, it is superflous, get rid of it.
 * **Try to avoid technical terms** and rather use a laymans equivalent e.g. use the word ‘Transparency’ rather than ‘Alpha Channel’ (contrived example), ‘Text’ instead of ‘String’ and so on.
 * **Use consistent iconography**:. If you need an icon or icon elements, please contact Robert Szczepanek on the mailing list for assistance.
 * **Place long lists of widgets into scroll boxes**. No dialog should exceed 580 pixels in height and 1000 pixels in width.
