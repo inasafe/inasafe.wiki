@@ -167,19 +167,23 @@ Once they are installed, you can run the nose tests from OSX by going to the plu
 
 To set up PyCharm on OSX you should first download and install your copy as per the instructions on the PyCharm web site as linked in the paragraph above. After PyCharm is installed (you will need to install a JDK too - PyCharm will direct you to install it with an appropriate link).
 
-**Note:** We do not store the PyCharm .idea directory in the source of InaSAFE, so make sure to set your git rules to ignore it. After installing PyCharm, open it and open the InaSAFE checkout folder. 
+**Note:** We do not store the PyCharm .idea directory in the source of InaSAFE, so make sure to set your git rules to **ignore** it. After installing PyCharm, open it and open the InaSAFE checkout folder. 
 
-1) Create a new python environment profile in
-:menuselection:`Prefer --> Project Interpreter --> Python Interpreters` called
-:kbd:`Python with QGIS 1.8 libs` and add the following paths to it::
+1) Create a new python environment profile in Preferences --> Project Interpreter --> Python Interpreters called ``Python with QGIS libs`` and add the following paths to it::
 
-  /Applications/QGIS.app/Contents/Resources/python
-  <path to your inasafe checkout>/third_party
+```
+/Applications/QGIS.app/Contents/Resources/python
+<path to your inasafe checkout>/third_party
+```
 
-2) Edit your unittest defaults and ensure the key / value pairs below are added.
-:menuselection:`Run --> Edit Configurations --> Defaults --> Python Tests --> Unit tests`
-and click the ellipses (...) next to :guilabel:`Environment Variables` ::
+2) Edit your unittest defaults and ensure the key / value pairs below are added:
 
-  PYTHONPATH : /Applications/QGIS.app/Contents/Resources/python
-  QGIS_PREFIX_PATH : /Applications/QGIS.app/contents/MacOS
-  QGIS_PATH : /Applications/QGIS.app
+``Run --> Edit Configurations --> Defaults --> Python Tests --> Unit tests`` then
+and click the ellipses (...) next to ``Environment Variables`` set these options:
+
+```
+QGIS_PREFIX_PATH : /Applications/QGIS.app/contents/MacOS
+# Obselete I think
+#PYTHONPATH : /Applications/QGIS.app/Contents/Resources/python
+#QGIS_PATH : /Applications/QGIS.app
+```
