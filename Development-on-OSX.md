@@ -1,6 +1,6 @@
 # Development under OSX
 
-In this document we will walk you through the different activities you will need to do as an OSX developer wishing to work on the |project_name| codebase.
+In this document we will walk you through the different activities you will need to do as an OSX developer wishing to work on the InaSAFE codebase.
 
 ## Installation of version control tools
 
@@ -93,8 +93,8 @@ Linux platform.
 
 A command line environment is useful for running unit tests and for developing and testing standalone scripts written to use the |project_name| libraries. Under OSX you need to ensure that your environment is properly configured in order to find QGIS and its libraries.
 
-We have provided scripts that do this as :file:`run-make-osx.sh`,
-:file:`run-test-osx.sh` and :file:`run-env-osx.sh`.
+We have provided scripts that do this as `run-make-osx.sh``,
+``run-test-osx.sh`` and ``run-env-osx.sh``.
 
 **Note:** These scripts may need some adjustment if you are using newer versions of GDAL.
 
@@ -151,6 +151,8 @@ To install these tools do:
    sudo pip install nose nose-cov
 ```
 
+**Note:** This is not needed if using the PyCharm IDE (see below).
+
 ## Running tests using nose
 
 Once they are installed, you can run the nose tests from OSX by going to the plugin directory/inasafe-dev folder and running:
@@ -173,7 +175,10 @@ To set up PyCharm on OSX you should first download and install your copy as per 
 
 ```
 /Applications/QGIS.app/Contents/Resources/python
-<path to your inasafe checkout>/third_party
+# Needed for processing framework imports
+/Applications/QGIS.app/Contents/Resources/python/plugins/
+# Obsolete I think:
+#path to your inasafe checkout/third_party
 ```
 
 2) Edit your unittest defaults and ensure the key / value pairs below are added:
@@ -184,6 +189,7 @@ and click the ellipses (...) next to ``Environment Variables`` set these options
 ```
 QGIS_PREFIX_PATH : /Applications/QGIS.app/contents/MacOS
 # Obselete I think
-#PYTHONPATH : /Applications/QGIS.app/Contents/Resources/python
+PYTHONPATH : $PYTHONPATH:/Applications/QGIS.app/contents/Resources/python:/Applications/QGIS.app/Contents/Resources/python/plugins/
+# Not needed I think
 #QGIS_PATH : /Applications/QGIS.app
 ```
