@@ -24,7 +24,8 @@ The release management process is documented here:
 
 Installing non-release builds:
 
-* **Experimental Builds** - We provide experimental builds for InaSAFE - see [testing using experimental builds](experimental-builds) for details.
+* **Experimental Builds** - We provide experimental builds for InaSAFE. These are ad hoc build snapshots - see [the experimental builds](Experimental-build-repo) page for details.
+* **Nightly Builds** - We provide testing builds here for those who want to closely track the development version without setting up a developer environment: [Nightly Builds](Nightly Builds)
 * **Git Snapshots** - you can install a snapshot of the current state of the code by [installing from a GitHub zip file](zip-install).
 
 # Project milestones
