@@ -23,3 +23,5 @@ To enable experimental builds do the following:
 * Enable the ``InaSAFE-Test`` plugin
 
 I recommend restarting QGIS after switching to the experimental build plugin.
+
+**See also [Nightly Builds]**
