@@ -24,4 +24,4 @@ To enable experimental builds do the following:
 
 I recommend restarting QGIS after switching to the experimental build plugin.
 
-**See also [Nightly Builds]**
+**See also [Nightly Builds](Nightly Builds)**
