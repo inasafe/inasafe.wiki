@@ -202,8 +202,7 @@ this
 
     tx pull -a -f
     make update-translation-strings
-    git add safe/i18n
-    git add safe_qgis/i18n/
+    git add i18n
     git commit -m "Translation file updates" -a
     tx push -t -s -l id
 
