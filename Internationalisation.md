@@ -2,9 +2,10 @@
 
 This document is divided into three parts:
 
-1. [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to remember how to mark a word or phrase for translation
-1. qgis-plugin - this is in-depth information on how the translation framework is set up for Qt based code components
-1. library-translations - this is in-depth information on how the translation framework is set up for the pure python library implementation.
+1. [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to quickly remember how to mark a word or phrase for translation
+1. [QGIS Plugin](https://github.com/AIFDR/inasafe/wiki/Internationalisation#qgis-plugin) - this is in-depth information on how the translation framework is set up for Qt based code components.
+1. [Library Translation](https://github.com/AIFDR/inasafe/wiki/Internationalisation#library-translation) - this is in-depth information on how the translation framework is set up for the pure python library implementation.
+
 
 ## Quick Reference
 
@@ -38,7 +39,11 @@ Translation of strings *not* in the gui such as impact functions
 
 * Import the gettext helper e.g::
 
-   from safe.utilities.i18n import tr
+   from safe.common.utilities import ugettext as tr
+
+   (Note that you must have the sequence "import ugettext" in the statement.
+   It will not work as part of a multiple import such as import x, y,
+   ugettext as tr)
 
 * All strings should be wrapped using the tr helper e.g::
 
@@ -181,7 +186,8 @@ this
 
     tx pull -a -f
     make update-translation-strings
-    git add i18n
+    git add safe/i18n
+    git add safe_qgis/i18n/
     git commit -m "Translation file updates" -a
     tx push -t -s -l id
 
@@ -221,8 +227,8 @@ your local code tree.::
 
 Notice that there is no (-s) option for pull - you can only get the translation.
 
-QGIS Plugin
------------
+## QGIS Plugin
+
 
 The QGIS Plugin uses QtLinguist.
 This free, open source application can be downloaded and used to translate
@@ -262,10 +268,8 @@ As developer, before a release you should do:
     new strings will be added to it, deprecated strings will be left in place
     and already translated strings will remain translated.
 
-.. _library-translations:
 
-|project_name| Library Translations
------------------------------------
+## Library Translations
 
 Low level gettext usage
 .......................
