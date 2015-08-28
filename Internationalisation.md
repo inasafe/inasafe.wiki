@@ -1,17 +1,12 @@
-Internationalisation Support
-============================
+# Internationalisation Support
 
 This document is divided into three parts:
 
-* [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to remember how to mark a word or phrase for translation
-* qgis-plugin - this is in-depth information on how the
-  translation framework is set up for Qt based code components
-* library-translations - this is in-depth information on how
-  the translation framework is set up for the pure python library
-  implementation.
+1. [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to remember how to mark a word or phrase for translation
+1. qgis-plugin - this is in-depth information on how the translation framework is set up for Qt based code components
+1. library-translations - this is in-depth information on how the translation framework is set up for the pure python library implementation.
 
-Quick Reference
----------------
+## Quick Reference
 
 The translation system works differently for different parts of the project:
 
