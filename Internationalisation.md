@@ -3,7 +3,7 @@ Internationalisation Support
 
 This document is divided into three parts:
 
-* [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation) - use this if you just want to remember how to mark a word or phrase for translation
+* [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to remember how to mark a word or phrase for translation
 * qgis-plugin - this is in-depth information on how the
   translation framework is set up for Qt based code components
 * library-translations - this is in-depth information on how
