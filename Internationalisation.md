@@ -1,30 +1,14 @@
-.. |project_name| replace:: InaSAFE
-.. |AIFDR| replace:: AIFDR_
-.. _AIFDR: http://www.aifdr.org/
-.. |BNPB| replace:: BNPB_
-.. _BNPB: http://www.bnpb.go.id/
-.. |DFATAusAid| replace:: `DFAT-Australian Aid`_
-.. _DFAT-Australian Aid: http://aid.dfat.gov.au
-.. |GFDRR| replace:: GFDRR_
-.. _GFDRR: http://www.gfdrr.org/
-
-
-.. _internationalisation:
-
 Internationalisation Support
 ============================
 
 This document is divided into three parts:
 
-* :ref:`_quick-reference` - use this if you just want to
-  quickly remember how to mark a word or phrase for translation
-* :ref:`qgis-plugin` - this is in-depth information on how the
+* [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation) - use this if you just want to remember how to mark a word or phrase for translation
+* qgis-plugin - this is in-depth information on how the
   translation framework is set up for Qt based code components
-* :ref:`library-translations` - this is in-depth information on how
+* library-translations - this is in-depth information on how
   the translation framework is set up for the pure python library
   implementation.
-
-.. _quick-reference:
 
 Quick Reference
 ---------------
