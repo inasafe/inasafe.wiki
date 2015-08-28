@@ -242,19 +242,13 @@ your local code tree.::
 
 Notice that there is no (-s) option for pull - you can only get the translation.
 
-Translations
-------------
+QGIS Plugin
+-----------
 
-There are at least two ways to do the translations:
-1. Using transifex (Preferable way)
-   - Sign up or login to https://www.transifex.com
-   - Go to InaSAFE project in transifex (https://www.transifex.com/aifdr/inasafe-apps/dashboard/)
-   - Ask to join if you are not a member of the translation team
-   - Start translating
-
-2. Using QtLinguist
+The QGIS Plugin uses QtLinguist.
 This free, open source application can be downloaded and used to translate
 the Qt translation files.
+Alternatively the transifex online translation service can be used.
 
 .. note:: We prefer to do translations in transifex as the process is easier to
     do collaboratively.
