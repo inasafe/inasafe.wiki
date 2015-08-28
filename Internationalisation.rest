@@ -59,11 +59,7 @@ Translation of strings *not* in the gui such as impact functions
 
 * Import the gettext helper e.g::
 
-   from safe.common.utilities import ugettext as tr
-
-   (Note that you must have the sequence "import ugettext" in the statement.
-   It will not work as part of a multiple import such as import x, y,
-   ugettext as tr)
+   from safe.utilities.i18n import tr
 
 * All strings should be wrapped using the tr helper e.g::
 
