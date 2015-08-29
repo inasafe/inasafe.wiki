@@ -30,54 +30,42 @@ all aspects and is described in section "Make translations" below.
 
 ### Translation of strings *not* in the gui such as impact functions
 
-* Import the gettext helper e.g::
+* Import the `tr` method from `safe/utilities/i18n.py`. 
 
-   from safe.common.utilities import ugettext as tr
-
-   (Note that you must have the sequence "import ugettext" in the statement.
-   It will not work as part of a multiple import such as import x, y,
-   ugettext as tr)
-
-* All strings should be wrapped using the tr helper e.g::
-
-    tr('Are there enough shelters available for %i people?') % displaced
+* All strings should be wrapped using the tr method e.g::
+  
+  `tr('Are there enough shelters available for %i people?') % displaced`
 
 * The library will use at run-time the :samp:`LANG` environment variable which
   should be set to the iso code e.g. 'id' for 'Indonesia' of the Locale
   you wish to use.
   This is done automatically for you by the QGIS Plugin,
-  but if you are using the |project_name| library in another context,
+  but if you are using the InaSAFE library in another context,
   be sure to set it before using any library functions if you want them to
   return translated strings e.g.::
 
       os.environ['LANG'] = 'id'
       # do stuff with InaSAFE lib
 
-Translation of strings that appear at runtime
-.............................................
+### Translation of strings that appear at runtime
 
 This applies e.g. to titles of layers or attribute names in data.
 The translation system works by scanning the Python code for strings marked
 as described above.
 However, it has know way of knowing about titles of layers or names that
-appear in datasets processed by |project_name|.
+appear in datasets processed by InaSAFE.
 However, if such names are known a-priori they can be made visible to the
 translation system as follows:
 
-* Edit the file::
-
-    common/dynamic_translations.py
-
-  and add the name to the dictionary "names". E.g.
-  :samp:`'college' = tr('college')`
+* Edit the file `safe/common/dynamic_translations.py` then add the English string inside `dynamic_translation` method. For example: `tr('college')`
 * Update the translation strings as described in the section below
-* Make impact functions refer to the dynamic translations e.g. as in this
-  example::
+* **[Fix Me]** Make impact functions refer to the dynamic translations e.g. as in this
+  example.::
 
-      from common.dynamic_translations import names as internationalised_values
+    from safe.common.dynamic_translations import names as internationalised_values
 
-      if building_type in internationalised_values:
-          building_type = internationalised_values[building_type]
+    if building_type in internationalised_values:
+        building_type = internationalised_values[building_type]
 
 Make translations
 -----------------
