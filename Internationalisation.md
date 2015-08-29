@@ -60,32 +60,24 @@ translation system as follows:
 * Edit the file `safe/common/dynamic_translations.py` then add the English string inside `dynamic_translation` method. For example: `tr('college')`
 * Update the translation strings as described in the section below
 * **[Fix Me]** Make impact functions refer to the dynamic translations e.g. as in this
-  example.::
+  example.
 
-    from safe.common.dynamic_translations import names as internationalised_values
+`    from safe.common.dynamic_translations import names as internationalised_values`
+    `if building_type in internationalised_values:`
+        `building_type = internationalised_values[building_type]`
 
-    if building_type in internationalised_values:
-        building_type = internationalised_values[building_type]
-
-Make translations
------------------
+### Make translations
 
 When new strings have been added as described above the procedure to
 translate them is (example is given for LANG=id):
 
-* run :samp:`make update-translation-strings` to collect all strings marked
-  for translation
-* Using either an editor or the tool Qt Linguist provide translations in the
-  files
+* run `make update-translation-strings` to collect all strings marked for translation
+* Using either an editor or the tool Qt Linguist or Transifex provide translations in the
+  file: i18n/inasafe_id.ts (This is for Bahasa Indonesia translation, you can add another one).
 
-  * safe/i18n/id/LC_MESSAGES/inasafe.po
-  * safe_qgis/i18n/inasafe_id.ts
+* run `make compile-translation-strings` to make the translations available to InaSAFE
 
-* run :samp:`make compile-translation-strings` to make the translations
-  available to |project_name|
-
-Adding a new language
----------------------
+### Adding a new language
 
 To add a new language, edit the :samp:`Makefile` file and append the new
 locale to the bottom of the file.
@@ -97,9 +89,7 @@ change this section::
     LOCALES = en id
 
 By adding the local identified 'af'
-::
-
-    LOCALES = en id af
+`    LOCALES = en id af`
 
 Save and close the Makefile.
 Next you need to create the initial translation stringlist for that locale.
