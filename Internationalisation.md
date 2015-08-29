@@ -11,11 +11,9 @@ This document is divided into three parts:
 
 The translation system works differently for different parts of the project:
 
-* Strings that appear in the |project_name| graphical user interface (gui
-  module). These include buttons, help strings, menu items etc.
-* Strings that appear in the Python code which constitutes the rest of
-  |project_name| including the impact functions.
-* Strings that appear in data and keywords used by |project_name|.
+* Strings that appear in the InaSAFE graphical user interface (safe/gui). These include buttons, help strings, menu items etc.
+* Strings that appear in the Python code which constitutes the rest of InaSAFE including the impact functions.
+* Strings that appear in data and keywords used by InaSAFE.
 * Strings that appear in this documentation and the web site.
 
 Flagging strings for translation is done differently for these four cases
@@ -23,19 +21,14 @@ and are treated separately in the next sections.
 However, making and deploying the translations is unified and takes care of
 all aspects and is described in section "Make translations" below.
 
-Translation of strings in the gui module
-........................................
+### Translation of strings in the gui module
 
-* Classes and anonymous functions that do not inherit from the class QObject
-  should use the format
-  :samp:`QCoreApplication.translate('InaSAFE', 'Translations loaded')`
-* Classes that inherit from QObject should use the form :samp:`self.tr('foo')`
-* String replacement arguments should be provided using the QString
-  :samp:`arg` method. Example: :samp:`self.tr('Error: %1').arg(message)`
+* Classes and anonymous functions that do not inherit from the class QObject should use the format `tr('InaSAFE', 'Translations loaded')`. Whereas `tr` is imported from `from safe.utilities.i18n import tr`
+* Classes that inherit from QObject should use the form `self.tr('foo')`
+* String replacement arguments should be provided using the QString `arg` method. Example: `self.tr('Error: %1').arg(message)`
 
 
-Translation of strings *not* in the gui such as impact functions
-................................................................
+### Translation of strings *not* in the gui such as impact functions
 
 * Import the gettext helper e.g::
 
