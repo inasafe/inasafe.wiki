@@ -222,70 +222,19 @@ As developer, before a release you should do:
     and already translated strings will remain translated.
 
 
-## Library Translations
-
-Low level gettext usage
-.......................
-
-.. note:: This is here for reference only, the
-    :samp:`make update-translation-strings` make target will do all this for
-    you.
-
-
-Translation is done using gettext.
-
-Create the initial .po file::
-
-   xgettext -d id -o i18n/id/LC_MESSAGES/inasafe.po i18ntest.py
-
-After you create the initial .pot, you need to specify the characterset and
-encoding for that file (by editing it with a text editor).
-For example
-::
-
-   "Content-Type: text/plain; charset=UTF-8\n"
-   "Content-Transfer-Encoding: 8bit\n"
-
-If you add strings to the file, update the .pot file by adding -j option
-::
-
-   xgettext -j -d id -o i18n/id/LC_MESSAGES/inasafe.po i18ntest.py
-
-Next, you can make the .po files available to translators.
-Recent versions of QtLinguist support translations of .po files,
-so you can use a similar process to that described in the gui section above.
-
-When the .po file has been updated, it should be committed to the git
-repository (e.g. via a pull request from the user's repository clone, or by
-emailing the .po file to a developer).
-After receiving an updated .po file, it should be compiled to a :samp:`.mo`
-file (which is a binary representation of the strings)
-::
-
-   msgfmt -o i18n/id/LC_MESSAGES/inasafe.mo i18n/id/LC_MESSAGES/inasafe.po
-
-The :samp:`msgfmt` command accepts one or more input files which can be
-merged into a single :samp:`.mo`.
-
-.. note:: These functions are wrapped as make scripts so you should not need to
-    use them on a day to day basis.
-
-.. _library-release-label:
-
-Preparing for a release
-.......................
+## Preparing for a release
 
 As developer, before a release you should do:
 
-* Run :samp:`make update-translation-strings` to update the translation files.
+* Run `make update-translation-strings` to update the translation files.
 * Upload the translation strings to transifex.
-* Instruct your translators to open the .po file for their locale with
+* Instruct your translators to open the .ts file for their locale with
   QtLinguist (by downloading from transifex), or to use the online tools
   transifex provides.
 * Commit the returned file from the translator when all strings have been
   translated by downloading it from transifex and replacing the file in the
   source tree.
-* Run :samp:`make compile-translation-strings` to create binary loadable
+* Run `make compile-translation-strings` to create binary loadable
   translations (.mo files).
 * Ensure the .mo files are distributed with the release (the .po files do not
   need to be released).
@@ -298,13 +247,12 @@ As developer, before a release you should do:
     workspace with any new changes that appeared on disk.
 
 .. note::
-   :samp:`make update-translation-strings` is non destructive.
+   `make update-translation-strings` is non destructive.
    That is, you can safely run it as many times as you like,
    new strings will be added to it, deprecated strings will be left in place
    and already translated strings will remain translated.
 
-Adding a new source file for translation
-........................................
+### Adding a new source file for translation
 
 To add a new source file, run
 ::
