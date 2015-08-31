@@ -100,40 +100,27 @@ doing
 
    make update-translation-strings
 
-to generate the gettext .po files under :file:`safe\i18n/en_ZA/LC_MESSAGES` the
-and Qt Linguist .ts files under :file:`safe_qgis.i18n`.
+to generate  Qt Linguist .ts files under `i18n` directory.
 
 .. note:: Don't forget to ``git add`` the new files to place them under version
     control.
 
-To convert the .po file to a binary .mo file (which is used at runtime for
-the actual translation), follow the :ref:`library-release-label` section above.
+## Transifex
 
-.. _qgis-plugin:
-
-Transifex
-----------
-
-Initial setup
-.............
+### Initial setup
 
 Things you need to do once per Client Computer:
 
 * Create a Transifex account on http://www.transifex.org
-* :command:`sudo pip install transifex-client`
+* `sudo pip install transifex-client`
 * go to :file:`/tmp` and write :command:`tx init` to create your
   :file:`.transifexrc` file
-* go back to your :file:`inasafe-doc` folder
+* go back to your :file:`inasafe-dev` folder
 
 
 Transifex calls files 'resources' and each resource you upload can be
 translated into any of the locales you have set up in transifex.
-In |project_name| we have two resources (and the separate inasafe-doc project
-has many more).
-The resource in |project_name| are:
-
-* safe (gettext based .po file for the safe package)
-* safe_qgis (Qt based .ts file for the safe_qgis package)
+Currently, InaSAFE only have one resource under i18n directory. It's a Qt based .ts file.
 
 The methodology for creation of these resources can be reviewed in
 :file:`scripts/create-transifex-resources.sh`.
@@ -143,13 +130,11 @@ The methodology for creation of these resources can be reviewed in
 
 This script basically does this:
 
-* makes sure each po source file is registered as a transifex resource
-* adds a translation source for each locale (determined by subdirs of i18n dir)
+* adds a translation source for each locale (determined by different file under 18n directory)
   for each resource
 * pushes the resources and their translation files to transifex
 
-Pulling and pushing changes from transifex
-..........................................
+### Pulling and pushing changes from transifex
 
 A typical session to pull update and then push strings to transifex looks like
 this
@@ -157,8 +142,7 @@ this
 
     tx pull -a -f
     make update-translation-strings
-    git add safe/i18n
-    git add safe_qgis/i18n/
+    git add i18n
     git commit -m "Translation file updates" -a
     tx push -t -s -l id
 
@@ -166,8 +150,7 @@ this
 Which pushes the Indonesian updated translations files to transifex at the end
 ready for further input from translators.
 
-Pushing individual files
-^^^^^^^^^^^^^^^^^^^^^^^^
+### Pushing individual files
 
 You can also push individual files like this
 ::
@@ -188,8 +171,7 @@ Or like this (pushing translation too)
 that will push the source (-s) and translation file (-t) for language (-l) id
 for the resource (-r) safe up to the transifex web server.
 
-Pulling individual files
-^^^^^^^^^^^^^^^^^^^^^^^^
+### Pulling individual files
 
 You can pull individual translations from transifex to incorporate them into
 your local code tree.::
