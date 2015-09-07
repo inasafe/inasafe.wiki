@@ -22,9 +22,9 @@ We assume the following:
 Add a list of bash commands here used to successfully setup and configure the service.
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
-cd /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
+cd /home/data
 git clone git://github.com/kartoza/projecta.git changelog.inasafe.org
 cd changelog.inasafe.org/deployment
 cp docker-prod/71-apt-cacher-ng.template docker-prod/71-apt-cacher-ng
@@ -85,7 +85,7 @@ When running correctly the service will be available at http://changelog.inasafe
 To create nightly backups, add the following line to the crontab:
 
 ```
-0 22 * * * cd /data/changelog.inasafe.org/deployment && make dbbackup
+0 22 * * * cd /home/data/changelog.inasafe.org/deployment && make dbbackup
 ```
 
 # Restoring from backups
