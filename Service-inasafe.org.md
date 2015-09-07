@@ -94,3 +94,8 @@ cp backups/2015/09/07September2015.sql backups/wordpress.sql
 
 Extract the latest wp-content folder, replacing the wp-content folder. e.g.
 
+```
+cd /data/inasafe.org
+sudo tar xfz /data/inasafe.org/backups/2015/09/07September2015.wp-content-backup.tar.gz
+```
+
