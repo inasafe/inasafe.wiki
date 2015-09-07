@@ -14,10 +14,16 @@ We assume the following:
 * ``nginx`` is installed on the host
 * ``docker`` is installed on the host 
 * ``docker-compose`` is installed on the host 
+* ``links2`` is installed on the host
+* ``rpl`` is installed on the host
 
+```sudo apt-get install git nginx link2 rpl``
+
+Use docker and docker-compose from the upstream docker repos please.
 
 # Setup procedure
 
+**Note:** Only follow this procedure for initial setup - it is destructive!
 
 ```
 sudo mkdir /data
@@ -25,7 +31,12 @@ sudo chgrp docker /data
 cd /data
 git clone git://github.com/AIFDR/inasafe.org.git
 cd inasafe.org
-make run
+cp <path to most recent sql backup> backups/wordpress.sql
+rpl "blogtest.inasafe.org" "inasafe.org" backups/wordpress.sql
+sudo rm -rf wp-content/*
+sudo tar xfz <path to most recent wp-content backup>
+sudo chown -R www-data.www-data wp-content/
+make webwithrestore
 ```
 
 You should see the docker ps listing at the end of this process showing the two InaSAFE.org containers e.g.:
@@ -40,7 +51,7 @@ Once they are running, create the nginx symlink:
 
 ```
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/inasafe.irg/inasafe.org.nginx.conf .
+sudo ln -s /data/inasafe.org/inasafe.org.nginx.conf .
 sudo nginx -t
 ```
 
@@ -59,6 +70,13 @@ Add / alter your DNS so that the ``@`` / ``inasafe.org`` record points to:
 ```
 
 # Validation
+
+Test locally on the host with elinks2:
+
+```
+links2 http://localhost:8101
+```
+
 
 When running correctly the service will be available by visiting http://inasafe.org
 
@@ -98,4 +116,3 @@ Extract the latest wp-content folder, replacing the wp-content folder. e.g.
 cd /data/inasafe.org
 sudo tar xfz /data/inasafe.org/backups/2015/09/07September2015.wp-content-backup.tar.gz
 ```
-
