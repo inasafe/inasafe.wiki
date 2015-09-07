@@ -25,8 +25,8 @@ Use docker and docker-compose from the upstream docker repos please.
 **Note:** Only follow this procedure for initial setup - it is destructive!
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
 cd /data
 git clone git://github.com/AIFDR/inasafe.org.git
 cd inasafe.org
@@ -45,6 +45,10 @@ CONTAINER ID        IMAGE                       COMMAND                CREATED  
 32b689b79864        tutum/mysql:5.5             "/run.sh"              2 seconds ago       Up 1 seconds            3306/tcp                        inasafeorg_db_1   
 ```
 
+------------------
+
+**Note:** You normally won't need to do this!
+
 If the site is being restored from the staging server (e.g. you were testing new features in staging and want to migrate them to production then you also need to do:
 
 ```sql
@@ -54,13 +58,13 @@ docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET post_c
 docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_postmeta SET meta_value = replace(meta_value,'http://www.oldurl','http://www.newurl');"
 
 ```
-
+------------------
 
 Once they are running, create the nginx symlink:
 
 ```
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/inasafe.org/inasafe.org.nginx.conf .
+sudo ln -s /home/data/inasafe.org/inasafe.org.nginx.conf .
 sudo nginx -t
 ```
 
@@ -95,7 +99,7 @@ When running correctly the service will be available by visiting http://inasafe.
 To create nightly backups, add the following line to the crontab:
 
 ```
-0 22 * * * cd /data/inasafe.org && make dbbackup && make wpbackup
+0 22 * * * cd /home/data/inasafe.org && make dbbackup && make wpbackup
 ```
 
 Backups will be placed in the ``backups`` directory using the scheme:
@@ -125,5 +129,5 @@ Extract the latest wp-content folder, replacing the wp-content folder. e.g.
 
 ```
 cd /data/inasafe.org
-sudo tar xfz /data/inasafe.org/backups/2015/09/07September2015.wp-content-backup.tar.gz
+sudo tar xfz /home/data/inasafe.org/backups/2015/09/07September2015.wp-content-backup.tar.gz
 ```
