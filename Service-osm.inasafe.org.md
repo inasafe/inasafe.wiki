@@ -51,9 +51,9 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
+# DNS
+
 Using the DNS provider configuration panel - ensure that the osm subdomain is pointing to the production server at: ``5.9.160.107``
-
-
 
 
 # Validation
