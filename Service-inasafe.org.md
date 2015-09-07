@@ -17,7 +17,7 @@ We assume the following:
 * ``links2`` is installed on the host
 * ``rpl`` is installed on the host
 
-```sudo apt-get install git nginx link2 rpl``
+```sudo apt-get install git nginx link2 rpl```
 
 Use docker and docker-compose from the upstream docker repos please.
 
