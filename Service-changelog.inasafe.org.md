@@ -77,13 +77,19 @@ Add / alter your DNS so that the ``changelog.inasafe.org`` record points to:
 
 # Validation
 
-When running correctly the service will **(add description here of how you can know the service is running correctly)**.
+When running correctly the service will be available at http://changelog.inasafe.org 
 
 
 # Backups
 
-**Include details here on how to ensure the service is backed up onto and offline backup environment.**
+To create nightly backups, add the following line to the crontab:
+
+```
+0 22 * * * cd /data/changelog.inasafe.org/deployment && make dbbackup
+```
 
 # Restoring from backups
 
-**Include details here on how to restore the system to the state of the last nightly backups.**
+```
+make dbrestore
+```
