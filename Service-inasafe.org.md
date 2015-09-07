@@ -52,10 +52,8 @@ If the site is being restored from the staging server (e.g. you were testing new
 ```sql
 docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_options SET option_value = replace(option_value, 'http://blogtest.inasafe.org', 'http://inasafe.org') WHERE option_name = 'home' OR option_name = 'siteurl';"
 docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET guid = replace(guid, 'http://blogtest.inasafe.org','http://inasafe.org');"
-docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET post_content = replace(post_content, 'http://blogtest.inasafe.org', 'http://inasafe.org');
-"
-docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_postmeta SET meta_value = replace(meta_value,'http://www.oldurl','http://www.newurl');
-"
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET post_content = replace(post_content, 'http://blogtest.inasafe.org', 'http://inasafe.org');"
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_postmeta SET meta_value = replace(meta_value,'http://www.oldurl','http://www.newurl');"
 
 ```
 
