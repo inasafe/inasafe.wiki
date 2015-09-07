@@ -29,6 +29,8 @@ git clone git://github.com/kartoza/projecta.git changelog.inasafe.org
 cd changelog.inasafe.org/deployment
 cp docker-prod/71-apt-cacher-ng.template docker-prod/71-apt-cacher-ng
 make web
+sudo chmod -R 0700 pg/
+make web
 make collectstatic
 ```
 
@@ -57,7 +59,7 @@ Next deploy under nginx:
 
 ```
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/changelog.inasafe.org/deployment/projecta.nginx.conf changelog.inasafe.org.nginx.conf
+sudo ln -s /home/data/changelog.inasafe.org/deployment/projecta.nginx.conf changelog.inasafe.org.nginx.conf
 sudo nginx -t
 ```
 
