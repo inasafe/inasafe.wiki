@@ -28,8 +28,8 @@ cd /home/data
 git clone git://github.com/kartoza/projecta.git changelog.inasafe.org
 cd changelog.inasafe.org/deployment
 cp docker-prod/71-apt-cacher-ng.template docker-prod/71-apt-cacher-ng
-make web
 sudo chmod -R 0700 pg/
+docker-compose up -d db
 make web
 make collectstatic
 ```
