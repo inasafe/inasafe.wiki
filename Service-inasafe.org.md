@@ -25,10 +25,22 @@ sudo chgrp docker /data
 cd /data
 git clone git://github.com/AIFDR/inasafe.org.git
 cd inasafe.org
-docker-compose up -d
+make run
+```
+
+You should see the docker ps listing at the end of this process showing the two InaSAFE.org containers e.g.:
+
+```
+CONTAINER ID        IMAGE                       COMMAND                CREATED             STATUS                  PORTS                           NAMES
+8442bb6df913        tutum/wordpress-stackable   "/run.sh"              1 seconds ago       Up Less than a second   0.0.0.0:8101->80/tcp            inasafeorg_wordpress_1      
+32b689b79864        tutum/mysql:5.5             "/run.sh"              2 seconds ago       Up 1 seconds            3306/tcp                        inasafeorg_db_1   
+```
+
+Once they are running, create the nginx symlink:
+
+```
 cd /etc/nginx/sites-enabled
 sudo ln -s /data/inasafe.irg/inasafe.org.nginx.conf .
-
 sudo nginx -t
 ```
 
@@ -38,9 +50,17 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
+# DNS
+
+Add / alter your DNS so that the ``@`` record points to:
+
+```
+5.9.160.107
+```
+
 # Validation
 
-When running correctly the service will **(add description here of how you can know the service is running correctly)**.
+When running correctly the service will be available by visiting http://inasafe.org
 
 
 # Backups
@@ -62,5 +82,15 @@ Backups will be placed in the ``backups`` directory using the scheme:
 
 Retrieve a copy of the most recent backups. 
 
-1) Move the latest sql backup into the backups directory as ``wordpress.sql`` and then run ``make dbrestore``.
-2) Extract the latest wp-content folder, replacing the wp-content folder.
+## Database restore
+
+Move the latest sql backup into the backups directory as ``wordpress.sql`` and then run ``make dbrestore``. e.g
+
+```
+cp backups/2015/09/07September2015.sql backups/wordpress.sql
+```
+
+## WP Content restore
+
+Extract the latest wp-content folder, replacing the wp-content folder. e.g.
+
