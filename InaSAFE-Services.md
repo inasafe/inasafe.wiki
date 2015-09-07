@@ -1,4 +1,4 @@
-This page provides an index to all the running services used for InaSAFE. Click through to the service specific page to find detailed information on how to deploy that service on a fresh service, how to get backups etc.
+This page provides an index to all the running services used for InaSAFE. Click through to the service specific page to find detailed information on how to deploy that service on a fresh service, how to get backups etc. When adding a service here, please ensure to create a service description page adhering to the [Service Description Template](Service Description Template).
 
 Record   | Details | IP                  | Notes
 -------- | --------|------------------- | --------------------------------------
