@@ -2,7 +2,7 @@
 
 # Overview
 
-Please see [InaSAFE-Services](InaSAFE-Services) for an overview of all running services.
+Please see [Service Directory](Service-Directory) for an overview of all running services.
 
 This page describes how to setup and deploy a fresh instance of the 
 
