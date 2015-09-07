@@ -51,6 +51,13 @@ sudo mv /tmp/media/* media/
 sudo chown -R www-data.www-data media/
 sudo cp changelog.7September2015.dmp backups/latest.dmp
 make dbrestore
+```
+
+Next deploy under nginx:
+
+```
+cd /etc/nginx/sites-enabled
+sudo ln -s /data/changelog.inasafe.org/deployment/projecta.nginx.conf .
 sudo nginx -t
 ```
 
@@ -62,7 +69,11 @@ sudo /etc/init.d/nginx reload
 
 # DNS
 
-Describe here any DNS settings that need to be made for this service.
+Add / alter your DNS so that the ``changelog.inasafe.org`` record points to:
+
+```
+5.9.160.107
+```
 
 # Validation
 
