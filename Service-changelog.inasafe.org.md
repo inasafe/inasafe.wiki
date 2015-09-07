@@ -57,7 +57,7 @@ Next deploy under nginx:
 
 ```
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/changelog.inasafe.org/deployment/projecta.nginx.conf .
+sudo ln -s /data/changelog.inasafe.org/deployment/projecta.nginx.conf changelog.inasafe.org.nginx.conf
 sudo nginx -t
 ```
 
