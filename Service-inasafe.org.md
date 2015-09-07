@@ -121,6 +121,8 @@ cp backups/2015/09/07September2015.sql backups/wordpress.sql
 
 ## WP Content restore
 
+Note you should avoid restoring any backup pre 7 September 2015 since it will contain staging urls only.
+
 Extract the latest wp-content folder, replacing the wp-content folder. e.g.
 
 ```
