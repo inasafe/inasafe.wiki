@@ -70,10 +70,22 @@ sudo chgrp docker /data
 cd /data
 git clone git://github.com/AIFDR/docker-realtime-orchestration.git
 cd docker-realtime-orchestration/deployment
+cp docker-inasafe/realtime-rest.env.template docker-inasafe/realtime-rest.env
+cp docker-inasafe/realtime-rest.env.template docker-inasafe/realtime-rest-dev.env
 make build
 make deploy
 ```
 
+Modify docker-inasafe/realtime-rest.env according to the location of Realtime REST server.
+By using this configuration, the file should have a content like this:
+
+```
+INASAFE_REALTIME_REST_URL=http://5.9.160.107:61100/realtime/api/v1/
+INASAFE_REALTIME_REST_USER=test@realtime.inasafe.org
+INASAFE_REALTIME_REST_PASSWORD=t3st4ccount
+INASAFE_REALTIME_REST_LOGIN_URL=http://5.9.160.107:61100/realtime/api-auth/login/
+INASAFE_REALTIME_SHAKEMAP_HOOK_URL=http://5.9.160.107:61100/realtime/api/v1/indicator/notify_shakemap_push
+```
 This service will just needs to be run every minute. We set up crontab for this
 
 ```
