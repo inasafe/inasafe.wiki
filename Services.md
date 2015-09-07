@@ -11,5 +11,5 @@ osm.inasafe.org | [view details](service-osm.inasafe.org) | 5.9.160.107 | Produc
 users.inasafe.org | [view details](service-users.inasafe.org) | 5.9.160.107 | Production user map web site. Written in django, deployed in docker.
 realtime.inasafe.org | [view details](service-realtime.inasafe.org) | 5.9.160.107 | Production realtime earthquake impact report. This is a **critical** service. Currently static html, will soon be django in docker.
 experimental.inasafe.org | [view details](service-experimental.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - ad hoc builds
-nightly.inasafe.org | [view details](service-nightly.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - nightly builds
+nightly.inasafe.org | [view details](Service-nightly.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - nightly builds
 geonode.inasafe.org | [view details](service-geonode.inasafe.org) | 5.9.160.105 | Data repository for InaSAFE
