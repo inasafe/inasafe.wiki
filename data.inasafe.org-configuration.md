@@ -42,3 +42,11 @@ This is the InaSAFE Nightly Build repo last build at : Mon Sep 7 07:44:54 SAST 2
 ```
 
 In addition the service should be available as a custom plugin repository as described on [this page](Nightly Builds).
+
+# Backups
+
+This service is stateless - no backups need to be made. If it needs to be redeployed on a new server, simply follow the procedure described above and wait for the first package build to trigger.
+
+# Restoring from backups
+
+No backup restore is needed.
