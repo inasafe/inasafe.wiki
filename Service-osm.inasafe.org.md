@@ -28,9 +28,19 @@ cd /data
 git clone git://github.com/kartoza/osm-reporter.git 
 cd osm-reporter
 docker-compose up -d
-
+cd /etc/nginx/sites-enabled
+sudo ln -s /data/os-reporter/osm.inasafe.org.nginx.conf .
 ```
 
+Verify the docker jobs are running:
+
+```
+dps | grep osm
+bf031e4093b3        kartoza/osm-reporter      "python server.py"     About a minute ago   Up About a minute   0.0.0.0:64000->8080/tcp         osmreporter_web_1           
+a8b2dad2d344        kartoza/postgis:9.4-2.1   "/bin/sh -c /start-p   2 minutes ago        Up 2 minutes        5432/tcp                        osmreporter_db_1  
+```
+
+Now verify that nginx is properly configured:
 ```
 sudo nginx -t
 ```
