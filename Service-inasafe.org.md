@@ -15,9 +15,8 @@ We assume the following:
 * ``docker`` is installed on the host 
 * ``docker-compose`` is installed on the host 
 * ``links2`` is installed on the host
-* ``rpl`` is installed on the host
 
-```sudo apt-get install git nginx link2 rpl```
+```sudo apt-get install git nginx link2```
 
 Use docker and docker-compose from the upstream docker repos please.
 
@@ -32,7 +31,6 @@ cd /data
 git clone git://github.com/AIFDR/inasafe.org.git
 cd inasafe.org
 cp <path to most recent sql backup> backups/wordpress.sql
-rpl "blogtest.inasafe.org" "inasafe.org" backups/wordpress.sql
 sudo rm -rf wp-content/*
 sudo tar xfz <path to most recent wp-content backup>
 sudo chown -R www-data.www-data wp-content/
