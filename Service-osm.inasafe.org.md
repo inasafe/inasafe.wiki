@@ -51,15 +51,23 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
+Using the DNS provider configuration panel - ensure that the osm subdomain is pointing to the production server at: ``5.9.160.107``
+
+
+
+
 # Validation
 
-When running correctly the service will **(add description here of how you can know the service is running correctly)**.
+When running correctly the service will be available at:
 
+http://osm.inasafe.org/
+
+The [unit tests](https://github.com/AIFDR/inasafe/blob/develop/safe/utilities/test/test_osm_downloader.py) for the osm downloader tool should work correctly.
 
 # Backups
 
-**Include details here on how to ensure the service is backed up onto and offline backup environment.**
+This service is stateless - no backups need to be made.
 
 # Restoring from backups
 
-**Include details here on how to restore the system to the state of the last nightly backups.**
+No restore is needed to redeploy this service.
