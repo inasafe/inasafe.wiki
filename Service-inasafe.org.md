@@ -15,14 +15,19 @@ We assume the following:
 * ``docker`` is installed on the host 
 * ``docker-compose`` is installed on the host 
 
-**Add any other assumptions above.**
 
 # Setup procedure
 
-Add a list of bash commands here used to successfully setup and configure the service.
 
 ```
-
+sudo mkdir /data
+sudo chgrp docker /data
+cd /data
+git clone git://github.com/AIFDR/inasafe.org.git
+cd inasafe.org
+docker-compose up -d
+cd /etc/nginx/sites-enabled
+sudo ln -s /data/inasafe.irg/inasafe.org.nginx.conf .
 
 sudo nginx -t
 ```
