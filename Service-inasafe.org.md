@@ -47,6 +47,19 @@ CONTAINER ID        IMAGE                       COMMAND                CREATED  
 32b689b79864        tutum/mysql:5.5             "/run.sh"              2 seconds ago       Up 1 seconds            3306/tcp                        inasafeorg_db_1   
 ```
 
+If the site is being restored from the staging server (e.g. you were testing new features in staging and want to migrate them to production then you also need to do:
+
+```sql
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_options SET option_value = replace(option_value, 'http://blogtest.inasafe.org', 'http://inasafe.org') WHERE option_name = 'home' OR option_name = 'siteurl';"
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET guid = replace(guid, 'http://blogtest.inasafe.org','http://inasafe.org');"
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_posts SET post_content = replace(post_content, 'http://blogtest.inasafe.org', 'http://inasafe.org');
+"
+docker exec -ti inasafeorg_db_1 mysql wordpress -Bse "UPDATE wp_postmeta SET meta_value = replace(meta_value,'http://www.oldurl','http://www.newurl');
+"
+
+```
+
+
 Once they are running, create the nginx symlink:
 
 ```
