@@ -35,6 +35,10 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
+# DNS
+
+Describe here any DNS settings that need to be made for this service.
+
 # Validation
 
 When running correctly the service will **(add description here of how you can know the service is running correctly)**.
