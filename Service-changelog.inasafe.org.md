@@ -29,6 +29,28 @@ git clone git://github.com/kartoza/projecta.git changelog.inasafe.org
 cd changelog.inasafe.org/deployment
 cp docker-prod/71-apt-cacher-ng.template docker-prod/71-apt-cacher-ng
 make web
+make collectstatic
+```
+
+After coming up the service shoudl be running with these docker containers:
+
+```
+timlinux@docker:/data/changelog.inasafe.org/deployment⟫ dps
+CONTAINER ID        IMAGE                       COMMAND                CREATED             STATUS              PORTS                                      NAMES
+d1fd7bbc530c        kartoza/pg-backup           "/start.sh"            38 seconds ago      Up 36 seconds                                                  projecta_dbbackups_1        
+7d32dfa2bdcf        nginx                       "nginx -g 'daemon of   40 seconds ago      Up 38 seconds       80/tcp, 443/tcp, 0.0.0.0:61200->8080/tcp   projecta_web_1              
+db0201792ab5        projecta_uwsgi              "uwsgi --ini /uwsgi.   41 seconds ago      Up 39 seconds       8080/tcp                                   projecta_uwsgi_1            
+e93b3b493c0a        catatnight/postfix          "/bin/sh -c '/opt/in   5 minutes ago       Up 5 minutes                                                   projecta_smtp_1             
+97dcd784c34e        kartoza/postgis:9.4-2.1     "/bin/sh -c /start-p   5 minutes ago       Up 5 minutes        5432/tcp                                   projecta_db_1 
+```
+
+Now restore existing dump and media folder - copy the latest backup to ``deployment/backups/latest.dmp`` 
+
+```
+sudo mv /tmp/media/* media/
+sudo chown -R www-data.www-data media/
+sudo cp changelog.7September2015.dmp backups/latest.dmp
+make dbrestore
 sudo nginx -t
 ```
 
