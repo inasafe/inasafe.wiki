@@ -29,7 +29,7 @@ git clone git://github.com/kartoza/osm-reporter.git
 cd osm-reporter
 docker-compose up -d
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/os-reporter/osm.inasafe.org.nginx.conf .
+sudo ln -s /data/osm-reporter/osm.inasafe.org.nginx.conf .
 ```
 
 Verify the docker jobs are running:
