@@ -1,6 +1,6 @@
 # Overview
 
-Please see [InaSAFE-Services](InaSAFE-Services) for an overview of all running services.
+Please see [Service Directory](Service-Directory) for an overview of all running services.
 
 This page describes how to setup and deploy a fresh instance of the nightly development snapshot builder for InaSAFE. The service runs as a docker container and is stateless. It contains a cron job which runs a bash script that will check out the latest version of InaSAFE develop branch, build a package and place it in a directory which is published via a second container running nginx.
 
