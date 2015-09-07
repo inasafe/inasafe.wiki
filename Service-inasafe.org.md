@@ -52,7 +52,7 @@ sudo /etc/init.d/nginx reload
 
 # DNS
 
-Add / alter your DNS so that the ``@`` record points to:
+Add / alter your DNS so that the ``@`` / ``inasafe.org`` record points to:
 
 ```
 5.9.160.107
