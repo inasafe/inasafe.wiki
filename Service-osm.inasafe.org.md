@@ -22,14 +22,14 @@ We assume the following:
 Add a list of bash commands here used to successfully setup and configure the service.
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
-cd /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
+cd /home/data
 git clone git://github.com/kartoza/osm-reporter.git 
 cd osm-reporter
 docker-compose up -d
 cd /etc/nginx/sites-enabled
-sudo ln -s /data/osm-reporter/osm.inasafe.org.nginx.conf .
+sudo ln -s /home/data/osm-reporter/osm.inasafe.org.nginx.conf .
 ```
 
 Verify the docker jobs are running:
@@ -62,7 +62,7 @@ When running correctly the service will be available at:
 
 http://osm.inasafe.org/
 
-The [unit tests](https://github.com/AIFDR/inasafe/blob/develop/safe/utilities/test/test_osm_downloader.py) for the osm downloader tool should work correctly.
+The InaSAFE [unit tests](https://github.com/AIFDR/inasafe/blob/develop/safe/utilities/test/test_osm_downloader.py) for the osm downloader tool should work correctly.
 
 # Backups
 
