@@ -92,6 +92,8 @@ To create nightly backups, add the following line to the crontab:
 
 # Restoring from backups
 
+Copy the backup you want to restore to ``backups/latest.dmp`` then do:
+
 ```
 make dbrestore
 ```
