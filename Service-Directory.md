@@ -1,5 +1,7 @@
 This page provides an index to all the running services used for InaSAFE. Click through to the service specific page to find detailed information on how to deploy that service on a fresh service, how to get backups etc. When adding a service here, please ensure to create a service description page adhering to the [Service Description Template](Service Template).
 
+## Production services
+
 Service   | Details | IP                  | Notes
 -------- | --------|------------------- | --------------------------------------
 http://inasafe.org | [view details](Service-inasafe.org) | 5.9.160.107 |Main website for InaSAFE running wordpress in docker
@@ -13,3 +15,16 @@ http://realtime.inasafe.org | [view details](Service-realtime.inasafe.org) | 5.9
 http://experimental.inasafe.org | [view details](Service-experimental.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - ad hoc builds
 http://nightly.inasafe.org | [view details](Service-nightly.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - nightly builds
 http://geonode.inasafe.org | [view details](Service-geonode.inasafe.org) | 5.9.160.105 | Data repository for InaSAFE
+
+
+## Staging services
+
+Service   | Details | IP                  | Notes
+-------- | --------|------------------- | --------------------------------------
+http://staging.inasafe.org | [view details](Service-staging.inasafe.org) | TBD |Staging website for InaSAFE running wordpress in docker
+http://staging.docs.inasafe.org | [view details](Service-staging.docs.inasafe.org) | TBD | Staging  documentation repository for training materials (develop)
+http://staging.floods.inasafe.org | [view details](Service-staging.floods.inasafe.org) | TBD | Production site for flood reporting system written in django, deployed in docker.
+http://staging.osm.inasafe.org | [view details](Service-staging.osm.inasafe.org) | TBD | Staging download server for OSM data used in InaSAFE, written in flask
+http://staging.users.inasafe.org | [view details](Service-staging.users.inasafe.org) | TBD | Staging user map web site. Written in django, deployed in docker.
+http://staging.realtime.inasafe.org | [view details](Service-staging.realtime.inasafe.org) | TBD | Staging realtime earthquake impact report. Django in docker.
+http://staging.geonode.inasafe.org | [view details](Service-staging.geonode.inasafe.org) | TBD | Staging data repository for InaSAFE.
