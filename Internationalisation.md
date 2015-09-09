@@ -14,9 +14,8 @@ The translation system works differently for different parts of the project:
 * Strings that appear in the InaSAFE graphical user interface (safe/gui). These include buttons, help strings, menu items etc.
 * Strings that appear in the Python code which constitutes the rest of InaSAFE including the impact functions.
 * Strings that appear in data and keywords used by InaSAFE.
-* Strings that appear in this documentation and the web site.
 
-Flagging strings for translation is done differently for these four cases
+Flagging strings for translation is done differently for these three cases
 and are treated separately in the next sections.
 However, making and deploying the translations is unified and takes care of
 all aspects and is described in section "Make translations" below.
