@@ -3,7 +3,7 @@
 This document is divided into three parts:
 
 1. [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to quickly remember how to mark a word or phrase for translation
-1. [QGIS Plugin](https://github.com/AIFDR/inasafe/wiki/Internationalisation#qgis-plugin) - this is in-depth information on how the translation framework is set up for Qt based code components.
+1. [Transifex](https://github.com/AIFDR/inasafe/wiki/Internationalisation#transifex) - this is in-depth information on how the translation framework is set up for Qt based code components.
 1. [Library Translation](https://github.com/AIFDR/inasafe/wiki/Internationalisation#library-translations) - this is in-depth information on how the translation framework is set up for the pure python library implementation.
 
 
@@ -65,7 +65,7 @@ translation system as follows:
     `if building_type in internationalised_values:`
         `building_type = internationalised_values[building_type]`
 
-### Make translations
+### Translation Workflow
 
 When new strings have been added as described above the procedure to
 translate them is (example is given for LANG=id):
@@ -73,13 +73,12 @@ translate them is (example is given for LANG=id):
 * run `make update-translation-strings` to collect all strings marked for translation
 * Using either an editor or the tool Qt Linguist or Transifex provide translations in the
   file: i18n/inasafe_id.ts (This is for Bahasa Indonesia translation, you can add another one).
-
 * run `make compile-translation-strings` to make the translations available to InaSAFE
 
 ### Adding a new language
 
-To add a new language, edit the :samp:`Makefile` file and append the new
-locale to the bottom of the file.
+To add a new language, edit the `Makefile` file and append the new
+locale to LOCALE variable.
 For example, to add South African english as a new locale,
 change this section::
 
@@ -103,6 +102,21 @@ to generate  Qt Linguist .ts files under `i18n` directory.
 
 .. note:: Don't forget to ``git add`` the new files to place them under version
     control.
+
+After that open file `scripts/create_pro_file.sh` to add the new language to be compiled. In the bottom part of the file you find::
+
+    echo "
+    TRANSLATIONS = i18n/inasafe_id.ts \\
+                   i18n/inasafe_fr.ts"  >> ${PRO_FILE}
+
+Edit add i18n/inasafe_af.ts to the line::
+
+    echo "
+    TRANSLATIONS = i18n/inasafe_id.ts \\
+                   i18n/inasafe_fr.ts \\
+                   i18n/inasafe_af.ts"  >> ${PRO_FILE}
+
+By doing this, the translation for the new language will be compiled and will appear when we use the localization.
 
 ## Transifex
 
