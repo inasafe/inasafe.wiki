@@ -190,37 +190,6 @@ Alternatively the transifex online translation service can be used.
 .. note:: We prefer to do translations in transifex as the process is easier to
     do collaboratively.
 
-Preparing for a release
-.......................
-
-As developer, before a release you should do:
-
-* Run :samp:`make update-translation-strings` to update the translation files.
-* Distribute the .ts files under :samp:`gui/i18n` to the translators (i.e. by
-  uploading them to transifex).
-* Instruct them to open the .ts file for their locale with QtLinguist (by
-  downloading from transifex), or to use the online tools transifex provides.
-* Commit the returned file from the translator when all strings have been
-  translated by downloading it from transifex and replacing the file in the
-  source tree.
-* Run :samp:`make compile-translation-strings` to create binary loadable
-  translations.
-* Ensure the .qm files are distributed with the release (the .ts files do not
-  need to be released).
-
-.. note:: Translators using QtLinguist should take heed - when refreshing
-    the .ts file in QtLinguist, the file *must be closed*
-    (:menuselection:`File --> Close`) and then reopened.
-    Simply loading doing (:menuselection:`File --> Open`) and choosing the
-    same file you already have in the workspace will not refresh the
-    workspace with any new changes that appeared on disk.
-
-.. note:: *make update-translation-strings* is non destructive.
-    That is, you can safely run it as many times as you like,
-    new strings will be added to it, deprecated strings will be left in place
-    and already translated strings will remain translated.
-
-
 ## Preparing for a release
 
 As developer, before a release you should do:
