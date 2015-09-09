@@ -7,7 +7,7 @@ This document is divided into three parts:
 1. [Library Translation](https://github.com/AIFDR/inasafe/wiki/Internationalisation#library-translations) - this is in-depth information on how the translation framework is set up for the pure python library implementation.
 
 
-## Quick Reference
+## Mark String for Translation
 
 The translation system works differently for different parts of the project:
 
@@ -233,16 +233,3 @@ As developer, before a release you should do:
    That is, you can safely run it as many times as you like,
    new strings will be added to it, deprecated strings will be left in place
    and already translated strings will remain translated.
-
-### Adding a new source file for translation
-
-To add a new source file, run
-::
-
-   make update-translation-strings`
-
-to generate the updated .po file and make it available to translators.
-When the translated file is returned from the translators (or via transifex)
-we will convert the .po file to a binary .mo file (which is used at runtime
-for the actual translation) then follow the :ref:`library-release-label`
-section above.
