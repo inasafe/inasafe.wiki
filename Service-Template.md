@@ -1,8 +1,8 @@
-**This is a configuration description template. Copy and paste the contents below into a new page and then fill out the details in each section as needed. The page you create should be named in the format: ``service-<url>`` e.g. ``service-inasafe.org``. Be sure to add an entry to the service list page too at [Service Directory](Services).**
+**This is a configuration description template. Copy and paste the contents below into a new page and then fill out the details in each section as needed. The page you create should be named in the format: ``service-<url>`` e.g. ``service-inasafe.org``. Be sure to add an entry to the service list page too at [Service Directory](Services-Directory).**
 
 # Overview
 
-Please see [Service Directory](Services) for an overview of all running services.
+Please see [Service Directory](Services-Directory) for an overview of all running services.
 
 This page describes how to setup and deploy a fresh instance of the 
 
