@@ -18,14 +18,14 @@ We assume the following:
 # Setup procedure
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
-cd /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
+cd /home/data
 git clone git://github.com/AIFDR/nightly.inasafe.org.git
 cd nightly.inasafe.org
 docker-compose up -d
 cd /etc/nginx/sites-enabled
-ln -s /data/nightly.inasafe.org/nightly.inasafe.org.nginx.conf .
+ln -s /home/data/nightly.inasafe.org/nightly.inasafe.org.nginx.conf .
 sudo nginx -t
 ```
 
