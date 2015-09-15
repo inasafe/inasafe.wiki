@@ -1,12 +1,5 @@
 # Internationalisation Support
 
-This document is divided into three parts:
-
-1. [Quick Reference](https://github.com/AIFDR/inasafe/wiki/Internationalisation#quick-reference) - use this if you just want to quickly remember how to mark a word or phrase for translation
-1. [Transifex](https://github.com/AIFDR/inasafe/wiki/Internationalisation#transifex) - this is in-depth information on how the translation framework is set up for Qt based code components.
-1. [Library Translation](https://github.com/AIFDR/inasafe/wiki/Internationalisation#library-translations) - this is in-depth information on how the translation framework is set up for the pure python library implementation.
-
-
 ## Mark String for Translation
 
 The translation system works differently for different parts of the project:
