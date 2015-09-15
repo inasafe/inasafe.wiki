@@ -166,8 +166,7 @@ You can also push individual files like this
 that will push the source (-s) for language (-l) id for the resource (-r)
 safe up to the transifex web server.
 
-.. note:: In most cases you will want to do a source only push to avoid
-    overwriting ongoing translation work on the transifex server.
+Note: In most cases you will want to do a source only push to avoid overwriting ongoing translation work on the transifex server.
 
 Or like this (pushing translation too)
 ::
@@ -186,16 +185,8 @@ your local code tree.::
 
 Notice that there is no (-s) option for pull - you can only get the translation.
 
-## QGIS Plugin
-
-
-The QGIS Plugin uses QtLinguist.
-This free, open source application can be downloaded and used to translate
-the Qt translation files.
-Alternatively the transifex online translation service can be used.
-
-.. note:: We prefer to do translations in transifex as the process is easier to
-    do collaboratively.
+## QtLinguist
+Beside Transifex we can also translate by using QtLinguist. This free, open source application can be downloaded and used to translate Qt translation files offline.
 
 ## Preparing for a release
 
@@ -214,15 +205,6 @@ As developer, before a release you should do:
 * Ensure the .mo files are distributed with the release (the .po files do not
   need to be released).
 
-.. note:: Translators should take heed - when refreshing the .po file in
-    QtLinguist, the file *must be closed* (:menuselection:`File --> Close`) and
-    then reopened.
-    Simply loading doing (:menuselection:`File --> Open`) and choosing the
-    same file you already have in the workspace will not refresh the
-    workspace with any new changes that appeared on disk.
-
-.. note::
-   `make update-translation-strings` is non destructive.
-   That is, you can safely run it as many times as you like,
-   new strings will be added to it, deprecated strings will be left in place
-   and already translated strings will remain translated.
+Note:
+- Translators should take heed - when refreshing the .po file in QtLinguist, the file *must be closed* (:menuselection:`File --> Close`) and then reopened. Simply loading doing (:menuselection:`File --> Open`) and choosing the same file you already have in the workspace will not refresh the workspace with any new changes that appeared on disk.
+- `make update-translation-strings` is non destructive. That is, you can safely run it as many times as you like, new strings will be added to it, deprecated strings will be left in place and already translated strings will remain translated.
