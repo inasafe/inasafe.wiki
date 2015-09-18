@@ -31,7 +31,6 @@ Token | Type | Purpose
 [date] | Label Item | InaSAFE will insert the report date in place of this token.
 [time-title] | Label Item | Will insert the word 'Time' as localised text in place of this token. **Note**: Added in version 3.2
 [time] | Label Item | InaSAFE will insert the report time in place of this token.
-[inasafe-title] | Label Item | Will insert the word 'Disclaimer' as localised text in place of this token. **Note**: Added in version 3.2
 [safe-version] | Label Item | InaSAFE will insert the version of InaSAFE used to generate the report. **Note**: Deprecated in 3.2 - use ``inasafe-version`` rather.
 [version-title] | Label Item | Will insert the word 'Version' as localised text in place of this token. **Note**: Added in version 3.2
 [inasafe-version] | Label Item | Will insert the version of InaSAFE used to generate the report. **Note**: Added in 3.2.
