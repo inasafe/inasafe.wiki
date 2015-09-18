@@ -7,7 +7,7 @@ For InaSAFE you can prepare templates to be used in reporting. InaSAFE uses a co
 
 Expected ID | Type | Purpose
 ------------|------|---------
-safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: deprecated in 3.2
+safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: deprecated in 3.2, use ``inasafe-logo`` rather.
 inasafe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: added in 3.2
 supporters-logo | Picture Item | If used this will be replaced with the 'supporters logo'. **Note**: added in 3.2
 organisation-logo | Picture Item | If used this will be replaced with the organisation logo defined in InaSAFE options.
@@ -25,10 +25,15 @@ Here is an example of using an element ID to place an organisation logo on the l
 Token | Type | Purpose
 ------------|------|---------
 [impact-title] | Label Item | Will insert the title for the impact map.
+[disclaimer-title] | Label Item | Will insert the word 'Disclaimer' as localised text in place of this token. **Note**: Added in version 3.2
 [disclaimer] | Label Item | Will insert InaSAFE's standard disclaimer paragraph.
+[date-title] | Label Item | Will insert the word 'Disclaimer' as localised text in place of this token. **Note**: Added in version 3.2
 [date] | Label Item | InaSAFE will insert the report date in place of this token.
+[time-title] | Label Item | Will insert the word 'Time' as localised text in place of this token. **Note**: Added in version 3.2
 [time] | Label Item | InaSAFE will insert the report time in place of this token.
-[safe-version] | Label Item | InaSAFE will insert the version of InaSAFE used to generate the report.
+[inasafe-title] | Label Item | Will insert the word 'Disclaimer' as localised text in place of this token. **Note**: Added in version 3.2
+[safe-version] | Label Item | InaSAFE will insert the version of InaSAFE used to generate the report. **Note**: Deprecated in 3.2 - use ``inasafe-version`` rather.
+[inasafe-version] | Label Item | InaSAFE will insert the version of InaSAFE used to generate the report. **Note**: Added in 3.2.
 
 Here is an example of using replacement tokens in a text item. The ``[date]``, ``[time]`` and ``[safe-version]`` will be replaced with the appropriate content when the template is rendered.
 
