@@ -39,7 +39,7 @@ Token | Type | Purpose
 [version-text] | Label Item | Paragraph form of the version which will produced localised text similar to: 'Assessment carried out using InaSAFE release 3.2.0. **Note**: Added in 3.2
 [legend-title] | Label Item | Inserts the word 'Legend' as localised text. **Note**: Added in 3.2
 [information-title] | Label Item | Inserts the word 'Information' as localised text. **Note**: Added in 3.2
-[supporters-title] | Label Item | Inserts the phrase 'InaSAFE is supported by' as localised text. **Note**: Added in 3.2
+[supporters-title] | Label Item | Inserts the phrase 'Report produced by' as localised text. **Note**: Added in 3.2
 
 
 Here is an example of using replacement tokens in a text item. The ``[date]``, ``[time]`` and ``[safe-version]`` will be replaced with the appropriate content when the template is rendered.
