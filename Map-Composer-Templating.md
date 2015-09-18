@@ -7,7 +7,9 @@ For InaSAFE you can prepare templates to be used in reporting. InaSAFE uses a co
 
 Expected ID | Type | Purpose
 ------------|------|---------
-safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo.
+safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: deprecated in 3.2
+inasafe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: added in 3.2
+supporters-logo | Picture Item | If used this will be replaced with the 'supporters logo'. **Note**: added in 3.2
 organisation-logo | Picture Item | If used this will be replaced with the organisation logo defined in InaSAFE options.
 north-arrow | Picture Item | If used this will be replaced with a north arrow.
 impact-map | Map Item | If used this will be replaced with a map that is centered on the impact area.
