@@ -7,8 +7,9 @@ For InaSAFE you can prepare templates to be used in reporting. InaSAFE uses a co
 
 Expected ID | Type | Purpose
 ------------|------|---------
-safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: deprecated in 3.2, use ``inasafe-logo`` rather.
-inasafe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: added in 3.2
+safe-logo | Picture Item | If used, this will be replaced with the InaSAFE logo. **Note**: deprecated in 3.2, use ``black-inasafe-logo`` or ``white-inasafe-logo`` rather.
+black-inasafe-logo | Picture Item | If used, this will be replaced with the **BLACK** InaSAFE logo. The logo is in SVG so you can scale it to any reasonable size. **Note**: added in 3.2
+white-inasafe-logo | Picture Item | If used, this will be replaced with the **WHITE** InaSAFE logo. The logo is in SVG so you can scale it to any reasonable size. **Note**: added in 3.2
 supporters-logo | Picture Item | If used this will be replaced with the 'supporters logo'. **Note**: added in 3.2
 organisation-logo | Picture Item | If used this will be replaced with the organisation logo defined in InaSAFE options.
 north-arrow | Picture Item | If used this will be replaced with a north arrow.
