@@ -1,7 +1,7 @@
 For InaSAFE you can prepare templates to be used in reporting. InaSAFE uses a convention based approach. Two conventions are supported:
 
 * **Element ID's** - InaSAFE looks for elements with specific id's on the composer page and replaces them with InaSAFE specific content.
-* **Tokens within text elements** - InaSAFE looks for text within a text item and tries to replace it. The text must be written in square brackets ``[`` and ``]``
+* **Tokens within text elements** - InaSAFE looks for text within a text item and tries to replace it. The text must be written in square brackets (opening with ``[`` and closing with ``]``).
 
 # Element-ID's
 
