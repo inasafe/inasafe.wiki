@@ -15,6 +15,7 @@ http://realtime.inasafe.org | [view details](Service-realtime.inasafe.org) | 5.9
 http://experimental.inasafe.org | [view details](Service-experimental.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - ad hoc builds
 http://nightly.inasafe.org | [view details](Service-nightly.inasafe.org) | 5.9.160.107 | Experimental plugin repository for InaSAFE QGIS plugin - nightly builds
 http://geonode.inasafe.org | [view details](Service-geonode.inasafe.org) | 5.9.160.105 | Data repository for InaSAFE
+http://apidoc.inasafe.org | [view details](Service-apidoc.inasafe.org) | 5.9.160.107 | API Documentation for InaSAFE
 
 
 ## Staging services
