@@ -32,6 +32,8 @@ Installing non-release builds:
 
 The planning for InaSAFE future releases and features is done on the [github milestones page](https://github.com/AIFDR/inasafe/milestones).
 
+We also maintain a [features wish list](Features-wish-list) where you can 'brain dump' any ideas about things you would like to see in InaSAFE in the future.
+
 ## Guidelines
 
 * [Guidelines for this wiki](Wiki-Guidelines)
