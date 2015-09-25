@@ -111,9 +111,9 @@ Which should produce output like this:
 
 
 ```
-    QGIS PATH: /Applications/QGIS.app/contents/MacOS
+    QGIS PATH: /Applications/QGIS.app/Contents/MacOS
     PYTHON PATH: :/Applications/QGIS.app/Contents/Resources/python:/Library/Frameworks/
-    GDAL.framework/Versions/1.10/Python/2.7/site-packages
+    GDAL.framework/Versions/Current/Python/2.7/site-packages
 ```
 
 ### Verifying your system path
