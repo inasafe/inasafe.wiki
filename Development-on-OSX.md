@@ -193,3 +193,6 @@ PYTHONPATH : $PYTHONPATH:/Applications/QGIS.app/contents/Resources/python:/Appli
 # Not needed I think
 #QGIS_PATH : /Applications/QGIS.app
 ```
+
+### Known Issue
+Since the mac package doesnt put the test module in the QGIS.app bundle we can't run test that uses `QtTest`. You will get `ImportError: No module named QtTest` for running it.
