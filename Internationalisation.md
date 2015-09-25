@@ -84,7 +84,7 @@ By adding the local identified 'af'
 
 Save and close the Makefile.
 Next you need to create the initial translation stringlist for that locale.
-After the inital creation of your .po files using the above commands,
+After the inital creation of your .ts files using the above commands,
 you can update them anytime the strings in the library have been changed by
 doing
 ::
@@ -201,10 +201,10 @@ As developer, before a release you should do:
   translated by downloading it from transifex and replacing the file in the
   source tree.
 * Run `make compile-translation-strings` to create binary loadable
-  translations (.mo files).
-* Ensure the .mo files are distributed with the release (the .po files do not
+  translations (.qm files).
+* Ensure the .qm files are distributed with the release (the .ts files do not
   need to be released).
 
 Note:
-- Translators should take heed - when refreshing the .po file in QtLinguist, the file *must be closed* (:menuselection:`File --> Close`) and then reopened. Simply loading doing (:menuselection:`File --> Open`) and choosing the same file you already have in the workspace will not refresh the workspace with any new changes that appeared on disk.
 - `make update-translation-strings` is non destructive. That is, you can safely run it as many times as you like, new strings will be added to it, deprecated strings will be left in place and already translated strings will remain translated.
+- These commands are tested in Ubuntu only.
