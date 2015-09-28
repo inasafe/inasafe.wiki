@@ -532,3 +532,10 @@ Please see the dedicated page for [Human Interface Guidelines](human-interface-g
 * https://www.ohloh.net/p/inasafe/analyses/latest
 * https://github.com/AIFDR/inasafe/network
 * https://github.com/AIFDR/inasafe/graphs
+
+
+# Working with GIT
+
+* Additions to the develop branch should be made via the GitHub **pull request** mechanism
+* Pull requests should preferably be **squashed** into a single commit before applying (see http://eli.thegreenplace.net/2014/02/19/squashing-github-pull-requests-into-a-single-commit)
+* Commits and pull requests should reference the issue number they close or contribute to
