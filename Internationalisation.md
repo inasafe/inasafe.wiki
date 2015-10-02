@@ -119,17 +119,15 @@ Things you need to do once per Client Computer:
 
 * Create a Transifex account on http://www.transifex.org
 * `sudo pip install transifex-client`
-* go to :file:`/tmp` and write :command:`tx init` to create your
-  :file:`.transifexrc` file
-* go back to your :file:`inasafe-dev` folder
+* go to `/tmp` and run `tx init` to create your `.transifexrc` file
+* go back to your `inasafe-dev` folder
 
 
 Transifex calls files 'resources' and each resource you upload can be
 translated into any of the locales you have set up in transifex.
 Currently, InaSAFE only have one resource under i18n directory. It's a Qt based .ts file.
 
-The methodology for creation of these resources can be reviewed in
-:file:`scripts/create-transifex-resources.sh`.
+The methodology for creation of these resources can be reviewed in `scripts/create-transifex-resources.sh`.
 
 .. Note:: You do not need to run this script as it is a once-off activity per
    project.
