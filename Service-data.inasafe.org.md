@@ -21,10 +21,17 @@ We assume the following:
 
 Add a list of bash commands here used to successfully setup and configure the service.
 
-```
+**NOTE:** This stuff is really old and needs to be migrated do docker-compose etc.
 
+We run the service under apache as we have .htaccess magic to style the site directory listing.
+
+```
+docker up -d --restart=always --name=inasafe-btsync -v /btsync inasafe/btsync:latest btsync --config /btsync/btsync.conf --nodaemon
+docker up -d --restart=always --name=inasafe-data --volumes-from=inasafe-btsync -p 8082:80 inasafe/data:latest /usr/sbin/apache2 -D FOREGROUND
 
 sudo nginx -t
+
+
 ```
 
 If the final command above shows the nginx configuration is without errors then do:
