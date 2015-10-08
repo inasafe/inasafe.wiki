@@ -2,7 +2,7 @@
 
 Please see [Service Directory](Service-Directory) for an overview of all running services.
 
-This page describes how to setup and deploy a fresh instance of the 
+This page describes how to setup and deploy a fresh instance of the http://inasafe.org home page.
 
 # Pre-requisites
 
