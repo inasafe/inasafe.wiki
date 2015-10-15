@@ -29,3 +29,4 @@ http://staging.osm.inasafe.org | [view details](Service-staging.osm.inasafe.org)
 http://staging.users.inasafe.org | [view details](Service-staging.users.inasafe.org) | TBD | Staging user map web site. Written in django, deployed in docker.
 http://staging.realtime.inasafe.org | [view details](Service-staging.realtime.inasafe.org) | TBD | Staging realtime earthquake impact report. Django in docker.
 http://staging.geonode.inasafe.org | [view details](Service-staging.geonode.inasafe.org) | TBD | Staging data repository for InaSAFE.
+http://staging.data.inasafe.org | [view details](Service-staging.data.inasafe.org) | 213.133.111.115 | Staging training data repository for InaSAFE.
