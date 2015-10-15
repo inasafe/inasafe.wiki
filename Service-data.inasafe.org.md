@@ -23,15 +23,28 @@ Add a list of bash commands here used to successfully setup and configure the se
 
 **NOTE:** This stuff is really old and needs to be migrated do docker-compose etc.
 
-We run the service under apache as we have .htaccess magic to style the site directory listing.
+We run the service under apache as we have directory listing magic to style the site directory listing.
 
 ```
-docker up -d --restart=always --name=inasafe-btsync -v /btsync inasafe/btsync:latest btsync --config /btsync/btsync.conf --nodaemon
-docker up -d --restart=always --name=inasafe-data --volumes-from=inasafe-btsync -p 8082:80 inasafe/data:latest /usr/sbin/apache2 -D FOREGROUND
+cd /home/data
+git clone git://github.com/AIFDR/data.inasafe.org.git
+cd data.inasafe.org
+docker-compose up -d
+```
+
+You should see two services running now:
+
+```
+3fdbc90193cd        kartoza/btsync               "/start.sh"              About a minute ago   Up About a minute            8888/tcp, 55555/tcp                                  datainasafeorg_btsync_1
+ef07245900e4        datainasafeorg_apache        "apache2 -DFOREGROUND"   About a minute ago   Up About a minute            0.0.0.0:8190->80/tcp                                 datainasafeorg_apache_1
+```
+
+
+```
+cd /etc/nginx/sites-enabled
+sudo ln -s /home/data/data.inasafe.org/data.inasafe.org.nginx.conf .
 
 sudo nginx -t
-
-
 ```
 
 If the final command above shows the nginx configuration is without errors then do:
@@ -42,17 +55,18 @@ sudo /etc/init.d/nginx reload
 
 # DNS
 
-Describe here any DNS settings that need to be made for this service.
+The following DNS entry is used for the service:
+
+``data.inasafe.org`` -> ``5.9.160.107``
 
 # Validation
 
-When running correctly the service will **(add description here of how you can know the service is running correctly)**.
-
+When running correctly the service will show a directory listing at http://data.inasafe.org
 
 # Backups
 
-**Include details here on how to ensure the service is backed up onto and offline backup environment.**
+The system is stateless, no backups are made - we currently rely on users making backups of their local copies of the btsync dir. We should change this in the future to make regular archives.
 
 # Restoring from backups
 
-**Include details here on how to restore the system to the state of the last nightly backups.**
+Simply run the service again and it will sync from other peers.
