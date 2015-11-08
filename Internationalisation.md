@@ -1,5 +1,13 @@
 # Internationalisation Support
 
+## Prerequisites
+
+These make commands are only available for linux development environment. So, if you want to do ```make compile-translation-strings``` or ```make update-translation-strings```, make sure you follow [Development on Linux](https://github.com/AIFDR/inasafe/wiki/Development-on-Linux). In addition you should also have qt4-linguist-tool installed. Execute:
+
+```
+sudo apt-get install qt4-linguist-tools
+```
+
 ## Mark String for Translation
 
 The translation system works differently for different parts of the project:
