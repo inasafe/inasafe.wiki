@@ -88,11 +88,11 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
-to rebuild the staging.docs.inasafe.org service once every hour, add a line like below to cron (via crontab -e)
+to rebuild the staging.docs.inasafe.org service once every hour, add a line like below to cron (via crontab -e). Currently done/running by richard
 
 ```
-# below will rebuild the service twice a day, creating a rolling log of 30 days in /tmp
-55 2,14 * * * savelog -c30 /tmp/docs-build.log; cd /home/data/staging.docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/docs-build.log 2>&1
+# staging.docs.inasafe.org: build every hour
+33 * * * * savelog -c30 /tmp/staging-docs-build.log; cd /home/data/staging.docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/staging-docs-build.log 2>&1
 ```
 
 # DNS
