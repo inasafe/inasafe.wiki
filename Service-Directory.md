@@ -23,7 +23,7 @@ http://api.inasafe.org | [view details](Service-api.inasafe.org) | 5.9.160.107 |
 Service   | Details | IP                  | Notes
 -------- | --------|------------------- | --------------------------------------
 http://staging.inasafe.org | [view details](Service-staging.inasafe.org) | TBD |Staging website for InaSAFE running wordpress in docker
-http://staging.docs.inasafe.org | [view details](Service-staging.docs.inasafe.org) | TBD | Staging  documentation repository for training materials (develop)
+http://staging.docs.inasafe.org | [view details](Service-staging.docs.inasafe.org) | 213.133.111.115 | Staging  documentation repository for training materials (develop)
 http://staging.floods.inasafe.org | [view details](Service-staging.floods.inasafe.org) | TBD | Production site for flood reporting system written in django, deployed in docker.
 http://staging.osm.inasafe.org | [view details](Service-staging.osm.inasafe.org) | TBD | Staging download server for OSM data used in InaSAFE, written in flask
 http://staging.users.inasafe.org | [view details](Service-staging.users.inasafe.org) | TBD | Staging user map web site. Written in django, deployed in docker.
