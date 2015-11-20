@@ -24,24 +24,26 @@ Add a list of bash commands here used to successfully setup and configure the se
 
 ```
 # going to serve from /home/data
+sudo su  # below done as root OR using sudo
+
 mkdir /home/data
 cd /home/data
 
 # docs.inasafe.org == master branch == live
-# git clone in a directory with the same name as the service: docs.inasafe.org
-sudo git clone https://github.com/AIFDR/inasafe-doc docs.inasafe.org
+# git clone in a directory with the same name as the service: stating.docs.inasafe.org
+sudo git clone https://github.com/inasafe/inasafe-doc.git staging.docs.inasafe.org
 
-# make sure sources are writable for docker group
-sudo chown -R root:docker docs.inasafe.org/
-sudo chmod -R g+w docs.inasafe.org/
-cd docs.inasafe.org
-git checkout master
-cd /home/data/docs.inasafe.org
+# make sure sources are writable for docker group because we use docker for builds
+sudo chown -R root:docker staging.docs.inasafe.org/
+sudo chmod -R g+w staging.docs.inasafe.org/
+cd staging.docs.inasafe.org
+git checkout develop
+cd /home/data/staging.docs.inasafe.org
 # to check if all is ok, just build the english html
 # this will pull the smaller qgis/sphinx_html image from docker hub
 docker-compose run --rm html en
 # you can also run the full docker command:
-docker run -t -i -v /home/data/docs.inasafe.org:/inasafe-doc/ -w=/inasafe-doc --rm=true qgis/sphinx_html ./scripts/post_translate.sh en
+docker run -t -i -v /home/data/staging.docs.inasafe.org:/inasafe-doc/ -w=/inasafe-doc --rm=true qgis/sphinx_html ./scripts/post_translate.sh en
 
 # if all is ok, run a pdf build for ALL languages 
 # this will pull (only if not already available) the rather big image qgis/sphinx_pdf from docker hub:
@@ -50,14 +52,14 @@ docker-compose run --rm pdf
 
 # create an nginx config
 sudo cd /etc/nginx/sites-available
-touch docs.inasafe.org.nginx.conf
+touch staging.docs.inasafe.org.nginx.conf
 # add the following into it:
 ---
 server {
     listen 80;
 
-    server_name docs.inasafe.org;
-    root /home/data/docs.inasafe.org/docs/output/html;
+    server_name staging.docs.inasafe.org;
+    root /home/data/staging.docs.inasafe.org/docs/output/html;
     index index.html index.htm;
 
     # RD: redirecting / or /LANG to the index.html. Without it no text in header
@@ -74,7 +76,7 @@ server {
 ---
 
 cd ../sites-enabled
-sudo ln -s ../sites-available/docs.inasafe.org.nginx.conf
+sudo ln -s ../sites-available/staging.docs.inasafe.org.nginx.conf
 
 # and check if all is ok:
 sudo nginx -t
@@ -86,16 +88,16 @@ If the final command above shows the nginx configuration is without errors then 
 sudo /etc/init.d/nginx reload
 ```
 
-to rebuild the docs.inasafe.org service once every hour, add a line like below to cron (via crontab -e)
+to rebuild the staging.docs.inasafe.org service once every hour, add a line like below to cron (via crontab -e)
 
 ```
 # below will rebuild the service twice a day, creating a rolling log of 30 days in /tmp
-55 2,14 * * * savelog -c30 /tmp/docs-build.log; cd /home/data/docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/docs-build.log 2>&1
+55 2,14 * * * savelog -c30 /tmp/docs-build.log; cd /home/data/staging.docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/docs-build.log 2>&1
 ```
 
 # DNS
 
-This service is running on 5.9.160.107 (see the service list), AND served via Cloudflare: https://www.cloudflare.com/a/login and https://www.cloudflare.com/a/dns/inasafe.org
+This service is running on 213.133.111.115 (see the service list), AND served via Cloudflare: https://www.cloudflare.com/a/login and https://www.cloudflare.com/a/dns/inasafe.org
 
 # Validation
 
