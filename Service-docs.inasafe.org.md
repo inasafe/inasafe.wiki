@@ -31,7 +31,7 @@ cd /home/data
 
 # docs.inasafe.org == master branch == live
 # git clone in a directory with the same name as the service: docs.inasafe.org
-sudo git clone https://github.com/AIFDR/inasafe-doc docs.inasafe.org
+sudo git clone https://github.com/inasafe/inasafe-doc.git docs.inasafe.org
 
 # make sure sources are writable for docker group
 sudo chown -R root:docker docs.inasafe.org/
