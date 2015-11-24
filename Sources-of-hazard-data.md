@@ -1,5 +1,8 @@
 # Flood:
 
-* http://floods.unosat.org/geoportal/catalog/search/search.page
-* http://oss.deltares.nl/web/delft-fews/connecting-with-delft-fews
-* http://erds.ithacaweb.org/#warnings and http://ithacaweb.org/geoserver/erds/wms and http://ithacaweb.org/geoserver/erds/wfs
+Title   | URLS | Data Types | Notes
+------- | ---- | ---------- | -----
+Unosat Floods | [Unosat search](http://floods.unosat.org/geoportal/catalog/search/search.page) | REST, Google Earth, ArcExplorer, ArcGIS, WMS, WFS, GDB | Searchable interface for flood data including Plieades, TerraSARX, Sentinel etc. Derived products. Products seem to be created on an ad-hoc basis.
+Deltares | [Deltares notes](http://oss.deltares.nl/web/delft-fews/connecting-with-delft-fews) | | 
+Ithacaweb | [Map portal](http://erds.ithacaweb.org/#warnings) | [WMS](http://ithacaweb.org/geoserver/erds/wms) and [WFS](http://ithacaweb.org/geoserver/erds/wfs) | Realtime high precipitation alerts at different time intervals
+NASA GPM and TRMM | [PMM Website](http://pmm.nasa.gov/data-access), [GPM Downloads](http://pmm.nasa.gov/data-access/downloads/gpm) | Tiff, HDF | Satellite Microwave based precipitation monitoring. GPM : Microwave Rainfall Detection TRMM : was turned off on April 8, 2015
