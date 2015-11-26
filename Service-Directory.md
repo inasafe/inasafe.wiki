@@ -20,10 +20,10 @@ cd /home/data/osm-reporter
 docker-compose up -d
 # Start the realtime website
 cd /home/data/inasafe-django/deployment
-make deploy
+make web
 # Start the realtime processing service for EQ
 cd /home/data/docker-realtime-orchestration
-make deploy
+make web
 # Start the nightly build service
 cd /home/data/nightly.inasafe.org
 docker-compose up -d
