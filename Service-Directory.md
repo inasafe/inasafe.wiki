@@ -2,6 +2,35 @@ This page provides an index to all the running services used for InaSAFE. Click 
 
 ## Production services
 
+If the server goes down you can run these commands:
+
+```
+#!/bin/bash
+# Start the main inasafe website
+cd /home/data/inasafe.org
+make web
+# Start the changelog service
+cd /home/data/changelog.inasafe.org
+make web
+# Start the data server with btsync
+cd /home/data/data.inasafe.org
+docker-compose up -d
+# Start the OSM download service
+cd /home/data/osm-reporter
+docker-compose up -d
+# Start the realtime website
+cd /home/data/inasafe-django/deployment
+make deploy
+# Start the realtime processing service for EQ
+cd /home/data/docker-realtime-orchestration/deployment
+make deploy
+# Start the nightly build service
+cd /home/data/nightly.inasafe.org
+docker-compose up -d
+```
+
+### Service details
+
 Service   | Details | IP                  | Notes
 -------- | --------|------------------- | --------------------------------------
 http://inasafe.org | [view details](Service-inasafe.org) | 5.9.160.107 |Main website for InaSAFE running wordpress in docker
@@ -17,6 +46,8 @@ http://nightly.inasafe.org | [view details](Service-nightly.inasafe.org) | 5.9.1
 http://geonode.inasafe.org | [view details](Service-geonode.inasafe.org) | 5.9.160.105 | Data repository for InaSAFE
 http://api.inasafe.org | [view details](Service-api.inasafe.org) | 5.9.160.107 | API Documentation for InaSAFE
 
+
+### Quick restart guide
 
 ## Staging services
 
