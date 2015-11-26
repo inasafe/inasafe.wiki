@@ -22,7 +22,7 @@ docker-compose up -d
 cd /home/data/inasafe-django/deployment
 make deploy
 # Start the realtime processing service for EQ
-cd /home/data/docker-realtime-orchestration/deployment
+cd /home/data/docker-realtime-orchestration
 make deploy
 # Start the nightly build service
 cd /home/data/nightly.inasafe.org
