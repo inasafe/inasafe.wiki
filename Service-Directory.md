@@ -29,6 +29,24 @@ cd /home/data/nightly.inasafe.org
 docker-compose up -d
 ```
 
+These services should come up automatically on server reload:
+
+```
+realtime_inasafe_run_3
+projecta-uwsgi
+nightlyinasafeorg_cron_1
+projecta-db-backups
+projecta-smtp
+projecta-db
+realtime_sftp
+realtime_sftp_1
+datainasafeorg_btsync_1
+datainasafeorg_sftpbackup_1
+```
+
+
+
+
 ### Service details
 
 Service   | Details | IP                  | Notes
