@@ -22,14 +22,14 @@ InaSAFE Realtime is a two part service. The first one is used as API endpoint/RE
 1. InaSAFE Realtime REST Server setup
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
-cd /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
+cd /home/data
 git clone git://github.com/AIFDR/inasafe-django.git
 cd inasafe-django/deployment
 make deploy
 pushd /etc/nginx/sites-enabled
-sudo ln -s /data/inasafe-django/deployment/inasafe-django.nginx.conf .
+sudo ln -s /home/data/inasafe-django/deployment/inasafe-django.nginx.conf .
 popd # will be back to /data/inasafe-django/deployment
 
 sudo nginx -t
@@ -37,8 +37,8 @@ sudo nginx -t
 
 Next, we need to create a superuser account and an account for the REST user
 ```
-# Assume that you are in /data/inasafe-django/deployment
-cd /data/inasafe-django/deployment
+# Assume that you are in /home/data/inasafe-django/deployment
+cd /home/data/inasafe-django/deployment
 make shell
 # will be moved to root@uwsgi shell in docker container
 ./manage.py createsuperuser # create super user
@@ -48,8 +48,8 @@ exit # exit container shell
 It will execute a command prompt, to create a superuser. Supply the necessary email, name, and password. Don't forget to store the password somewhere safe. This superuser account can be used to go to django admin area of inasafe-django (in the inasafe-django-admin subdomain), which then can be used to create a user. If you add the user to 'Realtime REST User' Group, then it can have necessary permission to use modifiable REST API. To create a Realtime User using manage command, use this command:
 
 ```
-# Assume that you are in /data/inasafe-django/deployment
-cd /data/inasafe-django/deployment
+# Assume that you are in /home/data/inasafe-django/deployment
+cd /home/data/inasafe-django/deployment
 make shell
 # will be moved to root@uwsgi shell in docker container
 ./manage.py createrealtimeuser # create realtime user
@@ -65,9 +65,9 @@ sudo /etc/init.d/nginx reload
 2. InaSAFE Realtime Processor Setup
 
 ```
-sudo mkdir /data
-sudo chgrp docker /data
-cd /data
+sudo mkdir /home/data
+sudo chgrp docker /home/data
+cd /home/data
 git clone git://github.com/AIFDR/docker-realtime-orchestration.git
 cd docker-realtime-orchestration/deployment
 cp docker-inasafe/realtime-rest.env.template docker-inasafe/realtime-rest.env
