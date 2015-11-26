@@ -10,7 +10,7 @@ If the server goes down you can run these commands:
 cd /home/data/inasafe.org
 make web
 # Start the changelog service
-cd /home/data/changelog.inasafe.org
+cd /home/data/changelog.inasafe.org/deployment
 make web
 # Start the data server with btsync
 cd /home/data/data.inasafe.org
