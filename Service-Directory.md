@@ -27,6 +27,9 @@ make web
 # Start the nightly build service
 cd /home/data/nightly.inasafe.org
 docker-compose up -d
+# Start the data.inasafe.org service
+cd /home/data/data.inasafe.org
+docker-compose up -d
 ```
 
 These services should come up automatically on server reload:
