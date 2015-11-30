@@ -7,3 +7,4 @@ Deltares | [Deltares notes](http://oss.deltares.nl/web/delft-fews/connecting-wit
 Ithacaweb | [Map portal](http://erds.ithacaweb.org/#warnings) | [WMS](http://ithacaweb.org/geoserver/erds/wms) and [WFS](http://ithacaweb.org/geoserver/erds/wfs) | Realtime high precipitation alerts at different time intervals
 NASA GPM and TRMM | [PMM Website](http://pmm.nasa.gov/data-access), [GPM Downloads](http://pmm.nasa.gov/data-access/downloads/gpm) | Tiff, HDF | Satellite Microwave based precipitation monitoring. GPM : Microwave Rainfall Detection TRMM : was turned off on April 8, 2015
 PEGE | [PEGE Online](https://www.pegelonline.wsv.de/gast/start) | WMS, WFS | Online source of flood data for German
+PosokBanjir | [Tabular](http://www.poskobanjirjkt.net) [Map](http://www.poskobanjirjkt.net/ShowMap.aspx)| Website | Online source for floodgate levels in Jakarta
