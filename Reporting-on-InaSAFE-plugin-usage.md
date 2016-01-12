@@ -226,7 +226,6 @@ Final report above will produce output like this:
 To join it to a country map, add a comma after the count and then do a table join in QGIS:
 
 ```
-```
 for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq -c | sed 's/GeoIP Country Edition: /,/g' | sort -n > /tmp/inasafe.csv
 ```
 
