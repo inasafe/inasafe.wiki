@@ -1,5 +1,7 @@
 How to set up QGIS to use InaSAFE experimental builds
 
+## **Note:** Experimental builds are currently disabled - please use the **[Nightly Builds](Nightly Builds)**.
+
 Our experimental builds are provided at
 
 ```
