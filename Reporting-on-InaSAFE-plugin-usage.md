@@ -229,3 +229,7 @@ To join it to a country map, add a comma after the count and then do a table joi
 for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq -c | sed 's/GeoIP Country Edition: /,/g' | sort -n > /tmp/inasafe.csv
 ```
 
+
+I made a map from the result in QGIS by doing a join onto a country layer using ISO codes:
+
+![Result created in QGIS](https://pbs.twimg.com/media/CYhKwtoWsAAFh1h.png:large)
