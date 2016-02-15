@@ -2,9 +2,8 @@ How to set up QGIS to use InaSAFE experimental builds
 
 Our experimental builds are provided at
 
-```
 http://experimental.inasafe.org
-```
+
 
 To enable experimental builds do the following:
 
