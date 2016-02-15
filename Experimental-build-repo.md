@@ -33,6 +33,8 @@ This page describes how to install nightly builds on your system - typically som
 
 ![selection_002](https://cloud.githubusercontent.com/assets/178003/13047521/5c676cc2-d3e8-11e5-8604-8fd2d2a8a1df.png)
 
+![selection_003](https://cloud.githubusercontent.com/assets/178003/13047646/2f50f8b0-d3e9-11e5-800c-3b0fe1a67ce5.png)
+
 
 # Some caveats:
 
