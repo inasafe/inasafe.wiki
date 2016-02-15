@@ -27,7 +27,7 @@ You may also want to read [the experimental builds](Experimental-build-repo) pag
 
 # Some caveats:
 
-* Currently we are building the test builds hourly (despite the name of this page)
+* Currently we are building the test builds nightly (despite the name of this page)
 * The version number is not updated with each build
 * Since the version number is not updated, you will not receive upgrade notices in the QGIS plugin manager - you should manually remove and reinstall the plugin.
 
