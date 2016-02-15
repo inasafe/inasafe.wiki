@@ -29,11 +29,10 @@ This page describes how to install nightly builds on your system - typically som
 
 # Pictorial overview
 
-![repository details_003](https://cloud.githubusercontent.com/assets/178003/9439462/8e4495cc-4a67-11e5-8609-c0b9b57710da.png)
+![selection_001](https://cloud.githubusercontent.com/assets/178003/13047525/5e5e7e4e-d3e8-11e5-9f0c-13b5364cd1a6.png)
 
-![plugins settings_004](https://cloud.githubusercontent.com/assets/178003/9439464/94cc03c6-4a67-11e5-852a-95883dbd69fc.png)
+![selection_002](https://cloud.githubusercontent.com/assets/178003/13047521/5c676cc2-d3e8-11e5-8604-8fd2d2a8a1df.png)
 
-![plugins installed 42 _005](https://cloud.githubusercontent.com/assets/178003/9439466/99067804-4a67-11e5-828a-f3207872871d.png)
 
 # Some caveats:
 
