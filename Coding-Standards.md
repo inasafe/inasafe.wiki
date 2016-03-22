@@ -184,13 +184,15 @@ Do not do ``*`` imports e.g.
 
 ```python
 from PyQt4.QtGui import *
-``` is bad.
+```
+is bad.
 
 Either import the individual modules you need e.g.
 
 ```python
 from PyQt4.QtGui import QProgressDialog
-``` or import the whole package and use the namespace to reference a module e.g.:
+``` 
+or import the whole package and use the namespace to reference a module e.g.:
 
 ```python
     from PyQt4 import QtGui
