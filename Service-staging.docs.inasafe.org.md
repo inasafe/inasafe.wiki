@@ -92,7 +92,7 @@ to rebuild the staging.docs.inasafe.org service once every hour, add a line like
 
 ```
 # staging.docs.inasafe.org: build every hour
-33 * * * * savelog -c30 /tmp/staging-docs-build.log; cd /home/data/staging.docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/staging-docs-build.log 2>&1
+33 * * * * savelog -c30 /tmp/staging-docs-build.log; cd /home/data/staging.docs.inasafe.org; git fetch origin; git reset --hard origin/develop; /usr/local/bin/docker-compose run --rm pdf > /tmp/staging-docs-build.log 2>&1
 ```
 
 # DNS
