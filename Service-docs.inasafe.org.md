@@ -92,7 +92,7 @@ to rebuild the docs.inasafe.org service once every hour, add a line like below t
 
 ```
 # below will rebuild the service twice a day, creating a rolling log of 30 days in /tmp
-55 2,14 * * * savelog -c30 /tmp/docs-build.log; cd /home/data/docs.inasafe.org; /usr/local/bin/docker-compose run --rm pdf > /tmp/docs-build.log 2>&1
+55 2,14 * * * savelog -c30 /tmp/docs-build.log; cd /home/data/docs.inasafe.org;git fetch origin; git reset --hard origin/master; /usr/local/bin/docker-compose run --rm pdf > /tmp/docs-build.log 2>&1
 ```
 
 # DNS
