@@ -16,5 +16,4 @@ BPBD Jakarta | [BPBD Geonode](http://gis.bpbd.jakarta.go.id) | SHP and all other
 Title   | URLS | Data Types | Notes
 ------- | ---- | ---------- | -----
 Stream | [Web Site](http://stream.princeton.edu) | NetCDF, ASCII Grid | They use ILWIS for remote sensing work, generating products form MODIS, LANDSAT ?. Coverage is Africa and Latin America.
-
-
+GeoGlam | [Web site](http://www.geoglam-crop-monitor.org/index.php) | ? | They produce drought based crop risk indexes globally based on MODIS data. It's not clear if  / how to download the data.
