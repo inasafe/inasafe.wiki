@@ -9,3 +9,12 @@ NASA GPM and TRMM | [PMM Website](http://pmm.nasa.gov/data-access), [GPM Downloa
 PEGE | [PEGE Online](https://www.pegelonline.wsv.de/gast/start) | WMS, WFS | Online source of flood data for German
 PosokBanjir | [Tabular](http://www.poskobanjirjkt.net) [Map](http://www.poskobanjirjkt.net/ShowMap.aspx)| Website | Online source for floodgate levels in Jakarta
 BPBD Jakarta | [BPBD Geonode](http://gis.bpbd.jakarta.go.id) | SHP and all others supported by GeoNode | Many useful datasets for Jakarta (and greater Indonesia?)
+
+
+# Drought:
+
+Title   | URLS | Data Types | Notes
+------- | ---- | ---------- | -----
+Stream | [Web Site](http://stream.princeton.edu) | NetCDF, ASCII Grid | They use ILWIS for remote sensing work, generating products form MODIS, LANDSAT ?. Coverage is Africa and Latin America.
+
+
