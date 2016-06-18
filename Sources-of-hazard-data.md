@@ -9,6 +9,7 @@ NASA GPM and TRMM | [PMM Website](http://pmm.nasa.gov/data-access), [GPM Downloa
 PEGE | [PEGE Online](https://www.pegelonline.wsv.de/gast/start) | WMS, WFS | Online source of flood data for German
 PosokBanjir | [Tabular](http://www.poskobanjirjkt.net) [Map](http://www.poskobanjirjkt.net/ShowMap.aspx)| Website | Online source for floodgate levels in Jakarta
 BPBD Jakarta | [BPBD Geonode](http://gis.bpbd.jakarta.go.id) | SHP and all others supported by GeoNode | Many useful datasets for Jakarta (and greater Indonesia?)
+FloodTags | [FloodTags](https://www.floodtags.com) | TBD | Social media flood harvesting | 
 
 
 # Drought:
