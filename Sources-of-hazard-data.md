@@ -11,6 +11,11 @@ PosokBanjir | [Tabular](http://www.poskobanjirjkt.net) [Map](http://www.poskoban
 BPBD Jakarta | [BPBD Geonode](http://gis.bpbd.jakarta.go.id) | SHP and all others supported by GeoNode | Many useful datasets for Jakarta (and greater Indonesia?)
 FloodTags | [FloodTags](https://www.floodtags.com) [API Signup](https://www.floodtags.com/signup/) | API | The data is available is limited to one month of history and contains only a small number of languages. If you are an academic institute, water manager or other interested party, you can send a request for additional data and processing to info@floodtags.com. Please explain your research or use-case in brief. | 
 
+# Earthquake:
+
+Title   | URLS | Data Types | Notes
+------- | ---- | ---------- | -----
+USGS Quakes | [JSON Feed](http://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson) | GeoJSON | Global feed of quakes from the USGS. Worth checking if they have other feeds too. Easily opening in QGIS using the protocol tab in add vector layer.
 
 # Drought:
 
