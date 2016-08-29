@@ -59,12 +59,6 @@ translation system as follows:
 
 * Edit the file `safe/common/dynamic_translations.py` then add the English string inside `dynamic_translation` method. For example: `tr('college')`
 * Update the translation strings as described in the section below
-* **[Fix Me]** Make impact functions refer to the dynamic translations e.g. as in this
-  example.
-
-`    from safe.common.dynamic_translations import names as internationalised_values`
-    `if building_type in internationalised_values:`
-        `building_type = internationalised_values[building_type]`
 
 ### Translation Workflow
 
