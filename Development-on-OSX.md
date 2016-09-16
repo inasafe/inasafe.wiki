@@ -76,7 +76,7 @@ When the final command above runs, you should see something like this in the con
 
 ## Install QGIS
 
-Download the latest stable QGIS installer by carefully following the instructions at http://download.qgis.org
+Download the latest stable QGIS installer by carefully following the instructions at http://www.qgis.org/en/site/forusers/download.html
 
 After opening QGIS you need to enable the plugin from the plugin menu by doing
 ``Plugins --> Manage Plugins`` and then search for the InaSAFE plugin in the list and enable it.
@@ -142,7 +142,7 @@ Use easy setup to install pip (assuming it is not already present):
 
 ## Installing nose
 
-[Nose](http://somethingaboutorange.com/mrl/projects/nose/>) is a tool for automation of running python unit tests. With nose you can run a whole batch of tests in one go. With the nosecover plugin you can also generate coverage reports which will indicate how many lines of your code actually have been
+Nose is a tool for automation of running python unit tests. With nose you can run a whole batch of tests in one go. With the nosecover plugin you can also generate coverage reports which will indicate how many lines of your code actually have been
 tested.
 
 To install these tools do:
