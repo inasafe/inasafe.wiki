@@ -405,12 +405,11 @@ authorship and version metadata as shown in the exampled below.
 
     """
 
-    __author__ = 'Ole Nielsen <ole.moller.nielsen@gmail.com>'
+    __copyright__ = "Copyright 2016, The InaSAFE Project"
+    __license__ = "GPL version 3"
+    __email__ = "info@inasafe.org"
     __revision__ = '$Format:%H$'
-    __date__ = '01/11/2010'
-    __license__ = "GPL"
-    __copyright__ = 'Copyright 2012, Australia Indonesia Facility for '
-    __copyright__ += 'Disaster Reduction'
+
 ```
 
 **Note**:: Please see [faq_developer] for details on how the revision tag
