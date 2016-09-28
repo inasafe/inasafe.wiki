@@ -2,7 +2,8 @@
 ## Overview
 InaSAFE fields are special fields in the layer that will be needed or will be created during the analysis. here are the list of special fields in InaSAFE's layer
 
-<img width="1134" alt="screen shot 2016-09-21 at 17 29 15" src="https://cloud.githubusercontent.com/assets/1421861/18707624/22a57c50-8021-11e6-98a7-4a8d5b608512.png">
+<img width="898" alt="screen shot 2016-09-28 at 09 05 31" src="https://cloud.githubusercontent.com/assets/1421861/18898329/30e053f0-855b-11e6-85e2-11c59902e5c1.png">
+
 
 Link to the RealtimeBoard for this diagram https://realtimeboard.com/app/board/o9J_k0qTg8c=/ to get clearer view of the InaSAFE fields.
 
@@ -17,11 +18,16 @@ For impact layer's field we have defined the standard field name. For the other 
 | population_count_field | Population count | population |
 | feature_value_field | Feature Value | exp_value |
 | feature_rate_field | Feature Rate | exp_rate |
+| women_count_field | Women Count | women |
+| youth_count_field | Youth Count | youth |
+| adult_count_field | Adult Count | adult |
+| elderly_count_field | Elderly Count | elderly |
 ### Hazard Fields
 | Key | Name | Field Name |
 | --- | ---- | ---------- |
 | hazard_id_field | Hazard ID | haz_id |
 | hazard_value_field | Hazard Value | haz_value |
+| hazard_class_field | Hazard Class | haz_class |
 ### Aggregation Fields
 | Key | Name | Field Name |
 | --- | ---- | ---------- |
