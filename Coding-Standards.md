@@ -389,26 +389,27 @@ And this is **good**:
 
 # Standard headers
 
-**Note** We need to revise and improve this section.
-
 Each source file should include a standard header containing copyright,
 authorship and version metadata as shown in the exampled below.
 
 **Example standard header**
 
 ```
-    # -*- coding: utf-8 -*-
-    """**One line description.**
+# -*- coding: utf-8 -*-
+"""**One line description.**
 
-    .. tip::
-       Detailed multi-paragraph description...
+.. tip::
+   Detailed multi-paragraph description...
+"""
 
-    """
+import os  # python core imports first
+import qgis.core  # then external imports
+import safe.utils.gis  # then project imports (always using full path)
 
-    __copyright__ = "Copyright 2016, The InaSAFE Project"
-    __license__ = "GPL version 3"
-    __email__ = "info@inasafe.org"
-    __revision__ = '$Format:%H$'
+__copyright__ = "Copyright 2016, The InaSAFE Project"
+__license__ = "GPL version 3"
+__email__ = "info@inasafe.org"
+__revision__ = '$Format:%H$'
 
 ```
 
