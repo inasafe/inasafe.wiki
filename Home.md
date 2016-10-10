@@ -34,6 +34,8 @@ The planning for InaSAFE future releases and features is done on the [github mil
 
 We also maintain a [features wish list](Features-wish-list) where you can 'brain dump' any ideas about things you would like to see in InaSAFE in the future.
 
+We also maintain a more [generalized roadmap](inasafe-roadmap) for the project which outlines our high-level, long term goals.
+
 ## Guidelines
 
 * [Guidelines for this wiki](Wiki-Guidelines)
@@ -51,4 +53,3 @@ As the InaSAFE project is fully open source we'd like to thank
 [Jetbrains](http://www.jetbrains.com/) for giving a licence for
 their great IDE [PyCharm](http://www.jetbrains.com/pycharm/) for
 free to support the opensource community.
-
