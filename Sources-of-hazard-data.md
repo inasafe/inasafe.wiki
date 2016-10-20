@@ -26,3 +26,7 @@ Title   | URLS | Data Types | Notes
 Stream | [Web Site](http://stream.princeton.edu) | NetCDF, ASCII Grid | They use ILWIS for remote sensing work, generating products form MODIS, LANDSAT ?. Coverage is Africa and Latin America.
 GeoGlam | [Web site](http://www.geoglam-crop-monitor.org/index.php) | ? | They produce drought based crop risk indexes globally based on MODIS data. It's not clear if  / how to download the data.
 US Drought Monitor| [Web Site](http://droughtmonitor.unl.edu/MapsAndData/GISData.aspx) | SHP, KML, XLS etc. | US Specific drought datasets dating back to 2000. Data are provided in hex bins.
+
+
+
+Others: This sheet may have many useful sources: https://docs.google.com/spreadsheets/d/1utQRlrX3lJniBjWE3rNjLZeTRsbjH-zdjxNmXhhvO9Q/edit?hl=en_US#gid=46
