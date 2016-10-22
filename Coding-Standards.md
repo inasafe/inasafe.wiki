@@ -1,7 +1,7 @@
 # General approach
 
-* Use github for revision control, issue tracking and management.
-* Adherence to regression/unit testing wherever possible (`make test`) with a 
+* Use github for revision control, issue tracking and management. And use the [the recommended workflow](https://github.com/inasafe/inasafe/wiki/Contribute-new-features-workflow) whenever possible.
+* Adherence to)regression/unit testing wherever possible (`make test`) with a 
 minimum code coverage of 80%.
 * Simple deployment procedure - all dependencies must be delivered with
   the plugin installer for QGIS or exist in standard QGIS installs.
