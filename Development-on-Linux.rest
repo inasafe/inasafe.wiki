@@ -125,6 +125,21 @@ repository page like this::
    git clone git://github.com/AIFDR/inasafe.git inasafe-dev        (for read only)
    git clone git@github.com:AIFDR/inasafe.git inasafe-dev   (to commit changes)
 
+We use `git submodule` to manage extra package like `safe_extras/parameters` since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this::
+
+   git submodule init
+   git submodule update
+
+If you switch branch from non-submodule to use submodule one (e.g. master to develop), you will need to do these steps:
+
+1. Delete safe_extras/parameters or other submodule directories
+2. Switch to you branch, e.g. `git checkout develop`
+3. Update submodule: `git submodule update`
+
+If you switch branch from using submodule one to non-submodule one (e.g. develop to master), you will need to do these steps:
+
+1. Delete safe_extras/parameters or other submodule directories
+2. Switch to you branch, e.g. `git checkout master`
 
 .. note:: If you followed the fabgis approach above, the git checkout is done
     for you.  you fetch the plugin from the QGIS plugin manager
