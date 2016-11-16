@@ -32,7 +32,7 @@ commands listed below.
    cd ~
    mkdir -p .qgis2/python/plugins
    cd .qgis2/python/plugins/
-   git clone https://<your username>@github.com/AIFDR/inasafe.git inasafe-dev
+   git clone https://<your username>@github.com/inasafe/inasafe.git inasafe-dev
 ```
 
 **Note**: The items in angle brackets above should be replaced with your personal details as required.
@@ -40,7 +40,7 @@ commands listed below.
 When the final command above runs, you should see something like this in the console when the clone process is completed::
 
 ```bash
-   $ git clone git://github.com/AIFDR/inasafe.git inasafe-dev
+   $ git clone git://github.com/inasafe/inasafe.git inasafe-dev
    Cloning into 'inasafe'...
    remote: Counting objects: 5002, done.
    remote: Compressing objects: 100% (1526/1526), done.
@@ -49,6 +49,12 @@ When the final command above runs, you should see something like this in the con
    Resolving deltas: 100% (3505/3505), done.
 ```
 
+We use git submodule to manage extra package like safe_extras/parameters since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this
+
+```bash
+   git submodule init
+   git submodule update
+```
 
 ### Checkout the test data
 
@@ -56,7 +62,7 @@ The repository can now be cloned by issuing the commands listed below.
 
 ```bash
    cd  ~/.qgis2/python/plugins/
-   git clone https://<your username>@github.com/AIFDR/inasafe_data.git inasafe_data
+   git clone https://<your username>@github.com/inasafe/inasafe_data.git inasafe_data
 ```
 
 **Note:** The items in angle brackets above should be replaced with your personal details as required.
@@ -64,7 +70,7 @@ The repository can now be cloned by issuing the commands listed below.
 When the final command above runs, you should see something like this in the console when the clone process is completed
 
 ```bash
-   $ git clone git://timlinux@github.com/AIFDR/inasafe_data.git inasafe_data
+   $ git clone git://timlinux@github.com/inasafe/inasafe_data.git inasafe_data
    Cloning into 'inasafe_data'...
    remote: Counting objects: 5002, done.
    remote: Compressing objects: 100% (1526/1526), done.
