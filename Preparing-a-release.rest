@@ -440,6 +440,10 @@ Generate a test package
 At this point a package should be generated. To generate a test package, use
 the :file:`scripts/release.sh` bash script.
 
+You will need to install `git-archive-all` from https://github.com/Kentzo/git-archive-all because we use `git submodule` since version 4.0.0. You can do it by run this command::
+
+    pip install git-archive-all
+
 For example to create a test package for version 1.2.0 of the software,
 issue the following command::
 
