@@ -119,7 +119,7 @@ By doing this, the translation for the new language will be compiled and will ap
 
 Things you need to do once per Client Computer:
 
-* Create a Transifex account on http://www.transifex.org
+* Create a Transifex account on http://www.transifex.com
 * `sudo pip install transifex-client`
 * go to `/tmp` and run `tx init` to create your `.transifexrc` file
 * go back to your `inasafe-dev` folder
