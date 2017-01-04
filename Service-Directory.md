@@ -56,7 +56,7 @@ Service   | Details | IP                  | Notes
 -------- | --------|------------------- | --------------------------------------
 http://inasafe.org | [view details](Service-inasafe.org) | 5.9.160.107 |Main website for InaSAFE running wordpress in docker
 http://docs.inasafe.org | [view details](Service-docs.inasafe.org) | 5.9.160.107 | Main documentation repository for training materials (master)
-http://changelog.inasafe.org | [view details](Service-changelog.inasafe.org) | 5.9.160.107 | Production site for compiling changelogs for each release
+http://changelog.inasafe.org | Managed by kartoza | - | Production site for compiling changelogs for each release
 http://data.inasafe.org | [view details](Service-data.inasafe.org) | 5.9.160.107 | Download service for sample datasets. Datasets provisioned with btsync. To be replaced with GeoNode.
 http://floods.inasafe.org | [view details](Service-floods.inasafe.org) | 5.9.160.107 | Production site for flood reporting system written in django, deployed in docker.
 http://osm.inasafe.org | [view details](Service-osm.inasafe.org) | 5.9.160.107 | Production download server for OSM data used in InaSAFE, written in flask
