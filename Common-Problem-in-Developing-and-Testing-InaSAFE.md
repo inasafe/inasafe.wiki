@@ -107,3 +107,60 @@ Run these commands inside InaSAFE directory:
 `git submodule init`  # Once time only
 
 `git submodule update`  # When you get this error
+
+## Can not switch branch
+### Problem
+When you switch branch (e.g. from develop to master), git complains like this:
+```
+estragon:inasafe-dev ismailsunni$ git checkout inasafe/master 
+error: The following untracked working tree files would be overwritten by checkout:
+	safe_extras/parameters/.gitignore
+	safe_extras/parameters/README.md
+	safe_extras/parameters/__init__.py
+	safe_extras/parameters/boolean_parameter.py
+	safe_extras/parameters/collection_parameter.py
+	safe_extras/parameters/dict_parameter.py
+	safe_extras/parameters/float_parameter.py
+	safe_extras/parameters/generic_parameter.py
+	safe_extras/parameters/group_parameter.py
+	safe_extras/parameters/html_widgets/__init__.py
+	safe_extras/parameters/input_list_parameter.py
+	safe_extras/parameters/integer_parameter.py
+	safe_extras/parameters/list_parameter.py
+	safe_extras/parameters/metadata.py
+	safe_extras/parameters/numeric_parameter.py
+	safe_extras/parameters/parameter_exceptions.py
+	safe_extras/parameters/qt_widgets/__init__.py
+	safe_extras/parameters/qt_widgets/boolean_parameter_widget.py
+	safe_extras/parameters/qt_widgets/dict_parameter_widget.py
+	safe_extras/parameters/qt_widgets/float_parameter_widget.py
+	safe_extras/parameters/qt_widgets/generic_parameter_widget.py
+	safe_extras/parameters/qt_widgets/group_parameter_widget.py
+	safe_extras/parameters/qt_widgets/input_list_parameter_widget.py
+	safe_extras/parameters/qt_widgets/integer_parameter_widget.py
+	safe_extras/parameters/qt_widgets/list_parameter_widget.py
+	safe_extras/parameters/qt_widgets/numeric_parameter_widget.py
+	safe_extras/parameters/qt_widgets/parameter_container.py
+	safe_extras/parameters/qt_widgets/qt4_parameter_factory.py
+	safe_extras/parameters/qt_widgets/string_parameter_widget.py
+	safe_extras/parameters/qt_widgets/text_parameter_widget.py
+	safe_extras/parameters/registry.py
+	safe_extras/parameters/string_parameter.py
+	safe_extras/parameters/text_parameter.py
+	safe_extras/parameters/unit.py
+Please move or remove them before you switch branches.
+Aborting
+```
+
+### Explanations
+We use git submodule in InaSAFE. When you switch from branch that uses submodule to non-submodule one, but they are in the same directory, git will complains. In the example above, it's `safe_extras/parameters`
+
+### Solutions
+Delete the content of the directory. By running this command inside InaSAFE directory.
+In Unix:
+
+```rm -rf safe_extras/parameters/```
+
+In Windows:
+
+```rmdir safe_extras/parameters/```
