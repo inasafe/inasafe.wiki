@@ -1,9 +1,7 @@
 
-Development under Windows
-=========================
+# Development under Windows
 
-Overview
---------
+## Overview
 
 In this document we will walk you through the different activities you will
 need to do as a windows developer wishing to work on the |project_name|
@@ -18,14 +16,12 @@ usable development environment for |project_name| under Windows:
 * Create a custom shell launcher with a python prompt.
 * Setup your IDE ( PyCharm).
 
-Installation of version control tools
--------------------------------------
+## Installation of version control tools
 
-Setup GitHub for windows
-........................
+### Setup GitHub for windows
 
 To check out the code for development, you first need to install a git client.
-We cover `GitHub for Windows <http://windows.github.com/>`_  but you can use
+We cover [GitHub for Windows](http://windows.github.com/)  but you can use
 another client if you prefer.
 
 The download size for this client will be at least 40mb and will vary
@@ -34,25 +30,24 @@ will download and install the appropriate .NET framework if needed).
 
 After downloading run the installer and follow the prompts as directed.
 
-We recommend that you create an account on |github| as it will make it
+We recommend that you create an account on github as it will make it
 possible to submit bug reports and generally participate in the
-|project_name| project.
+inasafe project.
 
 Enter your account details in the GitHub git client as directed.
 
-Configure the default git shell
-...............................
+### Configure the default git shell
 
 Next set your preferred shell to 'git bash' by going to the GitHub window  home
 screen (if needed, press the left facing arrow in the top left of the GitHub
 windows panel repeatedly until the arrow disappears).
 
-Now use :menuselection:`tools --> options` (in the top center of the window),
+Now use `tools --> options` (in the top center of the window),
 to move to the options panel.
 
-In the :guilabel:`default shell` section, select :menuselection:`Git Bash`.
+In the `default shell` section, select `Git Bash`.
 
-Now click :guilabel:`update` and close the GitHub windows application.
+Now click `update` and close the GitHub windows application.
 
 Verify your git shell
 .....................
