@@ -108,10 +108,10 @@ console when the clone process is completed:
 ```
 
 
-Now make a symbolic link. Start a terminal (**need to run it as admin**) session and link the source into your `~/.qgis2/python/plugins` folder e.g.:
+Now make a hardlink. Start a terminal (**need to run it as admin**) session and link the source into your `~/.qgis2/python/plugins` folder e.g.:
 
 ```
-C:\WINDOWS\system32>mklink c:\Users\Tim\.qgis2\python\plugins\inasafe e:\dev\python\inasafe
+C:\WINDOWS\system32>mklink /J c:\Users\Tim\.qgis2\python\plugins\inasafe e:\dev\python\inasafe
 symbolic link created for c:\Users\Tim\.qgis2\python\plugins\inasafe <<===>> e:\dev\python\inasafe
 ```
 
