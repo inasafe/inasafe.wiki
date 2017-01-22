@@ -50,14 +50,13 @@ In the `default shell` section, select `Git Bash`.
 Now click `update` and close the GitHub windows application.
 
 Verify your git shell
-.....................
 
 We will do all the remaining tasks using the command line git client as it gives
 more accurate control over git and the procedure is more closely aligned to that
 of other operating systems.
 So let us verify that your shell is available:
 
-:menuselection:`Windows Start --> All Programs --> GitHub Inc. --> Git Shell`
+`Windows Start --> All Programs --> GitHub Inc. --> Git Shell`
 
 Confirm that the window title for the window that appears starts with
 'MINGWIN32'.
@@ -67,38 +66,38 @@ From now on use this shell for all the commands that follow below.
 .. note:: Create a shortcut on your start button to the github shell as you will
    use if often!
 
-Check out code
---------------
+### Check out code
 
 In this section we actually check out the source code and the test data using
 the tools we installed above.
 
-Clone the code repository
-.........................
+### Clone the code repository
 
 First open a GIT bash prompt as described above.
 The repository can now be cloned by issuing these commands:
 
-Users on windows < Windows 7::
+Users on windows < Windows 7:
 
-   cd  C:/Documents and Settings/<your username>/
+   ``cd  C:/Documents and Settings/<your username>/``
 
-Windows 7 or newer::
+Windows 7 or newer:
 
-   cd  C:/Users/<your username>/
+   ``cd  C:/Users/<your username>/``
 
-All windows versions::
+All windows versions:
 
+```
    mkdir -p dev/python
    cd dev/python
    git clone https://<your username>@github.com/inasafe/inasafe.git inasafe-dev
+```
 
-.. note:: The items in angle brackets above should be replaced with your
-   personal details as required.
+**Note** The items in angle brackets above should be replaced with your personal details as required.
 
 When the final command above runs, you should see something like this in the
-console when the clone process is completed::
+console when the clone process is completed:
 
+```
    $ git clone https://<your username>@github.com/inasafe/inasafe.git inasafe-dev
    Cloning into 'inasafe'...
    remote: Counting objects: 5002, done.
@@ -106,45 +105,38 @@ console when the clone process is completed::
    remote: Total 5002 (delta 3505), reused 4835 (delta 3338)
    Receiving objects: 100% (5002/5002), 2.38 MiB | 7 KiB/s, done.
    Resolving deltas: 100% (3505/3505), done.
+```
 
 
-Now make a symbolic link. Start a terminal (**need to run it as admin**) session and link the source into your ~/.qgis2/python/plugins folder e.g.:
+Now make a symbolic link. Start a terminal (**need to run it as admin**) session and link the source into your `~/.qgis2/python/plugins` folder e.g.:
 
 ```
 C:\WINDOWS\system32>mklink c:\Users\Tim\.qgis2\python\plugins\inasafe e:\dev\python\inasafe
 symbolic link created for c:\Users\Tim\.qgis2\python\plugins\inasafe <<===>> e:\dev\python\inasafe
 ```
 
-.. note:: Never install InaSAFE from the package manager in QGIS - it will overwrite your git checkout!
+**Note:** Never install InaSAFE from the package manager in QGIS - it will overwrite your git checkout!
 
-Install QGIS
-............
+## Install QGIS
 
 Download the latest QGIS 'standalone' **Long Term Release** installer from http://download.qgis.org
 and install it by running the installation wizard and accepting the defaults
 throughout.
 
 After opening QGIS
-(:menuselection:`Start-->All Programs-->QGIS-->QGIS Desktop (2.14.11)`)
+(`Start-->All Programs-->QGIS-->QGIS Desktop (2.14.11)`)
 you need to enable the plugin from the plugin menu by doing
-:menuselection:`Plugins --> Manage and Install Plugins...`.
-Then search the list for the |project_name| plugin and enable it.
+`Plugins --> Manage and Install Plugins...`.
+Then search the list for the InaSAFE plugin and enable it.
 
-Windows Caveats
-...............
+### Windows Caveats
 
 * Some features of the development environment - particularly the **Make** tools do not run on Windows.
 * Some helper scripts have been written to substitute for make but they do not have feature parity with the make scripts.
 
-.. _windows-commandline_setup:
+## Command line setup
 
-Command line setup
-------------------
-
-.. _windows_shell_launcher-label:
-
-Create a shell launcher
-.......................
+### Create a shell launcher
 
 A command line environment is useful for running unit tests and for developing
 and testing standalone scripts written to use the |project_name| libraries.
@@ -152,8 +144,9 @@ and testing standalone scripts written to use the |project_name| libraries.
 We will create a custom shell launcher that will give you a python
 shell environment using the python that comes bundled with QGIS, and that sets
 various paths and environment variables so everything works as expected.
-Find out the PATHs by using the command 'dir /x'.
-Save the following listing in qgis-python.bat::
+Find out the PATHs by using the command `dir /x`.
+
+Save the following listing in qgis-python.bat:
 
 ```
 @echo off
@@ -172,23 +165,27 @@ SET PYTHONHOME=%OSGEO4W_ROOT%\apps\Python27
 @cmd.exe
 ```
 
-For easy access to this shell launcher, right click on the qgis-python.bat
+**Note:** You need to modify the above file to match your QGIS version and installation paths.
+
+
+For easy access to this shell launcher, right click on the `qgis-python.bat`
 script and (without releasing your initial right click) drag with the file
 onto your start / windows button in the bottom left corner of the screen.
 
-Verifying your system path
-..........................
+### Verifying your system path
 
 To verify your path, launch your qgis python shell (by clicking the qgis-python-shell
 .bat) and then start a python shell.
 Don't be alarmed when it says "The system cannot find the path specified." It
 should work anyway.
 
-Now enter the follow simple script::
+Now enter the follow simple script:
 
+```
    import sys
    for item in sys.path:
        print item
+```
 
 Which should produce output like this::
 
@@ -232,24 +229,20 @@ E:\dev\python\inasafe
 
 It is particularly the second and third lines that you need to have in place
 so that the QGIS libs can be found. Now do a simple test to see if you can
-import the QGIS libs::
+import the QGIS libs:
 
+```
    from qgis.core import *
    exit()
+```
+
 
 Assuming you get no error messages, you have a functional python command
 line environment which you can use to test QGIS functionality with.
 
-.. _windows-nose-setup:
+## Nose testing tools
 
-Nose testing tools
-------------------
-
-.. _windows-pip-setup:
-
-
-Installing nose
-...............
+### Installing nose
 
 `Nose <http://somethingaboutorange.com/mrl/projects/nose/>`_ is a tool for
 automation of running python unit tests. With nose you can run a whole batch
@@ -258,33 +251,34 @@ With the nosecover plugin you can also generate coverage reports which will
 indicate how many lines of your code actually have been tested.
 
 To install these tools, launch your python prompt as administrator and then
-do::
+do:
 
+```
    pip install nose nose-cov
+```
 
 Running tests using nose
 ........................
 
 Once they are installed, you can run the nose tests from windows by going to
 the plugin directory/inasafe-dev folder (in your qgis-python-shell.bat shell
-session) and running::
+session) and running:
 
+```
    run-tests-win.bat
+```
 
-.. _developing_using_pycharm:
 
-Developing using PyCharm
-------------------------
+## Developing using PyCharm
 
-.. note:: This is optional - you can use any environment you like for editing
+**Note:** This is optional - you can use any environment you like for editing
    python, or even a simple text editor.
 
-.. note:: PyCharm is has  a FOSS (Free and Open Source Software),
+**ote:** PyCharm is has  a FOSS (Free and Open Source Software),
    however they do support the OpenSource Community by providing a "Free
    Community Edition" of PyCharm (http://www.jetbrains.com/pycharm/)
 
-Download and Install
-....................
+### Download and Install
 
 Download PyCharm from their
 `download page <http://www.jetbrains.com/pycharm/download/index.html>`_ and
@@ -296,8 +290,7 @@ for the first-run wizard.
 You may be prompted to restart pycharm at the end of that process - which you
 should do.
 
-Making PyCharm 'QGIS Aware'
-...........................
+### Making PyCharm 'QGIS Aware'
 
 We need to have various environment variables set in the PyCharm context in
 a similar way we do with :ref:`windows-commandline_setup`.
@@ -321,12 +314,12 @@ SET PYTHONHOME=%OSGEO4W_ROOT%\apps\Python27
 @"C:\Program Files (x86)\JetBrains\PyCharm 2016.2.2\bin\pycharm.exe"
 ```
 Now use this PyCharm launcher whenever you need to do development work on
-|project_name|.
+InaSAFE.
 
-.. note:: Right drag the batch file onto your start menu to make an easily
+**Note:** Right drag the batch file onto your start menu to make an easily
    accessible shortcut to your custom PyCharm launcher.
 
-Setup InaSAFE project
+### Setup InaSAFE project
 
 On the PyCharm welcome screen, choose `Open Directory` and open the
 git checkout you made e.g.
@@ -337,8 +330,7 @@ git checkout you made e.g.
 Again, note that you should replace **<username>** with the appropriate name
 for your user account.
 
-Verifying that your environment is correct
-..........................................
+### Verifying that your environment is correct
 
 Open one of the source files that references QGIS e.g. :file:`safe_qgis/widgets/dock.py`
 and ensure that the import statements near the top of the file are not underlined in
@@ -348,8 +340,7 @@ updating its indexes in the status bar at the bottom of the PyCharm window.
 If the red underline does not disappear, other aspects below may still work fine, but you 
 will not have working syntax completion in PyCharm for the QGIS API.
 
-Running Tests
-.............
+### Running Tests
 
 To run individual tests (or all tests within a package and its subpackages)
 simply `right-click` on any package containing test modules
