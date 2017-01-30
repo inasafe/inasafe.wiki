@@ -99,7 +99,7 @@ ImportError: No module named parameters.float_parameter
 ```
 
 ### Explanations
-We use `git submodule` for including some library or repository. You will get this error when you do not have the same state for the `submodule`.
+We use `git submodule` for including some library or repository in InaSAFE V4. You will get this error when you do not have the same state for the `submodule`.
 
 ### Solutions
 Run these commands inside InaSAFE directory:
@@ -110,7 +110,7 @@ Run these commands inside InaSAFE directory:
 
 ## Can not switch branch
 ### Problem
-When you switch branch (e.g. from develop to master), git complains like this:
+When you switch branch (e.g. from develop (After 4.0) to master (before 4.0)), git complains like this:
 ```
 estragon:inasafe-dev ismailsunni$ git checkout inasafe/master 
 error: The following untracked working tree files would be overwritten by checkout:
@@ -153,7 +153,7 @@ Aborting
 ```
 
 ### Explanations
-We use git submodule in InaSAFE. When you switch from branch that uses submodule to non-submodule one, but they are in the same directory, git will complains. In the example above, it's `safe_extras/parameters`
+We use git submodule in InaSAFE version 4. When you switch from branch that uses submodule to non-submodule one, but they are in the same directory, git will complains. In the example above, it's `safe_extras/parameters`
 
 ### Solutions
 Delete the content of the directory. By running this command inside InaSAFE directory.
