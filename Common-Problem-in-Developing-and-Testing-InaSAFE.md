@@ -51,7 +51,7 @@ On Windows:
 
 ## Can not load plugin after switching branch (ImportError: No module named parameters)
 ### Problem
-After switching branch (e.g. develop to master, or vice versa), you can not load InaSAFE in QGIS and get something like this:
+After switching branch (e.g. from master (before 4.0) to develop (after 4.X)), you can not load InaSAFE in QGIS and get something like this:
 ```
 Couldn't load plugin inasafe due to an error when calling its classFactory() method 
 
