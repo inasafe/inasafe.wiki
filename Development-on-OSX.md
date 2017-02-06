@@ -32,7 +32,7 @@ commands listed below.
    cd ~
    mkdir -p .qgis2/python/plugins
    cd .qgis2/python/plugins/
-   git clone https://<your username>@github.com/inasafe/inasafe.git inasafe-dev
+   git clone --recursive https://<your username>@github.com/inasafe/inasafe.git inasafe-dev
 ```
 
 **Note**: The items in angle brackets above should be replaced with your personal details as required.
@@ -40,7 +40,7 @@ commands listed below.
 When the final command above runs, you should see something like this in the console when the clone process is completed::
 
 ```bash
-   $ git clone git://github.com/inasafe/inasafe.git inasafe-dev
+   $ git clone --recursive git://github.com/inasafe/inasafe.git inasafe-dev
    Cloning into 'inasafe'...
    remote: Counting objects: 5002, done.
    remote: Compressing objects: 100% (1526/1526), done.
@@ -49,7 +49,7 @@ When the final command above runs, you should see something like this in the con
    Resolving deltas: 100% (3505/3505), done.
 ```
 
-We use git submodule to manage extra package like safe_extras/parameters since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this
+We use git submodule to manage extra package like safe_extras/parameters since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this if  you do not put `--recursive` when do the cloning.
 
 ```bash
    git submodule init
