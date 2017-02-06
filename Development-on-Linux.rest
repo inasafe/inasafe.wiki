@@ -122,10 +122,10 @@ you are a developer, the simplest way to do that is go to
 :file:`~/.qgis2/python/plugins` and clone |project_name| from our GitHub
 repository page like this::
 
-   git clone git://github.com/AIFDR/inasafe.git inasafe-dev        (for read only)
-   git clone git@github.com:AIFDR/inasafe.git inasafe-dev   (to commit changes)
+   git clone --recursive git://github.com/AIFDR/inasafe.git inasafe-dev        (for read only)
+   git clone --recursive  git@github.com:AIFDR/inasafe.git inasafe-dev   (to commit changes)
 
-We use `git submodule` to manage extra package like `safe_extras/parameters` since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this::
+We use `git submodule` to manage extra package like `safe_extras/parameters` since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this if you do not add `--recursive` when do the cloning::
 
    git submodule init
    git submodule update
