@@ -8,6 +8,8 @@ These make commands are only available for linux development environment. So, if
 sudo apt-get install qt4-linguist-tools
 ```
 
+You can also use this docker image: [Docker Translation](https://hub.docker.com/r/ismailsunni/docker-translation/) that contains all the dependencies. There are some Make command that using this image.
+
 ## Mark String for Translation
 
 The translation system works differently for different parts of the project:
@@ -26,15 +28,22 @@ all aspects and is described in section "Make translations" below.
 * Classes and anonymous functions that do not inherit from the class QObject should use the format `tr('InaSAFE', 'Translations loaded')`. Whereas `tr` is imported from `from safe.utilities.i18n import tr`
 * Classes that inherit from QObject should use the form `self.tr('foo')`
 * String replacement arguments should be provided using the QString `arg` method. Example: `self.tr('Error: %1').arg(message)`
+* String that comes from .ui file from QtCreator should be marked as translatable.
+* Avoid to put long string in the .ui file since it will put html tag around it, and more dificult to translate.
 
 
 ### Translation of strings *not* in the gui such as impact functions
 
 * Import the `tr` method from `safe/utilities/i18n.py`. 
 
-* All strings should be wrapped using the tr method e.g::
+* All strings should be wrapped using the `tr` method and use arguments formating e.g::
   
-  `tr('Are there enough shelters available for %i people?') % displaced`
+  ```
+  tr('{hazard_name} on {exposure_name} Classifications').format(
+       hazard_name=hazard['name'],
+       exposure_name=exposure['name'])
+  ```
+  Make sure the `tr` is not covering the `format` function. See the above example.
 
 * The library will use at run-time the :samp:`LANG` environment variable which
   should be set to the iso code e.g. 'id' for 'Indonesia' of the Locale
