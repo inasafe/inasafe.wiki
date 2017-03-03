@@ -133,6 +133,14 @@ Things you need to do once per Client Computer:
 * go to `/tmp` and run `tx init` to create your `.transifexrc` file
 * go back to your `inasafe-dev` folder
 
+Your `.transifexrc` should follow this template : 
+```
+[https://www.transifex.com]
+hostname = https://www.transifex.com
+password = XXXXXXX
+token =
+username = YYYYYYYY
+```
 
 Transifex calls files 'resources' and each resource you upload can be
 translated into any of the locales you have set up in transifex.
