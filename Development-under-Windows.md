@@ -63,7 +63,7 @@ Confirm that the window title for the window that appears starts with
 
 From now on use this shell for all the commands that follow below.
 
-.. note:: Create a shortcut on your start button to the github shell as you will
+**Note:** Create a shortcut on your start button to the github shell as you will
    use if often!
 
 ### Check out code
