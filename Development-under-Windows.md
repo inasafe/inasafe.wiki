@@ -247,18 +247,18 @@ line environment which you can use to test QGIS functionality with.
 `Nose <http://somethingaboutorange.com/mrl/projects/nose/>`_ is a tool for
 automation of running python unit tests. With nose you can run a whole batch
 of tests in one go.
+
 With the nosecover plugin you can also generate coverage reports which will
 indicate how many lines of your code actually have been tested.
 
-To install these tools, launch your python prompt as administrator and then
+To install these tools, launch your python prompt **as administrator** and then
 do:
 
 ```
    pip install nose nose-cov
 ```
 
-Running tests using nose
-........................
+### Running tests using nose
 
 Once they are installed, you can run the nose tests from windows by going to
 the plugin directory/inasafe-dev folder (in your qgis-python-shell.bat shell
@@ -268,15 +268,27 @@ session) and running:
    run-tests-win.bat
 ```
 
+## PEP8 and pylint quality testing tools
+
+To install these tools, launch your python prompt **as administrator** and then
+do:
+
+```
+   pip install pep8 pylint
+```
+
+**Note:** Pep8 is needed for running the full test suite described in the testing section below.
+
 
 ## Developing using PyCharm
 
 **Note:** This is optional - you can use any environment you like for editing
    python, or even a simple text editor.
 
-**ote:** PyCharm is has  a FOSS (Free and Open Source Software),
-   however they do support the OpenSource Community by providing a "Free
-   Community Edition" of PyCharm (http://www.jetbrains.com/pycharm/)
+**Note:** PyCharm is has a FOSS (Free and Open Source Software) version and a professional version.
+   They do support the OpenSource Community by providing a "Free Community Edition" of PyCharm 
+   (http://www.jetbrains.com/pycharm/) but you need the professional version for remote
+   debugging support.
 
 ### Download and Install
 
