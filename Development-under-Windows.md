@@ -346,3 +346,9 @@ To run individual tests (or all tests within a package and its subpackages)
 simply `right-click` on any package containing test modules
 or on an individual test module and choose
 `Run Nosetests in ...`.
+
+We also suggest to make a custom configuration so that you can run all tests in the safe package:
+
+![2017-03-05 09_44_26-inasafe - e__dev_python_inasafe - _safe_datastore_test_test_geopackage py -](https://cloud.githubusercontent.com/assets/178003/23585446/78685e3a-0188-11e7-945f-167300d2683c.png)
+
+
