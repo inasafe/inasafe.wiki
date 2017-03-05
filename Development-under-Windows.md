@@ -351,4 +351,15 @@ We also suggest to make a custom configuration so that you can run all tests in 
 
 ![2017-03-05 09_44_26-inasafe - e__dev_python_inasafe - _safe_datastore_test_test_geopackage py -](https://cloud.githubusercontent.com/assets/178003/23585446/78685e3a-0188-11e7-945f-167300d2683c.png)
 
+* **Test**: All in folder
+* **Folder**: E:\dev\python\inasafe\safe\ (adjust according to your source path)
+* **Inspect only subclasses of unittest.TestCase**: check this option
+* **Python Interpreter:** Project Default (make sure it is the one you set up in these notes that points to the QGIS runtime environment)
+* **Working directory:** E:\dev\python\inasafe\safe\ (adjust according to your source path)
+* **Add content roots to PYTHONPATH**: check this option
+* **Add source roots to PYTHONPATH**: check this option
 
+
+You can easily replicate this approach to create other top level package tests. For example for testing only the GUI package etc.
+
+**Note:** At the time of writing some tests crash the python interpreter when run as the entire suite. We do not currently have a fix for this. As a work around you can run the tests one test package at a time and they should all run successfully.
