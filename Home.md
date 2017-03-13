@@ -22,6 +22,10 @@ The release management process is documented here:
 * [Preparing a test build](Preparing-test-builds)
 * [Preparing a release](Preparing-a-release)
 
+For internationalization and translation to your language, you can check here:
+
+* [Internationalisation](https://github.com/inasafe/inasafe/wiki/Internationalisation)
+
 Installing non-release builds:
 
 * **Experimental Builds** - We provide experimental builds for InaSAFE. These are ad hoc build snapshots - see [the experimental builds](Experimental-build-repo) page for details.
