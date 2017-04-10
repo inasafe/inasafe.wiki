@@ -574,11 +574,13 @@ class MyObject(object):
     def my_function(self, foo):
     """One line descriptive sentence with full stop and a new line between each block.
 
+    Extra information goes here.
+
     :param foo: Text with full stop.
     :type foo: object
 
     :return: It returns something.
-    :rtype: basestring.
+    :rtype: basestring
     """
     i = 0  # No new line after method/function docstring.
     return i
