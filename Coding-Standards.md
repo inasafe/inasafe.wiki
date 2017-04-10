@@ -228,6 +228,11 @@ We follow these specific guidelines for our code:
 We use the following style for documenting functions and class methods:
 
 ```python
+
+class MyObject(object):
+
+   """My new class."""
+
     def set_keyword_db_path(self, path):
         """Set the path for the keyword database (sqlite).
 
@@ -247,6 +252,10 @@ We use the following style for documenting functions and class methods:
 Another example:
 
 ```
+class MyObject(object):
+
+   """My new class."""
+
     def add_layers(scenario_dir, paths):
         """Add the layers described in a scenario file to QGIS.
 
@@ -396,7 +405,7 @@ authorship and version metadata as shown in the exampled below.
 
 ```
 # -*- coding: utf-8 -*-
-"""**One line description.**
+"""One line description.
 
 .. tip::
    Detailed multi-paragraph description...
@@ -432,7 +441,8 @@ pyuic4. Rather you can dynamically compile them using this technique (see
 
 
     class FooDialog(QtGui.QDialog, BASE_CLASS):
-        """Dialog for defining the plugin properties.
+        
+"""Dialog for defining the plugin properties.
 
         """
         def __init__(self, parent=None):
@@ -541,3 +551,35 @@ Please see the dedicated page for [Human Interface Guidelines](human-interface-g
 * Additions to the develop branch should be made via the GitHub **pull request** mechanism
 * Pull requests should preferably be **squashed** into a single commit before applying (see http://eli.thegreenplace.net/2014/02/19/squashing-github-pull-requests-into-a-single-commit)
 * Commits and pull requests should reference the issue number they close or contribute to
+
+# Landscape
+```python
+# coding=utf-8-
+
+"""One line description with full stop. New line after file-docstring."""
+
+import os
+import qgis.core
+import safe.utils.gis
+
+__copyright__ = "Copyright 2016, The InaSAFE Project"
+__license__ = "GPL version 3"
+__email__ = "info@inasafe.org"
+__revision__ = '$Format:%H$'
+
+class MyObject(object):
+
+    """Class docstring with one new line before and after and full stop."""
+
+    def my_function(self, foo):
+    """One line descriptive sentence with full stop and a new line between each block.
+
+    :param foo: Text with full stop.
+    :type foo: object
+
+    :return: It returns something.
+    :rtype: basestring.
+    """
+    i = 0  # No new line after method/function docstring.
+    return i
+```
