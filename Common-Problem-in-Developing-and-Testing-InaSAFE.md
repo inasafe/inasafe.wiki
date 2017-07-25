@@ -164,3 +164,17 @@ In Unix:
 In Windows:
 
 ```rmdir safe_extras/parameters/```
+
+## QPyNullVariant
+### Problem
+There is some frequent problem after developing new feature, error when adding `QPyNullVariant` with integer / float.
+### Explanations
+In QGIS, there is null value, it is the `QPyNullVariant`. One should check that his code work with dataset that has null value.
+### Solutions 
+Add validation for `QPyNullVariant`. Example:
+```
+from PyQt4.QtCore import QPyNullVariant
+
+if isinstance(value, QPyNullVariant):
+    value = 0
+```
