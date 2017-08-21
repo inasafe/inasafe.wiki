@@ -21,6 +21,7 @@ The release management process is documented here:
 
 * [Preparing a test build](Preparing-test-builds)
 * [Preparing a release](Preparing-a-release)
+* [Updating http://manual.inasafe.org](Updating-manual-inasafe-org)
 
 For internationalization and translation to your language, you can check here:
 
@@ -39,6 +40,7 @@ The planning for InaSAFE future releases and features is done on the [github mil
 We also maintain a [features wish list](Features-wish-list) where you can 'brain dump' any ideas about things you would like to see in InaSAFE in the future.
 
 We also maintain a more [generalized roadmap](inasafe-roadmap) for the project which outlines our high-level, long term goals.
+
 
 ## Guidelines
 
