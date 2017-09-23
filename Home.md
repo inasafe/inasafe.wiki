@@ -17,6 +17,12 @@ Next you should probably read the platform specific notes so that you can see ho
 * [Windows development setup](Development-under-Windows)
 * [Mac developmnent setup](Development-on-OSX)
 
+If you are a developer just looking to make light weight changes to InaSAFE most likely you will be interested in these pages:
+
+* [Creating a new hazard in InaSAFE](creating-hazard-definitions)
+* [Creating a hazard classification in InaSAFE](creating-hazard-classifications)
+
+
 The release management process is documented here:
 
 * [Preparing a test build](Preparing-test-builds)
