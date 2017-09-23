@@ -122,4 +122,4 @@ hazard_all = [
 
 3. Optionally create a new hazard classification.
 
-See for more info, and update your definition above to use the classification if needed.
+See ['creating a hazard classification in InaSAFE'](creating-hazard-classifications) for more info, and update your definition above to use the classification if needed.
