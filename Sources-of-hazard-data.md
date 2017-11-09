@@ -2,6 +2,7 @@
 
 Title   | URLS | Data Types | Notes
 ------- | ---- | ---------- | -----
+Dartmouth Flood Observatory | http://floodobservatory.colorado.edu | Flood data for rivers, dams and terrestrial floods | They have a global dataset of ~4500 major flood events with displacement counts. The data are very course.
 Unosat Floods | [Unosat search](http://floods.unosat.org/geoportal/catalog/search/search.page) | REST, Google Earth, ArcExplorer, ArcGIS, WMS, WFS, GDB | Searchable interface for flood data including Plieades, TerraSARX, Sentinel etc. Derived products. Products seem to be created on an ad-hoc basis.
 Deltares | [Deltares notes](http://oss.deltares.nl/web/delft-fews/connecting-with-delft-fews) | | 
 Ithacaweb | [Map portal](http://erds.ithacaweb.org/#warnings) | [WMS](http://ithacaweb.org/geoserver/erds/wms) and [WFS](http://ithacaweb.org/geoserver/erds/wfs) | Realtime high precipitation alerts at different time intervals
