@@ -20,6 +20,7 @@ NRT Global Flood Mapping | [Website](https://floodmap.modaps.eosdis.nasa.gov) | 
 Title   | URLS | Data Types | Notes
 ------- | ---- | ---------- | -----
 USGS Quakes | [JSON Feed](http://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson) | GeoJSON | Global feed of quakes from the USGS. Worth checking if they have other feeds too. Easily opening in QGIS using the protocol tab in add vector layer.
+Human Induced Quakes | [Article](http://www.nature.com/news/risk-of-human-triggered-earthquakes-laid-out-in-biggest-ever-database-1.22693) [Database](http://inducedearthquakes.org)| Excel | The Human-Induced Earthquake Database (HiQuake) is a database compiled by Miles Wilson, a hydrogeologist at Durham University, and several of his colleagues, containing 728 examples of earthquakes have been identified as being potentially caused by human activity in the last 149 years. Check out the database. (This text from Understanding Risk newsletter)
 
 # Drought:
 
