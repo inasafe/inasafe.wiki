@@ -14,6 +14,7 @@ FloodTags | [FloodTags](https://www.floodtags.com) [API Signup](https://www.floo
 Pusfatja | [Website](http://pusfatja.lapan.go.id/sawah.php) | WebSite | Flood forecast data for Indonesia - possibly we can extract tiff products. | 
 NRT Global Flood Mapping | [Website](https://floodmap.modaps.eosdis.nasa.gov) | Website | MODIS derived flood data globally from NASA. This site is labelled experimental |
 Copernicus Flood Sources | [Website](http://globalfloods.jrc.ec.europa.eu/links/) | Website | A range of flood products derived from Copernicus data. Global coverage. |
+Global Flood Mapping System | [WebSite](http://flood.umd.edu) [Product downloads](http://eagle1.umd.edu/flood/download1km/) | Website + Datasets | GeoTiff global flood data at 1km resolution. The downloads are in zipped GeoTiff files. Download links provided by [Dr. Huan Wu](huanwu@umd.edu) - there is no link visible on the web site.
 
 
 # Earthquake:
