@@ -23,4 +23,5 @@ This document outlines the steps that need to be carried out in order to issue a
 11. Upload the package to http://plugins.qgis.org as a new version.
    1. Put the same changelog from the `metadata.txt` for the changelog
    2. Save it, but un-released immediately (since we need an approval first)
-12. Make announcements and press releases as needed.
+12. Upload to PyPi and the parameters package also.
+13. Make announcements and press releases as needed.
