@@ -1,6 +1,7 @@
 This document outlines the steps that need to be carried out in order to issue a new release of the InaSAFE plugin. The steps can be outlined as follows and are described in detail below:
 
 1. Identify what version number the new release will be assigned, and make sure the `metadata.txt` and `safe/definitions/versions.py` use the new release version. Set the status to `final`. Fix the related unit test written in comments.
+2. Make sure the dependencies and their version is correct.
 2. Make sure all blockers and regression issues are fixed / closed.
 3. Make sure all the unit test is passing
    1. It will also check the Flake8
@@ -23,5 +24,5 @@ This document outlines the steps that need to be carried out in order to issue a
 11. Upload the package to http://plugins.qgis.org as a new version.
    1. Put the same changelog from the `metadata.txt` for the changelog
    2. Save it, but un-released immediately (since we need an approval first)
-12. Upload InaSAFE to PyPi (need to upload parameters also if it's updated)
+12. Upload InaSAFE to PyPi (need to [upload parameters](https://github.com/inasafe/parameters/wiki/Releasing-New-Version-(to-PyPi-and-Github)) also if it's updated)
 13. Make announcements and press releases as needed.
