@@ -10,6 +10,8 @@
 
 .. _preparing_a_release:
 
+This wiki is about the generic release procedure. For more technical step by step for releasing, please go to `Preparing a Release (On Release Day) <https://github.com/inasafe/inasafe/wiki/Preparing-a-Release-(On-Release-Day)>`_.
+
 Preparing a release
 ===================
 
