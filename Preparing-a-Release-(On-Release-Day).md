@@ -24,6 +24,9 @@ This document outlines the steps that need to be carried out in order to issue a
 12. Upload the package to http://plugins.qgis.org as a new version.
     1. Put the same changelog from the `metadata.txt` for the changelog
     2. Save it, but un-released immediately (since we need an approval first)
-13. Run python setup.py sdist upload to upload to PyPi (registration is needed, read [here](https://marthall.github.io/blog/how-to-package-a-python-app/) for more explanation)
+13. Run `python setup.py sdist upload` to upload to PyPi (registration is needed, read [here](https://marthall.github.io/blog/how-to-package-a-python-app/) for more explanation)
 14. Generate manual for live help, see [here](https://github.com/inasafe/inasafe/wiki/Updating-manual-inasafe-org) for more information.
 15. Make announcements and press releases as needed.
+
+Note:
+1. All commands are run from the InaSAFE root directory
