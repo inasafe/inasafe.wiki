@@ -10,7 +10,7 @@ This document outlines the steps that need to be carried out in order to issue a
    1. Run `make docker-update-translation-strings` to update the string.
    2. Run `make docker-test-translation` to see how many untranslated strings.
    3. Run `make docker-compile-translation-strings` to compile the string so that the InaSAFE can use the translation.
-   4. Run `tx pull -a -f` to get translation from transifex
+   4. Run `tx pull -a -f` to get the translation from transifex
    5. Those commands above need a docker and transifex client, please check the [Internationalisation](https://github.com/inasafe/inasafe/wiki/Internationalisation)
 6. Prepare user-friendly changelog in `metadata.txt`
 7. Create git changelog by running `./scripts/update-changelog.sh`
@@ -24,6 +24,6 @@ This document outlines the steps that need to be carried out in order to issue a
 12. Upload the package to http://plugins.qgis.org as a new version.
     1. Put the same changelog from the `metadata.txt` for the changelog
     2. Save it, but un-released immediately (since we need an approval first)
-13. Run python setup.py sdist upload to upload to PyPi (registration is needed, [here](https://marthall.github.io/blog/how-to-package-a-python-app/) here for more explanation)
+13. Run python setup.py sdist upload to upload to PyPi (registration is needed, read [here](https://marthall.github.io/blog/how-to-package-a-python-app/) for more explanation)
 14. Generate manual for live help, see [here](https://github.com/inasafe/inasafe/wiki/Updating-manual-inasafe-org) for more information.
 15. Make announcements and press releases as needed.
