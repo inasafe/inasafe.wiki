@@ -1,8 +1,8 @@
 This document outlines the steps that need to be carried out in order to issue a new release of the InaSAFE plugin. The steps can be outlined as follows and are described in detail below:
 
 1. Identify what version number the new release will be assigned, and make sure the `metadata.txt` and `safe/definitions/versions.py` use the new release version. Set the status to `final`. Fix the related unit test written in comments.
-2. Make sure the dependencies and their version is correct.
-3. Make sure all blockers and regression issues are fixed / closed.
+2. Make sure the dependencies and their versions are correct.
+3. Make sure all blockers and regression issues are fixed/closed.
 4. Make sure all the unit test is passing.
    1. It will also check the Flake8
    2. Check the coverage, by running it in PyCharm
@@ -16,7 +16,7 @@ This document outlines the steps that need to be carried out in order to issue a
 7. Create git changelog by running `./scripts/update-changelog.sh`
 8. Create a release package, run `./scripts/release.sh`
 9. Test the created package and the windows installer, make sure they work.
-10. Tag the release by running `make tag [New Version]`, and push it to Github.
+10. Tag the release by running `make tag`, follow the instruction from the command's output, and push it to Github.
 11. Create a release page in Github, with the tag that's just created (https://github.com/inasafe/inasafe/tags).
     1. Put the same changelog from the `metadata.txt` on the release page.
     2. Upload the zip and the Windows installer
