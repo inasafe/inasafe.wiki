@@ -14,7 +14,7 @@ cat inasafe.log | grep "Mozilla\/5.0 QGIS" | awk '{ print $7 " " $1 }' | sort | 
 
 This will create two files:
 
-``~/inasafe.log`` - all htaccess entries relating to InaSAFE
+``~/logs/inasafe.log`` - all htaccess entries relating to InaSAFE
 ``/tmp/inasafe.txt`` - a filtered list from non-bots (actually only requests from QGIS plugin manager) and organised to be in the format:
 
 ```
