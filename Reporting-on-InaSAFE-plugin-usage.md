@@ -242,3 +242,16 @@ for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP
 I made a map from the result in QGIS by doing a join onto a country layer using ISO codes:
 
 ![Result created in QGIS](https://pbs.twimg.com/media/CYhKwtoWsAAFh1h.png:large)
+
+I used the following expression for the download count to turn it from string to int and write nulls as zeros:
+
+```
+CASE
+WHEN ("inasafe_field_1" is NULL) THEN 0
+ELSE
+ format_number(  "inasafe_field_1" ,0)
+END
+```
+
+I used Jenks natural breaks to classify the layer. Here is the updated map for 19 March 2018:
+
