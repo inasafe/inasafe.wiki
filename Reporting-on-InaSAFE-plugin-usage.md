@@ -2,6 +2,14 @@
 
 **Note:** this requires access to the logs on the QGIS plugins server.
 
+If you copy the files locally to your machine you can install geoip like this on MacOS:
+
+```
+brew install geoip
+brew install geoipupldate
+```
+
+
 ## On QGIS.org server:
 
 ```
@@ -9,13 +17,13 @@ cd ~
 mkdir logs
 cd logs
 sudo  cat /var/log/apache2/plugins.qgis.org/access.log | grep inasafe > inasafe.log
-cat inasafe.log | grep "Mozilla\/5.0 QGIS" | awk '{ print $7 " " $1 }' | sort | grep -v static | grep -v search | grep download | grep -v most | grep -v tags | grep -v user | grep -v images | grep -v html > /tmp/inasafe.txt
+cat inasafe.log | grep "Mozilla\/5.0 QGIS" | awk '{ print $7 " " $1 }' | sort | grep -v static | grep -v search | grep download | grep -v most | grep -v tags | grep -v user | grep -v images | grep -v html > inasafe.txt
 ```
 
 This will create two files:
 
 ``~/logs/inasafe.log`` - all htaccess entries relating to InaSAFE
-``/tmp/inasafe.txt`` - a filtered list from non-bots (actually only requests from QGIS plugin manager) and organised to be in the format:
+``~/logs/inasafe.txt`` - a filtered list from non-bots (actually only requests from QGIS plugin manager) and organised to be in the format:
 
 ```
 /plugins/inasafe/version/3.2.4/download/ 85.XXX.XXX.XXX
@@ -23,210 +31,211 @@ This will create two files:
 /plugins/inasafe/version/3.2.4/download/ 85.XXX.XXX.XXX
 ```
 
-The filtered list can be used to produce a countries list using geoip:
+The filtered list can be used to produce a countries ISO code list using geoip:
 
 ```
-for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq
+for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | awk '{print $4}' | sed 's/,//g' | sort | uniq
 ```
 
 To produce a count of unique countries:
 
 ```
-for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq | wc -l
+for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | awk '{print $4}' | sed 's/,//g' | sort | uniq | wc -l
 ```
 
 To produce a count of unique IP addresses:
 
 ```
-for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | wc -l
+for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | wc -l
 ```
 
 To produce a count per country:
 
 ```
-for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq -c | sed 's/GeoIP Country Edition: //g' | sort -n
+for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | awk '{print $4}' | sed 's/,//g'| uniq -c | sort -n
 ```
 
 Final report above will produce output like this:
 
 ```
-      1 AD, Andorra
-      1 AM, Armenia
-      1 BS, Bahamas
-      1 CF, Central African Republic
-      1 CY, Cyprus
-      1 DJ, Djibouti
-      1 ER, Eritrea
-      1 GA, Gabon
-      1 GN, Guinea
-      1 GY, Guyana
-      1 IS, Iceland
-      1 KG, Kyrgyzstan
-      1 KM, Comoros
-      1 LC, Saint Lucia
-      1 MR, Mauritania
-      1 OM, Oman
-      1 TL, Timor-Leste
-      1 TO, Tonga
-      1 WS, Samoa
-      2 BB, Barbados
-      2 BY, Belarus
-      2 DM, Dominica
-      2 GE, Georgia
-      2 GP, Guadeloupe
-      2 HN, Honduras
-      2 IP Address not found
-      2 IQ, Iraq
-      2 KW, Kuwait
-      2 LB, Lebanon
-      2 LT, Lithuania
-      2 LV, Latvia
-      2 ME, Montenegro
-      2 PG, Papua New Guinea
-      2 PS, Palestinian Territory
-      2 RW, Rwanda
-      2 SB, Solomon Islands
-      2 SO, Somalia
-      2 SS, South Sudan
-      2 UZ, Uzbekistan
-      2 VC, Saint Vincent and the Grenadines
-      3 BN, Brunei Darussalam
-      3 BT, Bhutan
-      3 CU, Cuba
-      3 JO, Jordan
-      3 KZ, Kazakhstan
-      3 ML, Mali
-      3 MT, Malta
-      3 PY, Paraguay
-      3 RE, Reunion
-      3 SD, Sudan
-      4 BJ, Benin
-      4 HK, Hong Kong
-      4 LY, Libya
-      4 MK, Macedonia
-      4 MZ, Mozambique
-      4 SY, Syrian Arab Republic
-      4 SZ, Swaziland
-      4 VU, Vanuatu
-      5 AF, Afghanistan
-      5 AL, Albania
-      5 AZ, Azerbaijan
-      5 FI, Finland
-      6 CG, Congo
-      6 CV, Cape Verde
-      6 EG, Egypt
-      6 IL, Israel
-      6 NE, Niger
-      7 JM, Jamaica
-      7 SC, Seychelles
-      7 SL, Sierra Leone
-      8 A2, Satellite Provider
-      8 DO, Dominican Republic
-      8 IE, Ireland
-      8 PR, Puerto Rico
-      9 CD, Congo, The Democratic Republic of the
-      9 CK, Cook Islands
-      9 SK, Slovakia
-      9 TN, Tunisia
-      9 YE, Yemen
-     10 BO, Bolivia
-     10 EU, Europe
-     10 LU, Luxembourg
-     11 MU, Mauritius
-     11 SI, Slovenia
-     12 MD, Moldova, Republic of
-     12 MN, Mongolia
-     13 HR, Croatia
-     13 NI, Nicaragua
-     13 UA, Ukraine
-     13 UY, Uruguay
-     14 HT, Haiti
-     14 HU, Hungary
-     14 NA, Namibia
-     14 NP, Nepal
-     14 RS, Serbia
-     15 BG, Bulgaria
-     15 GT, Guatemala
-     15 SV, El Salvador
-     15 ZW, Zimbabwe
-     17 CM, Cameroon
-     17 DZ, Algeria
-     17 MM, Myanmar
-     18 BE, Belgium
-     18 DK, Denmark
-     18 ZM, Zambia
-     19 BF, Burkina Faso
-     19 CI, Cote D'Ivoire
-     20 MG, Madagascar
-     20 SE, Sweden
-     21 CR, Costa Rica
-     21 ET, Ethiopia
-     21 LA, Lao People's Democratic Republic
-     21 NO, Norway
-     21 SN, Senegal
-     21 TG, Togo
-     22 CZ, Czech Republic
-     22 PK, Pakistan
-     23 BA, Bosnia and Herzegovina
-     23 IR, Iran, Islamic Republic of
-     23 SG, Singapore
-     24 VN, Vietnam
-     25 FJ, Fiji
-     25 KR, Korea, Republic of
-     26 BD, Bangladesh
-     26 EC, Ecuador
-     26 LK, Sri Lanka
-     27 MW, Malawi
-     27 NZ, New Zealand
-     29 GH, Ghana
-     32 TW, Taiwan
-     35 PE, Peru
-     36 AE, United Arab Emirates
-     36 AT, Austria
-     37 KH, Cambodia
-     37 MA, Morocco
-     40 MY, Malaysia
-     41 CL, Chile
-     43 CH, Switzerland
-     44 KE, Kenya
-     47 SA, Saudi Arabia
-     47 UG, Uganda
-     49 TR, Turkey
-     49 VE, Venezuela
-     50 NG, Nigeria
-     52 RU, Russian Federation
-     70 CO, Colombia
-     72 CN, China
-     81 TH, Thailand
-     82 RO, Romania
-     90 AR, Argentina
-     91 NL, Netherlands
-     94 GR, Greece
-     94 PL, Poland
-    100 JP, Japan
-    109 TZ, Tanzania, United Republic of
-    117 ZA, South Africa
-    135 CA, Canada
-    137 ES, Spain
-    140 PT, Portugal
-    152 MX, Mexico
-    162 AU, Australia
-    163 GB, United Kingdom
-    194 FR, France
-    217 IN, India
-    269 BR, Brazil
-    269 DE, Germany
-    448 US, United States
-    455 PH, Philippines
-    503 IT, Italy
-   1431 ID, Indonesia
-
+   1 AD
+   1 AM
+   1 AP
+   1 BS
+   1 CF
+   1 CY
+   1 DJ
+   1 DM
+   1 ER
+   1 GA
+   1 GN
+   1 GY
+   1 IS
+   1 KG
+   1 KM
+   1 KN
+   1 LC
+   1 MR
+   1 OM
+   1 TO
+   1 WS
+   2 BB
+   2 BY
+   2 GE
+   2 GP
+   2 HN
+   2 IP
+   2 IQ
+   2 KW
+   2 LB
+   2 LV
+   2 ME
+   2 PG
+   2 PS
+   2 RW
+   2 SB
+   2 SO
+   2 SS
+   2 UZ
+   2 VC
+   3 BN
+   3 BT
+   3 CU
+   3 HK
+   3 JO
+   3 KZ
+   3 LT
+   3 ML
+   3 MT
+   3 PY
+   3 SD
+   3 TL
+   4 BJ
+   4 LY
+   4 MK
+   4 MZ
+   4 SY
+   4 SZ
+   4 VU
+   5 AF
+   5 AL
+   5 AZ
+   5 FI
+   5 RE
+   6 CD
+   6 CG
+   6 CV
+   6 EG
+   6 IL
+   6 NE
+   7 JM
+   7 SC
+   7 SL
+   8 DO
+   8 EU
+   8 IE
+   8 SK
+   9 CK
+   9 PR
+   9 TN
+   9 YE
+  10 BO
+  10 LU
+  10 MU
+  11 MD
+  11 SI
+  12 MN
+  12 UA
+  13 HR
+  13 NI
+  13 UY
+  14 HT
+  14 HU
+  14 NA
+  14 NP
+  14 RS
+  15 BG
+  15 GT
+  15 SV
+  16 ZW
+  17 CM
+  17 DZ
+  17 MM
+  17 VN
+  17 ZM
+  18 DK
+  19 BF
+  19 CI
+  20 MG
+  20 SE
+  21 BE
+  21 CR
+  21 ET
+  21 LA
+  21 SN
+  21 TG
+  22 PK
+  22 SG
+  23 BA
+  23 CZ
+  23 IR
+  23 NO
+  24 BD
+  25 FJ
+  25 KR
+  26 EC
+  26 LK
+  27 MW
+  27 NZ
+  29 GH
+  32 TW
+  35 PE
+  36 AE
+  36 AT
+  37 MA
+  40 MY
+  41 CL
+  43 CH
+  44 KH
+  45 KE
+  47 SA
+  47 UG
+  49 TR
+  49 VE
+  50 NG
+  53 RU
+  70 CO
+  72 CN
+  81 TH
+  82 RO
+  90 AR
+  91 NL
+  93 GR
+  94 PL
+ 100 JP
+ 109 TZ
+ 117 ZA
+ 134 CA
+ 137 ES
+ 140 PT
+ 152 MX
+ 162 AU
+ 171 GB
+ 190 FR
+ 217 IN
+ 269 BR
+ 272 DE
+ 446 US
+ 455 PH
+ 504 IT
+1433 ID
+7536 Rev
 ```
 
 To join it to a country map, add a comma after the count and then do a table join in QGIS:
 
 ```
-for IP in `cat /tmp/inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done | sort | uniq -c | sed 's/GeoIP Country Edition: /,/g' | sort -n > /tmp/inasafe.csv
+for IP in `cat inasafe.txt | awk '{print $2}' | sort | uniq`; do geoiplookup $IP; done |  awk '{print $4}' | sed 's/,//g' | sort | uniq -c | awk '{print $1 "," $2}' | sort -n > /tmp/inasafe.csv
 ```
 
 
