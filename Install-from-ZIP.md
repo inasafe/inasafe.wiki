@@ -1,5 +1,15 @@
 This page describes the procedure for installing a development snapshot from a zip file.
 
+## QGIS 3
+1. Download the zip file. You can get it from one of the release version in https://github.com/inasafe/inasafe/releases (e.g. https://github.com/inasafe/inasafe/releases/tag/version-5_0_0-alpha-2 for https://github.com/inasafe/inasafe/releases/download/version-5_0_0-alpha-2/inasafe.5.0.0.alpha.zip)
+2. Open QGIS 3
+3. Go to Settings --> User Profile --> Open Active Profile Folder, it will open file manager in your profile directory. For example in MacOS: `/Users/ismailsunni/Library/Application Support/QGIS/QGIS3/profiles/default`
+4. Go to `python` directory, then go to `plugins` directory inside it. You can create if you can't find it.
+5. Unzip your inasafe zip file in that directory (e.g. `/Users/ismailsunni/Library/Application Support/QGIS/QGIS3/profiles/default/python/plugins`
+6. Restart QGIS 3
+7. Check that InaSAFE is installed properly.
+
+## QGIS 2
 1. Close QGIS if you have it open.
 1. Fetch the latest zip file from [the GitHub develop branch](https://github.com/AIFDR/inasafe/archive/develop.zip).
 1. Extract the zip file into your QGIS plugins directory.
