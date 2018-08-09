@@ -5,18 +5,18 @@ InaSAFE is written in python and runs as a plugin in QGIS.
 
 1. Install QGIS 3.2 or later ([Install QGIS on Debian-Ubuntu](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu))
 2. Checkout InaSAFE source code to your preferable directory (e.g. `/home/ismailsunni/dev/python/`) by running this command in your directory: `git clone --recursive https://github.com/inasafe/inasafe.git`
-3. Make a symbolic link to your QGIS profile's python plugin directory. Your profile plugin should be in this location: `/home/[USER]/.local/share/QGIS/QGIS3/profiles/[PROFILE_NAME]/python/plugins` for example `/home/ismailsunni/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. You can do it by running this command:`ln -s ~/dev/python/inasafe ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. If there destination directory is not found, you can create it manually.
-4. Open QGIS, and see that InaSAFE is already installed. If not, go to Plugin Manager, and enable it.
+3. Make a symbolic link to your QGIS profile's python plugin directory. Your profile plugin should be in this location: `/home/[USER]/.local/share/QGIS/QGIS3/profiles/[PROFILE_NAME]/python/plugins` for example `/home/ismailsunni/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. You can do it by running this command:`ln -s ~/dev/python/inasafe ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. If the destination directory is not found, you can create it manually.
+4. Open QGIS, and see that InaSAFE is already installed. If not, go to the Plugin Manager, and enable it.
 
 ## Setup PyCharm for IDE
 ### Python Interpreter
 1. Install PyCharm Community or Professional version ([Download PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux). You can use another IDE if you want. The setup probably similar.
 2. Open InaSAFE from your PyCharm
 3. Open Python Interpreter setting for you InaSAFE Project, from `File-->Settings-->Project-->Project Interpreter`
-4. Add project interpreter by clicking the gear button, click Add from the pop up, then choose `System Interpreter` in the left tab.
+4. Add new project interpreter by clicking the gear button, click Add from the pop-up, then choose `System Interpreter` in the left tab.
 5. Set interpreter to `/usr/bin/python3.6`, click Ok
 6. Add path by clicking the gear button, then click Show All. It will open new window
-7. Choose your interprerter then click the `path` button (the bottom one).
+7. Choose your interpreter then click the `path` button (the bottom one).
 8. Add these path to it:
    - `/usr/share/qgis/python`
    - `/usr/share/qgis/python/plugins`
@@ -25,15 +25,19 @@ InaSAFE is written in python and runs as a plugin in QGIS.
 9. Click Ok
 10. Make sure `Unittests` is the default test runner. Find it on `Tool-->Python Integrated Tools-->Testing`
 11. Click Apply then Ok in the main settings window
-12. You should be able to have autocomplete for the IDE on this step.
+12. You should be able to have auto-complete for the IDE on this step.
 
 ### Run Unit test configuration
 1. Open Run/Debug Configuration (in a drop down in the top right part of the window)
 2. Go to `Templates --> Python Tests --> Unittest`
 3. Add environment variable `QGIS_PREFIX_PATH` with value `/usr`
-4. Make sure the python interpreter is your choosen one.
+4. Make sure the python interpreter is your chosen one.
 5. Click Apply and Ok.
 6. You should be able to run a unittest on this step, by right clicking a unit test, and run.
+
+## Notes
+- Plugin Reloader may not work for InaSAFE. It's suggested to restart QGIS after modifying the code.
+- PyCharm CE is free, but it has fewer feature compared to the Professional one. For me (Ismail) the missing important feature is the remote debugger.
 
 
 ***
