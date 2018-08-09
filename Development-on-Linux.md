@@ -1,139 +1,60 @@
-.. |project_name| replace:: InaSAFE
-.. |AIFDR| replace:: AIFDR_
-.. _AIFDR: http://www.aifdr.org/
-.. |BNPB| replace:: BNPB_
-.. _BNPB: http://www.bnpb.go.id/
-.. |DFATAusAid| replace:: `DFAT-Australian Aid`_
-.. _DFAT-Australian Aid: http://aid.dfat.gov.au
-.. |GFDRR| replace:: GFDRR_
-.. _GFDRR: http://www.gfdrr.org/
+# Development under Gnu/Linux
 
-.. _development_under_linux:
+InaSAFE is written in python and runs as a plugin in QGIS.
+## Manual Installation Guide - Linux (Debian based) with QGIS 3
 
-Development under Gnu/Linux
-===========================
+1. Install QGIS 3.2 or later ([Install QGIS on Debian-Ubuntu](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu))
+2. Checkout InaSAFE source code to your preferable directory (e.g. `/home/ismailsunni/dev/python/`) by running this command in your directory: `git clone --recursive https://github.com/inasafe/inasafe.git`
+3. Make a symbolic link to your QGIS profile's python plugin directory. Your profile plugin should be in this location: `/home/[USER]/.local/share/QGIS/QGIS3/profiles/[PROFILE_NAME]/python/plugins` for example `/home/ismailsunni/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. You can do it by running this command:`ln -s ~/dev/python/inasafe ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins`. If there destination directory is not found, you can create it manually.
+4. Open QGIS, and see that InaSAFE is already installed. If not, go to Plugin Manager, and enable it.
 
-|project_name| is written in python and runs as a plugin in
-|QGIS|.
+## Setup PyCharm for IDE
+### Python Interpreter
+1. Install PyCharm Community or Professional version ([Download PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux). You can use another IDE if you want. The setup probably similar.
+2. Open InaSAFE from your PyCharm
+3. Open Python Interpreter setting for you InaSAFE Project, from `File-->Settings-->Project-->Project Interpreter`
+4. Add project interpreter by clicking the gear button, click Add from the pop up, then choose `System Interpreter` in the left tab.
+5. Set interpreter to `/usr/bin/python3.6`, click Ok
+6. Add path by clicking the gear button, then click Show All. It will open new window
+7. Choose your interprerter then click the `path` button (the bottom one).
+8. Add these path to it:
+   - `/usr/share/qgis/python`
+   - `/usr/share/qgis/python/plugins`
+   - [Your InaSAFE directory], e.g. `/home/ismailsunni/dev/python/inasafe`
+   - [Your safe_extras directory], e.g. `/home/ismailsunni/dev/python/inasafe/safe_extras` (probably not needed).
+9. Click Ok
+10. Make sure `Unittests` is the default test runner. Find it on `Tool-->Python Integrated Tools-->Testing`
+11. Click Apply then Ok in the main settings window
+12. You should be able to have autocomplete for the IDE on this step.
 
-
-Quick Installation Guide - Linux (Debian based)
------------------------------------------------
-
-These instructions are for setting up a development environment on a
-Debian based linux system such as Ubuntu or Mint.
-
-There are actually three ways of setting up a development environment for
-|project_name|:
-
-1. Setting up the bash-script way
-.................................
-
-1. Goto the area where you do development, e.g cd ~/sandbox
-2. wget bit.ly/inasafe-install
-3. source ./inasafe-install
-
-To verify that the installation works you can run the test suite from the
-command line::
-
-   cd inasafe-dev
-   make test
-
-This will run all the regression tests and also highlight any code issues.
-Note that first time the tests are run they will pull 250MB of test data from
-our git repository. See further notes on running tests below.
-
-To run the plugin start QGIS and enable it from the
-:menuselection:`Plugins --> Manage Plugins` menu.
-
-If this doesn't work see section towards the end of this document about
-dependencies and try to do a manual install.
-
-.. note:: This way is not recommended as it makes sweeping changes to your
-    system and the script will not run equally well on all debian based OS's.
+### Run Unit test configuration
+1. Open Run/Debug Configuration (in a drop down in the top right part of the window)
+2. Go to `Templates --> Python Tests --> Unittest`
+3. Add environment variable `QGIS_PREFIX_PATH` with value `/usr`
+4. Make sure the python interpreter is your choosen one.
+5. Click Apply and Ok.
+6. You should be able to run a unittest on this step, by right clicking a unit test, and run.
 
 
-2. Manual Installation Guide - Linux (Debian based)
-...................................................
+***
 
-Dependencies
-............
+### The manual after this sentence may be outdated, but you may use it for a reference
 
-The Graphical User Interface components are built using
-`PyQt4 <http://www.riverbankcomputing.co.uk/software/pyqt/intro>`_ and the QGIS
-plugin API (useful resources: `the QGIS Python Cookbook
-<http://qgis.org/pyqgis-cookbook/>`_ and `the QGIS C++ API documentation
-<http://qgis.org/api/>`_). As such it is helpful if you are familiar with these
-technologies (python, Qt4, PyQt4, QGIS). In addition, the following are needed
-on your machine in order to work effectively with the code base:
+***
 
-* git
-* rsync
-* pep8
-* nosetests (with coverage plugin)
-* python-numpy (for numerical computations)
-* python-gdal (python bindings to underlying gis functionality)
-* python-sphinx (compilation of documents)
-* cloud-sptheme (sphinx theme)
-* pyqt4-dev-tools (compiling ui and resources)
-* qt4-doc (qt4 API documentation)
-* pyflakes (test for bad coding style like unused imports / vars)
-* python-nosexcover and python-coverage (code coverage reporting)
 
-On an ubuntu system you can install these requirements using apt::
 
-   sudo apt-get install git rsync pep8 python-nose python-coverage \
-   python-gdal python-numpy python-sphinx pyqt4-dev-tools pyflakes \
-   python-nosexcover
-
-In some cases these dependencies may already be on your system via installation
-process you followed for QGIS.
-
-Cloning the source code from git
-................................
-
-To develop on the plugin, you first need to copy it to your local system. If
-you are a developer, the simplest way to do that is go to
-:file:`~/.qgis2/python/plugins` and clone |project_name| from our GitHub
-repository page like this::
-
-   git clone --recursive git://github.com/AIFDR/inasafe.git inasafe-dev        (for read only)
-   git clone --recursive  git@github.com:AIFDR/inasafe.git inasafe-dev   (to commit changes)
-
-We use `git submodule` to manage extra package like `safe_extras/parameters` since 2 November 2016. So, you need to do more command to get the update for the subpackages by doing this if you do not add `--recursive` when do the cloning::
-
-   git submodule init
-   git submodule update
-
-If you switch branch from non-submodule to use submodule one (e.g. master to develop), you will need to do these steps:
-
-1. Delete safe_extras/parameters or other submodule directories
-2. Switch to you branch, e.g. `git checkout develop`
-3. Update submodule: `git submodule update`
-
-If you switch branch from using submodule one to non-submodule one (e.g. develop to master), you will need to do these steps:
-
-1. Delete safe_extras/parameters or other submodule directories
-2. Switch to you branch, e.g. `git checkout master`
-
-.. note:: If you followed the fabgis approach above, the git checkout is done
-    for you.  you fetch the plugin from the QGIS plugin manager
-    it will overwrite your git copy if you don't alias it as inasafe-dev.
-    For this reason we suggest to rather do your checkout to a directory called
-    inasafe-dev.
-
-QGIS installed in a non-standard location
-.........................................
+### QGIS installed in a non-standard location
 
 For running unit tests that need QGIS, you may need to adjust *PYTHONPATH* and
 *QGIS_PREFIX_PATH* if QGIS is running in a non standard location. For example
 with QGIS built from source into /usr/local (and python bindings global install
 option disabled), you could run these commands (or add them to your ~/
 .bashrc)::
-
+```
    export QGIS_PREFIX_PATH=/usr/local
    export PYTHONPATH=$PYTHONPATH:/usr/local/share/qgis/python/
-
+```
 .. note:: The above can be set within Eclipse's project properties if you are
     running your tests using the PyDev IDE environment. We also provide an
     example helper script ``run-env-linux.sh`` that you can use to set up your
@@ -141,7 +62,7 @@ option disabled), you could run these commands (or add them to your ~/
     use it do ``source run-env-linux.sh`` after which make targets etc. should
     work.
 
-Adding |project_name| to your python path:
+Adding InaSAFE to your python path:
 ..........................................
 
 Lastly, you should add the |project_name| plugin folder to your PYTHONPATH so
@@ -230,7 +151,7 @@ In the resulting project dialog, set the following details:
 * :guilabel:`Grammar Version` : :kbd:`2.7`
 * :guilabel:`Add project directory to PYTHONPATH?` : :kbd:`check`
 
-At this point you should should click the link entitled 'Please configure an
+At this point you should click the link entitled 'Please configure an
 interpreter in related preferences before continuing.' And on the resulting
 dialog do:
 
