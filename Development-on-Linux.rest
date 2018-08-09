@@ -53,32 +53,7 @@ dependencies and try to do a manual install.
     system and the script will not run equally well on all debian based OS's.
 
 
-2. Setting up the fabric/fabgis way
-...................................
-
-There is a much easier and more advanced way to control the setup of the
-environment. It is done with `Fabric <http://fabfile.org>`_.
-
-Obviously you need to have fabric installed. Fabric itself is Python based
-and you can install it with pip. If you don't have pip installed you should
-install it too. We assume you have sudo rights on your own machine.::
-
-    mkdir -p ~/dev/python
-    cd ~/dev/python
-    sudo apt-get install python-pip openssh-server
-    pip install fabgis
-    wget -O fabfile.py https://raw2.github.com/AIFDR/inasafe/master/fabfile.py
-    fab -H localhost setup_inasafe
-
-.. note:: This is optimised for Ubuntu based distros (please let us know if
-    it works well on your distro. We recommend this approach.
-
-.. warning:: The setup procedure described above will cause a considerable
-    amount of bandwidth to be used since it checks out the inasafe-doc,
-    inasafe_data and inasafe directories. If you are on a capped bandwidth
-    system be warned.
-
-3. Manual Installation Guide - Linux (Debian based)
+2. Manual Installation Guide - Linux (Debian based)
 ...................................................
 
 Dependencies
