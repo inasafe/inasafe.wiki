@@ -38,3 +38,7 @@ US Drought Monitor| [Web Site](http://droughtmonitor.unl.edu/MapsAndData/GISData
 
 
 Others: This sheet may have many useful sources: https://docs.google.com/spreadsheets/d/1utQRlrX3lJniBjWE3rNjLZeTRsbjH-zdjxNmXhhvO9Q/edit?hl=en_US#gid=46
+
+EMDAT maintains a global database of disasters and their impacts:
+
+https://www.emdat.be/emdat_db/
