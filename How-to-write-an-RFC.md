@@ -2,7 +2,7 @@ This document explains how to write an RFC.
 
 # What is an RFC?
 
-RFC is an acronym for 'Request for Comments'. It is a social device use to float and polish an idea prior to implementation. It provides a basic description of a problem, proposed implementation with high (and sometimes low) level detail, an a roadmap for seeing the implementation move from idea to reality.
+RFC is an acronym for 'Request for Comments'. It is a social device use to float and polish an idea prior to implementation. It provides a basic description of a problem, proposed implementation with high (and sometimes low) level detail, and a roadmap for seeing the implementation move from idea to reality.
 
 RFC's should be typically be reserved for 'big ticket' items where the implementation path is perhaps not clear from the outset and the problem needs to be systematically deconstructed in order to arrive at a viable solution.
 
