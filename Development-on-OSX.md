@@ -193,11 +193,13 @@ To set up PyCharm on OSX you should first download and install your copy as per 
 and click the ellipses (...) next to ``Environment Variables`` set these options:
 
 ```
-QGIS_PREFIX_PATH : /Applications/QGIS.app/contents/MacOS
+QGIS_PREFIX_PATH : /Applications/QGIS.app/Contents/MacOS
 # Obselete I think
-PYTHONPATH : $PYTHONPATH:/Applications/QGIS.app/contents/Resources/python:/Applications/QGIS.app/Contents/Resources/python/plugins/
+PYTHONPATH : $PYTHONPATH:/Applications/QGIS.app/Contents/Resources/python:/Applications/QGIS.app/Contents/Resources/python/plugins/
 # Not needed I think
 #QGIS_PATH : /Applications/QGIS.app
+# To fix Qt Plugin bug
+QT_QPA_PLATFORM_PLUGIN_PATH: /Applications/QGIS.app/Contents/Plugins
 ```
 
 ### Known Issue
